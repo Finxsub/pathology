@@ -121,6 +121,21 @@ with sync_playwright() as p:
       return {frames,pins}
     }""")
     assert verdict['pins']>=160 and verdict['frames']>=102,verdict
+    page.set_viewport_size({'width':320,'height':1000})
+    for mode in ['slide','compare']:
+        page.evaluate("""mode=>{
+          view=mode;window.scrollTo(0,0);
+          for(const topic of study.topics.filter(t=>t.subject==='Pathology')){
+            current=mode==='slide'?[topic]:[topic,related(topic)];indices=[0,0];
+            for(let i=0;i<topic.images.length;i++){
+              indices[0]=i;renderStudy();
+              for(const pin of document.querySelectorAll('.slide:first-child .pin')){
+                const {x,y,width,height}=pin.getBoundingClientRect();
+                if(document.elementFromPoint(x+width/2,y+height/2)!==pin)throw Error(topic.images[i].id+' landmark covered');
+              }
+            }
+          }
+        }""",mode)
     assert not errors,errors
     print('PASS', 'offline' if offline else 'server', verdict, '5 widths, all practice modes, scoring, bookmarks, search and compare')
     browser.close()
