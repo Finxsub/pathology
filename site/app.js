@@ -2,7 +2,7 @@
 const $ = s => document.querySelector(s);
 const app = $('#app'), modal = $('#modal');
 let topics, icons, current = [], indices = [], activeTab = 'micro', filter = '', labels = true;
-let subject = 'Pathology', view = '', toastTimer, lastQuery = '';
+let subject = 'Pathology', view = '', toastTimer;
 const personal = (() => {
   try { return JSON.parse(localStorage.pathscope || 'null') || {saved:[],stats:{}}; }
   catch { return {saved:[],stats:{}}; }
@@ -277,7 +277,7 @@ function route(){
   current=resolve(arg);
   indices=[0,0];activeTab='micro';
   navbar();
-  app.className='wrap '+view;
+  app.className='wrap route-'+view;
   if(view==='compare'){
     const a=current[0]||find('p14'),b=current[1];
     current=[a,b&&b.subject===a.subject?b:related(a)];
