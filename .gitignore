@@ -7,3 +7,6 @@ graphify-out/*
 !graphify-out/graph.html
 .DS_Store
 *.log
+!graphify-out/study-map.html
+!graphify-out/study-map.json
+Pathscope.html

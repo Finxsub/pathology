@@ -11,3 +11,14 @@ Build a dark, mobile-friendly study atlas for Subash's M1 practicals. Compare th
 
 ## Resume
 Read this file, README.md if present, and git log. Only trust milestones with corresponding files and checks. Work on main in Finxsub/pathology. Never publish secrets or unreviewed patient identifiers. External media require verified diagnosis and permission. Avoid deploying raw archives in the web bundle.
+
+## Release status
+
+All five milestones implemented. Main holds the editable app, source materials and handoff. GitHub Pages uses the root of gh-pages. The offline branch carries a tested single HTML file. The [README](README.md) explains rebuilds and publication. The study map goes beyond the code graph to cover image and annotation dependencies.
+
+## Open work requiring evidence
+
+- Obtain the current official M1 syllabus and dated past practical papers. Reconcile by course, year, examination type and question ID. Deduplicate repeated scans. Record exact page references and separate frequency from editorial priority. Do not present generated practice prompts as past papers.
+- Ask the course faculty to confirm the uncaptioned p2, adjudicate p22 grading and review landmarks, especially low-contrast fields. Preserve the original source scans. If p2 is confirmed, update its data and change eligibility in both routing and quiz code with new test counts.
+- Add a confirmed reusable external retinoblastoma microscopic example when available. Current supplemental coverage for this tumor is gross only. Recheck original host licensing metadata for external assets when direct access is available.
+- New releases need the same viewport, offline, scoring, media and deployment checks. Keep supporting evidence in docs rather than adding noise to the study screens.

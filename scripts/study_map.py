@@ -1,0 +1,73 @@
+"""After graphify update ., produce a second Graphify map with explicit curriculum links."""
+from pathlib import Path
+from collections import defaultdict
+import json
+import networkx as nx
+from graphify.export import to_html,to_json
+
+dest=Path('graphify-out')
+ast=json.loads((dest/'graph.json').read_text())
+g=nx.node_link_graph(ast, edges='links')
+groups=defaultdict(list)
+names={}
+for identifier, meta in g.nodes(data=True):
+    cid=meta.get('community',0)
+    groups[cid].append(identifier)
+    names[cid]=meta.get('community_name') or f'Code {cid}'
+
+def node(key,label,src,group,typ='document'):
+    if group not in names.values():names[max(names,default=-1)+1]=group
+    cid=next(i for i in names if names[i]==group)
+    groups[cid].append(key)
+    g.add_node(key,label=label,file_type=typ,source_file=src,source_location='',
+               community=cid,community_name=group)
+
+def connect(a,b,relation):
+    assert a in g and b in g,(a,b)
+    g.add_edge(a,b,relation=relation,confidence='EXTRACTED',confidence_score=1,
+               source_file=g.nodes[b]['source_file'],weight=1)
+
+def load(name):
+    return json.loads(Path('site/data',name+'.json').read_text())
+
+catalog=json.loads(Path('sources/catalog.json').read_text())
+media=load('media')
+extras=load('extra')
+pins=load('pins')
+courses=load('pathology')+[
+    dict(id='m'+str(n),title=title,group=group,pages=[n])
+    for n,title,group,*_ in load('microbiology')]
+for course in courses:
+    t=course['id']
+    label=course['title']
+    section=course['group']
+    src='site/data/'+('pathology' if t.startswith('p') else 'microbiology')+'.json'
+    if section not in g:
+        node(section,section,src,section)
+        connect('site_app_load',section,'loads')
+    node(t,label,src,section)
+    connect(section,t,'includes')
+    for number in course['pages']:
+        page=t[0]+str(number)
+        pdf=catalog[page]['file']
+        if pdf not in g:node(pdf,pdf,'sources/pdf/'+pdf,'College PDFs')
+        for ref,meta in media.items():
+            if meta['page']!=page:continue
+            node(ref,f'{label} · {ref}', 'site/'+meta['src'],section,'image')
+            connect(pdf,ref,'contains')
+            connect(t,ref,'college_view')
+    for extra in extras:
+        if extra['topic']!=t:continue
+        ref=extra['id']
+        node(ref,f"{extra['context']} · {ref}",'site/'+extra['src'],section,'image')
+        pins[ref]=extra['pins']
+        connect(t,ref,'reference_view')
+for ref,points in pins.items():
+    for k,(_,_,name,_) in enumerate(points,1):
+        key=f'{ref}.{k}'
+        node(key,f'{name} · {key}','site/data/'+('extra' if ref.startswith('x') else 'pins')+'.json',
+             g.nodes[ref]['community_name'])
+        connect(ref,key,'landmark')
+to_json(g,dict(groups),str(dest/'study-map.json'),force=True,community_labels=names,built_at_commit=ast.get('built_at_commit'))
+to_html(g,dict(groups),str(dest/'study-map.html'),community_labels=names)
+print('Study map:',g.number_of_nodes(),'nodes and',g.number_of_edges(),'edges')
