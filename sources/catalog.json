@@ -1,0 +1,685 @@
+{
+  "m1": {
+    "file": "m1-31.pdf",
+    "page": 1,
+    "text": "M1 MICROBIOLOGY SLIDES\nAYUSH TAMANG\nNAIHS - COM 7th BATCH\n",
+    "images": [
+      {
+        "file": "m1-0.png",
+        "sha256": "d1c740a347744152ffbc4773b60d6fcc48c0b6957fe65bd968e9409a1fc92801"
+      }
+    ]
+  },
+  "m2": {
+    "file": "m1-31.pdf",
+    "page": 2,
+    "text": "McIntosh & Filde’s\nAnaerobic Jar\n2\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m2-0.jpeg",
+        "sha256": "bf47cb0acbbdc61113ce3989fde433b40a9e73a75ad90e3acbb78f03c3fcbe60"
+      }
+    ]
+  },
+  "m3": {
+    "file": "m1-31.pdf",
+    "page": 3,
+    "text": "Autoclave\n3\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m3-0.jpeg",
+        "sha256": "d9332e5d6bb2b4e670149d2c350db2cd074621aa74f1c98ba476f1bb991965db"
+      }
+    ]
+  },
+  "m4": {
+    "file": "m1-31.pdf",
+    "page": 4,
+    "text": "Laminar Flow Cabinet\n4\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m4-0.jpeg",
+        "sha256": "a35eff086e940e8815a52708fc036c74394e5b16c026a397cbb119fa51514a13"
+      }
+    ]
+  },
+  "m5": {
+    "file": "m1-31.pdf",
+    "page": 5,
+    "text": "Incubator\n5\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m5-0.jpeg",
+        "sha256": "02c1ba019a5f007a179e434c8b7a8804957990bc999f5bd94389135ba42a5efb"
+      }
+    ]
+  },
+  "m6": {
+    "file": "m1-31.pdf",
+    "page": 6,
+    "text": "Water Bath\n6\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m6-0.jpeg",
+        "sha256": "5e30f7dc822ca92b336392f086010b212855c1b7337239da8900563644f51868"
+      }
+    ]
+  },
+  "m7": {
+    "file": "m1-31.pdf",
+    "page": 7,
+    "text": "Hot Air Oven\n7\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m7-0.jpeg",
+        "sha256": "c222d715b570d85339400a10f0dfecd8fb16d546f0233355603fb8697c5b9723"
+      }
+    ]
+  },
+  "m8": {
+    "file": "m1-31.pdf",
+    "page": 8,
+    "text": "Inoculating Loop & Needle\n8\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m8-0.jpeg",
+        "sha256": "cc28e133b0902eb36a435b1baf8c63c34795d1c927adf1d906d25be56517caee"
+      }
+    ]
+  },
+  "m9": {
+    "file": "m1-31.pdf",
+    "page": 9,
+    "text": "Sterile Swab Stick \nsterilized by Ionizing Radiation\n9\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m9-0.jpeg",
+        "sha256": "8e06633dd8b0862858a40f359aa975c6a2fa75800472a7d0fb07c4da1040af7b"
+      }
+    ]
+  },
+  "m10": {
+    "file": "m1-31.pdf",
+    "page": 10,
+    "text": "Disposable Plastic Sample Container\nsterilized by Ethylene Oxide/IR\n10\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m10-0.jpeg",
+        "sha256": "390626d4cadc0c59be314b8dae1c3333d7025cd27028dd381299971e9869756e"
+      }
+    ]
+  },
+  "m11": {
+    "file": "m1-31.pdf",
+    "page": 11,
+    "text": "Gram Positive Cocci\n11\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m11-0.png",
+        "sha256": "9385fa2a4726cf97b9218ffcdbb6c4820603e8664e6a577dd5bfb3b53ffa862c",
+        "mask": "m11-0-mask.png"
+      }
+    ]
+  },
+  "m12": {
+    "file": "m1-31.pdf",
+    "page": 12,
+    "text": "Gram Negative Diplococci\n12\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m12-0.png",
+        "sha256": "5d8003f0f9a78afb900320b2f645e7852fbb459bd8e6bbf57be83784bdbf20a4",
+        "mask": "m12-0-mask.png"
+      }
+    ]
+  },
+  "m13": {
+    "file": "m1-31.pdf",
+    "page": 13,
+    "text": "Gram Negative Bacilli\n13\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m13-0.png",
+        "sha256": "434ce199b0009540793d297f4eea3405fc1d643d1e1d2b5a11da6ec2831279c5",
+        "mask": "m13-0-mask.png"
+      }
+    ]
+  },
+  "m14": {
+    "file": "m1-31.pdf",
+    "page": 14,
+    "text": "Acid Fast Staining\n14\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m14-0.png",
+        "sha256": "f83cacbdbdbfc2a508e025b147ff32f18fe145b01ebc9c6937be551e475fdfa3",
+        "mask": "m14-0-mask.png"
+      }
+    ]
+  },
+  "m15": {
+    "file": "m1-31.pdf",
+    "page": 15,
+    "text": "Nutrient Agar\n15\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m15-0.jpeg",
+        "sha256": "a5e2ceeaac074fbe5bea2a9e1fe1c44cb927da204c8736473bc954e07a638242"
+      }
+    ]
+  },
+  "m16": {
+    "file": "m1-31.pdf",
+    "page": 16,
+    "text": "Brain Heart Infusion Broth\n16\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m16-0.jpeg",
+        "sha256": "7e5f9daf77d11b205604ddd3f45b352849bcddc74fe62ddfc3550ec04a9c7c9a"
+      }
+    ]
+  },
+  "m17": {
+    "file": "m1-31.pdf",
+    "page": 17,
+    "text": "Blood Agar\n17\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m17-0.jpeg",
+        "sha256": "6c7d241a1e1139a7ce647b3f83abc9efee7becb0e663dd4d2f65798791c58200"
+      }
+    ]
+  },
+  "m18": {
+    "file": "m1-31.pdf",
+    "page": 18,
+    "text": "Chocolate Agar\n18\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m18-0.jpeg",
+        "sha256": "75e10904468dc1a218e10b001d38610dd3516ebe284301cfe3c96fd01602f70a"
+      }
+    ]
+  },
+  "m19": {
+    "file": "m1-31.pdf",
+    "page": 19,
+    "text": "McConKey Agar\n19\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m19-0.jpeg",
+        "sha256": "4d9d9e0617e6a0b90a1344568b4f056706bf7e6f1f3cdfb489ae7ba3adf69ace"
+      }
+    ]
+  },
+  "m20": {
+    "file": "m1-31.pdf",
+    "page": 20,
+    "text": "Robertson Cooked Meat \nMedia\n20\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m20-0.jpeg",
+        "sha256": "85dbd08f4b7f259488428814012a44b02498240ddfbcc0b552ada789809dc7a1"
+      }
+    ]
+  },
+  "m21": {
+    "file": "m1-31.pdf",
+    "page": 21,
+    "text": "Indole Test \n21\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m21-0.jpeg",
+        "sha256": "78d66b7d1a7a2d4b238cd9ed838bdf34ce19a92976bd458b3c8ab6e8aeca31ec"
+      }
+    ]
+  },
+  "m22": {
+    "file": "m1-31.pdf",
+    "page": 22,
+    "text": "Methyl Red Test\n22\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m22-0.jpeg",
+        "sha256": "e8ea48bb13c0d050f0686a9b88173ed039e822ace713a9d06048426fdbef15ea"
+      }
+    ]
+  },
+  "m23": {
+    "file": "m1-31.pdf",
+    "page": 23,
+    "text": "Citrate Utilization Test\n23\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m23-0.jpeg",
+        "sha256": "b424ddc69e15d23a5bc3656d29f4c20498b93a4d61c042e02859f93ed574a868"
+      }
+    ]
+  },
+  "m24": {
+    "file": "m1-31.pdf",
+    "page": 24,
+    "text": "Urease Test\n24\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m24-0.jpeg",
+        "sha256": "04215ba997b6923a5c679e5f11e9e9367b2609fe6459ff0d4a47f1ec295e434d"
+      }
+    ]
+  },
+  "m25": {
+    "file": "m1-31.pdf",
+    "page": 25,
+    "text": "Sulphide Indole \nMotility Test\n25\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m25-0.jpeg",
+        "sha256": "bcac9b252bf031e7b12e831c81048e420c5652fbda063dbf5e60fe85375d8be2"
+      }
+    ]
+  },
+  "m26": {
+    "file": "m1-31.pdf",
+    "page": 26,
+    "text": "A/A Gas +ve H2S-ve\n26\n1/12/2019\nAlk/A Gas -ve H2S+ve\nTSI Test\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m26-0.jpeg",
+        "sha256": "b333368f6f2cc15cdf9f047ac0aa389ea64e1217446627b3f6dd72907e85eee4"
+      },
+      {
+        "file": "m26-1.jpeg",
+        "sha256": "d5af3f64ccd6f3c5f4f3bfd0cab6998a5d34006129609f10a7b5f7cf9cf48f1c"
+      }
+    ]
+  },
+  "m27": {
+    "file": "m1-31.pdf",
+    "page": 27,
+    "text": "AST – Kirby Bauer Disk \nDiffusion Method\n27\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m27-0.jpeg",
+        "sha256": "f70d7c8bfb5e22924d7fba544e525cdba2cc00397e9b50b8be7b7113fd7cc988"
+      }
+    ]
+  },
+  "m28": {
+    "file": "m1-31.pdf",
+    "page": 28,
+    "text": "Hanging Drop \nExperiment\n28\n1/12/2019\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "m28-0.jpeg",
+        "sha256": "a4ecd2a34faa6a09322f07c4bdfc65fc17aa848315cc664173f7d9fa8e964a22"
+      },
+      {
+        "file": "m28-1.png",
+        "sha256": "36edf20ec65d53c56c0d758795ee34a42f5574281ea9f165f89f718d493c4636",
+        "mask": "m28-1-mask.png"
+      }
+    ]
+  },
+  "m29": {
+    "file": "m1-31.pdf",
+    "page": 29,
+    "text": "THANK YOU!\n1/12/2019\n29\nMICROBIOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": []
+  },
+  "m30": {
+    "file": "m1-31.pdf",
+    "page": 30,
+    "text": "",
+    "images": [
+      {
+        "file": "m30-0.png",
+        "sha256": "a90a9eb75bbee116f48f9d4f005075ba00b24636c52feef34cb06d6dfdfd2b83"
+      }
+    ]
+  },
+  "m31": {
+    "file": "m1-31.pdf",
+    "page": 31,
+    "text": "",
+    "images": [
+      {
+        "file": "m31-0.png",
+        "sha256": "1535c7288aadd6cc62a7127a1a81eb63618ae60f56f89e82842df353a350c156"
+      },
+      {
+        "file": "m31-1.png",
+        "sha256": "a51dc2df94797ae655bdb10b350cedbbe23b11d5fc70f9531033bb85ba0d1010"
+      },
+      {
+        "file": "m31-2.png",
+        "sha256": "e87af429e1e40347d65940b531402b996408172ed033740c334f24ce41e0332d"
+      }
+    ]
+  },
+  "p1": {
+    "file": "p1-10.pdf",
+    "page": 1,
+    "text": "M1 PATOLOGY SLIDES\nAYUSH TAMANG\nNAIHS – COM 7th BATCH\n",
+    "images": []
+  },
+  "p2": {
+    "file": "p1-10.pdf",
+    "page": 2,
+    "text": "",
+    "images": [
+      {
+        "file": "p2-0.png",
+        "sha256": "1e86a4d7e69ccfac724a1b54c1252dc7b2780d13d592ef6a8ed552763f97a590"
+      }
+    ]
+  },
+  "p3": {
+    "file": "p1-10.pdf",
+    "page": 3,
+    "text": "Caseous Necrosis\n2\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p3-0.png",
+        "sha256": "3284db009be75e05dfaf24d2f3e269f45720775a9541fed08f909aa92a220557",
+        "mask": "p3-0-mask.png"
+      }
+    ]
+  },
+  "p4": {
+    "file": "p1-10.pdf",
+    "page": 4,
+    "text": "Melanin Pigment\n3\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p4-0.png",
+        "sha256": "9d075b766eaf19d789907eb9c64bdb2e663df6f01ef9aa5d0eede88a3cd271be",
+        "mask": "p4-0-mask.png"
+      }
+    ]
+  },
+  "p5": {
+    "file": "p1-10.pdf",
+    "page": 5,
+    "text": "Hyaline Degeneration\n4\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p5-0.png",
+        "sha256": "e02b912d747b28024baf6722f0d8da16a85ba4cfbc8a9943f73343ade93a2443",
+        "mask": "p5-0-mask.png"
+      }
+    ]
+  },
+  "p6": {
+    "file": "p1-10.pdf",
+    "page": 6,
+    "text": "Acute Appendicitis - Microscopic\n5\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p6-0.png",
+        "sha256": "21536626b553a79ae8882a5560b3dd04011b136845352579cc897dee089af1e3",
+        "mask": "p6-0-mask.png"
+      }
+    ]
+  },
+  "p7": {
+    "file": "p1-10.pdf",
+    "page": 7,
+    "text": "Acute Appendicitis - Gross\n6\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p7-0.png",
+        "sha256": "c9e86f28f47bc2217e5c4aad327136832bd888f7abef0a3918bb50b676d1e1eb",
+        "mask": "p7-0-mask.png"
+      }
+    ]
+  },
+  "p8": {
+    "file": "p1-10.pdf",
+    "page": 8,
+    "text": "Chronic Cholecystitis - Microscopic\n7\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p8-0.png",
+        "sha256": "fb8b2565c976a8577e70bf89ea6ef3f68ebeea6d1a87a449c6692592e557069b",
+        "mask": "p8-0-mask.png"
+      }
+    ]
+  },
+  "p9": {
+    "file": "p1-10.pdf",
+    "page": 9,
+    "text": "Chronic Cholecystitis - Gross\n8\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p9-0.png",
+        "sha256": "172135a180ab53c0af52e6c4715077f87c275aa8bf83ac955792825be36574a5",
+        "mask": "p9-0-mask.png"
+      }
+    ]
+  },
+  "p10": {
+    "file": "p1-10.pdf",
+    "page": 10,
+    "text": "Granulomatous Inflammation\n9\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p10-0.png",
+        "sha256": "af2d9e1b388bc9c2c4c6b0eeac38a945cfde77750da48cf73c867909e82c17b5",
+        "mask": "p10-0-mask.png"
+      }
+    ]
+  },
+  "p11": {
+    "file": "p11-20.pdf",
+    "page": 1,
+    "text": "Benign Prostatic Hyperplasia - Microscopic\n10\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p11-0.png",
+        "sha256": "6a7cd18aa72f0b62ea63fffe5ba59600ae794ec8955b405cd1727fbd6e8d9226",
+        "mask": "p11-0-mask.png"
+      }
+    ]
+  },
+  "p12": {
+    "file": "p11-20.pdf",
+    "page": 2,
+    "text": "Benign Prostatic Hyperplasia - Gross\n11\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p12-0.png",
+        "sha256": "54c7f19c0585d845db7dbd19b6df9f3fa29c3681d75c6e5e67af78b0f72a683e",
+        "mask": "p12-0-mask.png"
+      }
+    ]
+  },
+  "p13": {
+    "file": "p11-20.pdf",
+    "page": 3,
+    "text": "Squamous Cell Papilloma\n12\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p13-0.png",
+        "sha256": "a2d6a904023305e677683f35344eae0b9b8857f16f3bb3e557f912adf4ce0925",
+        "mask": "p13-0-mask.png"
+      }
+    ]
+  },
+  "p14": {
+    "file": "p11-20.pdf",
+    "page": 4,
+    "text": "Squamous Cell Carcinoma\n13\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p14-0.png",
+        "sha256": "96f19967f29612e53915d921a8220f1847090961f431bf208324d8cc0f759095",
+        "mask": "p14-0-mask.png"
+      }
+    ]
+  },
+  "p15": {
+    "file": "p11-20.pdf",
+    "page": 5,
+    "text": "Lipoma – Microscopic\n14\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p15-0.png",
+        "sha256": "388bb50e0e789a128ead8accc4c74bd754590c76c6ea7438aa60f285fa8dbd72",
+        "mask": "p15-0-mask.png"
+      }
+    ]
+  },
+  "p16": {
+    "file": "p11-20.pdf",
+    "page": 6,
+    "text": "Lipoma – Gross\n15\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p16-0.jpeg",
+        "sha256": "889e48dd2defd0acf6242559dcbc7a02bf64be662798148d9d23a3f17be8e0b8"
+      }
+    ]
+  },
+  "p17": {
+    "file": "p11-20.pdf",
+    "page": 7,
+    "text": "Leiomyoma – Microscopic\n16\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p17-0.png",
+        "sha256": "5de31dff2472a4c7756cff4e46fe75b87d919e567597b186b0afdd7b2045bdd0",
+        "mask": "p17-0-mask.png"
+      }
+    ]
+  },
+  "p18": {
+    "file": "p11-20.pdf",
+    "page": 8,
+    "text": "Leiomyoma – Gross\n17\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p18-0.jpeg",
+        "sha256": "38ee2e792a108569506dc2171a262b5f878c5cc30fea3dff2a49cc7e1976c7f9"
+      }
+    ]
+  },
+  "p19": {
+    "file": "p11-20.pdf",
+    "page": 9,
+    "text": "Neurofibroma – Microscopic\n18\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p19-0.png",
+        "sha256": "3f85512cc256f8cefa58433d61a3346f3f90540b7a9b31730907b85b424c0f29",
+        "mask": "p19-0-mask.png"
+      }
+    ]
+  },
+  "p20": {
+    "file": "p11-20.pdf",
+    "page": 10,
+    "text": "Giant Cell Tumor\n19\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p20-0.png",
+        "sha256": "7e8cca393ad9a1c81c4a6bb1660a80add086333a122b7712ffafbd21cb748f16",
+        "mask": "p20-0-mask.png"
+      }
+    ]
+  },
+  "p21": {
+    "file": "p21-28.pdf",
+    "page": 1,
+    "text": "Basal Cell Carcinoma\n20\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p21-0.png",
+        "sha256": "24a3400066bfbf4e14ff38b0f2a31daf8b19ca8f08463581d385cd722dd60ffb",
+        "mask": "p21-0-mask.png"
+      }
+    ]
+  },
+  "p22": {
+    "file": "p21-28.pdf",
+    "page": 2,
+    "text": "Diffuse Astrocytoma - WHO Grade I/IV\n21\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p22-0.png",
+        "sha256": "9c6636a38e7831d956e6daa738f594c47d09aae9b4644942e2299cfab1587f29",
+        "mask": "p22-0-mask.png"
+      }
+    ]
+  },
+  "p23": {
+    "file": "p21-28.pdf",
+    "page": 3,
+    "text": "Glioblastoma - WHO Grade IV/IV\n22\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p23-0.png",
+        "sha256": "285cd02393c1ff231156374e7508a8a7903f4d81f57f14be6024e14c88faed2d",
+        "mask": "p23-0-mask.png"
+      }
+    ]
+  },
+  "p24": {
+    "file": "p21-28.pdf",
+    "page": 4,
+    "text": "Meningioma\n23\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p24-0.png",
+        "sha256": "4806e65c0347085496ab215b6f51c6adc8913384b3ab167dfa944c514111da07",
+        "mask": "p24-0-mask.png"
+      }
+    ]
+  },
+  "p25": {
+    "file": "p21-28.pdf",
+    "page": 5,
+    "text": "Schwannoma\n24\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p25-0.png",
+        "sha256": "49fb69e5e2378426741635c2fb0853ec1465f1bfd2b928eaaedf3207e288f77c",
+        "mask": "p25-0-mask.png"
+      }
+    ]
+  },
+  "p26": {
+    "file": "p21-28.pdf",
+    "page": 6,
+    "text": "Retinoblastoma - Microscopic\n25\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p26-0.png",
+        "sha256": "0a5c6f17f5e9e63122985b4e12aa0265caae347bf442a02cd09cf88700a17f51",
+        "mask": "p26-0-mask.png"
+      }
+    ]
+  },
+  "p27": {
+    "file": "p21-28.pdf",
+    "page": 7,
+    "text": "Retinoblastoma - Gross\n26\n12/28/2018\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": [
+      {
+        "file": "p27-0.png",
+        "sha256": "d014ebfc9f29e2ee52bad54e1b435f59f366d4aba1885e9464663daa7ddd1781",
+        "mask": "p27-0-mask.png"
+      },
+      {
+        "file": "p27-1.png",
+        "sha256": "a0dfaef1c7921ec22d650d5c882f0a9476e69f997481b8be0b6eb4bd01b89972",
+        "mask": "p27-1-mask.png"
+      }
+    ]
+  },
+  "p28": {
+    "file": "p21-28.pdf",
+    "page": 8,
+    "text": "THANK YOU!\n12/28/2018\n27\nPATHOLOGY - AYUSH TAMANG - NAIHS-COM 7th Batch\n",
+    "images": []
+  }
+}
