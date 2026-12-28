@@ -1,6 +1,20 @@
 # Course coverage and exam evidence
 
-## What the four uploads establish
+## Written Pathology · Group D
+
+The [IBMS I master reference, version 1.0](https://github.com/Finxsub/syllabus/blob/e4a0f4a8330d54018a1afac0c416cbc85dd3810f/IBMS_Master_Import.md#subject-d) is the scope for [Theory](../site/data/theory.json). The outlines are original revision notes, without faculty sign-off. The exam records are summaries from that compilation. They have been checked against the supplied Markdown, without an independent review of the original paper scans.
+
+| Block | Coverage |
+| --- | --- |
+| General | Injury and adaptation, inflammation and repair, circulation, neoplasia, genetics, immunity and diagnostic pathology |
+| Musculoskeletal | Soft tissue and muscle, fracture and bone disease, arthritis, bone tumours, dermatoses and skin lesions |
+| Neurosensory | CNS and nerve lesions, meningitis and CSF, cerebrovascular disease, eye and ENT |
+
+The 15 ranked chapters use the source's recurrence bands. Each distinct board paper contributes two points, with one additional point for each paper in 2080–2082 and one per distinct internal batch. First starts at 10, Next at 6 and Reserve covers 0–5. Diagnostic pathology has syllabus objectives without a separate ranking. The denominator covers 2074, 2075, 2076/8, 2078, 2079, 2080, 2081 and 2082/08 BS. The 47 board entries account for 160 marks. The 28 internal entries retain their batch, paper, page and printed question numbers even for cross-block topics.
+
+Eight forecasts and six 20-mark mock papers are generated exercises. Keep them separate from the historical records. Important identifies the original practical collection by user preference. It makes no claim about practical exam frequency.
+
+## What the four practical uploads establish
 
 The three M1 pathology files and one M1 microbiology file carry the NAIHS–COM 7th batch heading. They show practical teaching material. They do not give an official examination blueprint, year-by-year question history or a current complete syllabus. The dates printed in the slide footers identify the teaching material and cannot be counted as exam appearances.
 
@@ -14,7 +28,7 @@ Use [the extraction catalog](../sources/catalog.json) for physical page IDs, tex
 | Pathology 13–14, 21 | Squamous cell papilloma, squamous cell carcinoma, basal cell carcinoma |
 | Pathology 15–20, 25 | Lipoma, leiomyoma, neurofibroma, giant cell tumor of bone, schwannoma |
 | Pathology 22–24, 26–27 | Diffuse astrocytoma, glioblastoma, meningioma, retinoblastoma |
-| Microbiology 2–10 | Instruments, lab equipment, sample containers and sterilization examples |
+| Microbiology 2–10 | Instruments, lab equipment, sample containers and sterilization examples. Page 4 is ungraded because the photographed Fume Hood conflicts with the Laminar Flow Cabinet heading. |
 | Microbiology 11–14, 30 | Stained fields and reagent recognition |
 | Microbiology 15–20 | Six culture media |
 | Microbiology 21–28, 31 | Biochemical and susceptibility test recognition, motility and glassware |
@@ -31,7 +45,7 @@ The public [IOM first-year practicals index][index] links a [TU pathology study 
 
 Searches of public GitHub repositories for NAIHS and TU/IOM MBBS material yielded no authenticated M1 practical papers. Requests to the [NAIHS][naihs] and [IOM][iom] sites were blocked by the workspace network proxy. The availability of documents at those sites remains unknown.
 
-## Practice questions and priority
+## Practical questions and priority
 
 All 52 diagnostic cases and 53 viva pairs in [the pathology data](../site/data/pathology.json) are original revision exercises based on the teaching topics and typical morphology. This includes 36 tumor cases and 36 tumor viva pairs. The two exercises of each type on page 2 illustrate possible mineral deposition and stay outside scored sessions. That leaves 50 diagnostic cases and 51 viva pairs for scored practice. Image identification questions are generated from the study material. None are authenticated past questions.
 

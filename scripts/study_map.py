@@ -68,6 +68,54 @@ for ref,points in pins.items():
         node(key,f'{name} · {key}','site/data/'+('extra' if ref.startswith('x') else 'pins')+'.json',
              g.nodes[ref]['community_name'])
         connect(ref,key,'landmark')
+
+# Keep historical papers, forecasts and mock questions distinct even when
+# their wording overlaps. Join practical slides only by the supplied IDs.
+theory=load('theory')
+source='site/data/theory.json'
+node('theory','Pathology theory',source,'Pathology theory')
+connect('site_app_load','theory','loads')
+connect('site_theory_rendertheory','theory','renders')
+connect('site_theory_theoryresults','theory','searches')
+for chapter in theory['chapters']:
+    block='theory:'+chapter['block']
+    section='Theory · '+chapter['block']
+    if block not in g:
+        node(block,section,source,section)
+        connect('theory',block,'includes')
+    key='theory:'+chapter['id']
+    node(key,chapter['title'],source,section)
+    connect(block,key,'includes')
+    for slide in chapter['slides']:
+        connect(key,slide,'related_slide')
+    for i,note in enumerate(chapter['notes'],1):
+        ref=f'{key}:note:{i}'
+        node(ref,note['title'],source,section)
+        connect(key,ref,'answer_outline')
+    for q in chapter['questions']:
+        paper=f"{q['kind']} · {q['paper']}"
+        if paper not in g:
+            node(paper,paper,source,q['kind']+' papers')
+        ref='theory:'+q['id']
+        node(ref,f"{q['id']} · {q['topic']} · {paper}",source,section)
+        connect(paper,ref,'asked')
+        connect(key,ref,'past_question')
+    if 'forecast' in chapter:
+        q=chapter['forecast']
+        ref='theory:'+q['id']
+        node(ref,f"Forecast {q['id']} · {q['prompt']}",source,section)
+        connect(key,ref,'forecast')
+for i,questions in enumerate(theory['mocks'],1):
+    key=f'theory:mock:{i}'
+    section='Mock papers'
+    node(key,f'Pathology mock {i:02}',source,section)
+    connect('theory',key,'mock_paper')
+    for q in questions:
+        ref=f"{key}:{q['number']}"
+        node(ref,f"Mock {i:02} Q{q['number']} · {q['prompt']}",source,section)
+        connect(key,ref,'mock_question')
+        connect(ref,'theory:'+q['chapter'],'tests')
+
 to_json(g,dict(groups),str(dest/'study-map.json'),force=True,community_labels=names,built_at_commit=ast.get('built_at_commit'))
 to_html(g,dict(groups),str(dest/'study-map.html'),community_labels=names)
 print('Study map:',g.number_of_nodes(),'nodes and',g.number_of_edges(),'edges')

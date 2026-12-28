@@ -16,6 +16,10 @@ Read this file, README.md if present, and git log. Only trust milestones with co
 
 All five milestones implemented. Main holds the editable app, source materials and handoff. GitHub Pages uses the root of gh-pages. The offline branch carries a tested single HTML file. The [README](README.md) explains rebuilds and publication. The study map goes beyond the code graph to cover image and annotation dependencies.
 
+## Written revision update
+
+Theory is the default page. The supplied IBMS I Group D reference covers General, Musculoskeletal and Neurosensory Pathology. See docs/coverage.md for the exact revision, historical question categories and limits. Keep diagnostic pathology accessible even though it has no separate recurrence rank. Important retains the full practical atlas and existing links. Keep microbiology page 4 ungraded pending clarification of the conflicting cabinet labels.
+
 ## Open work requiring evidence
 
 - Obtain the current official M1 syllabus and dated past practical papers. Reconcile by course, year, examination type and question ID. Deduplicate repeated scans. Record exact page references and separate frequency from editorial priority. Do not present generated practice prompts as past papers.

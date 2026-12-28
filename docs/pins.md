@@ -16,3 +16,7 @@ Page 2 contains an uncaptioned two-panel image. Its observations do not establis
 For low-contrast images and unresolved cellular features, prompts tell the student what to confirm at higher power. Digital enlargement cannot reveal details missing from the original photograph. Do not infer molecular type, tumor grade or a specific cause from a pin.
 
 When replacing an image, compare the saved pin locations against the new pixels before release. Verify that they avoid blank background and can be reached at phone width. Check each new image individually, even if another field has the same diagnosis.
+
+## Image cross-check
+
+Compared all 69 pathology fields and all 160 landmarks with the local images. Refined the two retinal landmarks on p26-0 and the representative areas on x114, x67, x320, x82 and x604. The x364 low-power field now identifies a cellular area without treating normal appendiceal lymphoid tissue as proof of acute inflammation. Confirm muscularis propria involvement at adequate resolution. The 42 supplemental images matched the digests of their pinned collection files.

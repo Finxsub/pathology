@@ -1,10 +1,12 @@
-# Pathscope · M1 practicals
+# Pathscope · IBMS I Pathology theory and M1 practicals
 
 [Open the app](https://finxsub.github.io/pathology/) · [Compare squamous and basal cell carcinomas](https://finxsub.github.io/pathology/#compare/p14,p21) · [Download one offline HTML file](https://github.com/Finxsub/pathology/raw/refs/heads/offline/Pathscope.html)
 
 ## Study workflow
 
-- Search by name or feature with the search box or slash key. Use the syllabus menu for pathology and microbiology.
+- Start with [Theory](https://finxsub.github.io/pathology/#theory) for General, Musculoskeletal or Neurosensory Pathology. Choose First priority for the six most recurrent chapters. Read the writing cue, try a past question, then expand the relevant answer outline. Mark reviewed to save chapter progress in the current browser.
+- [Mock papers](https://finxsub.github.io/pathology/#theory/mock/1) includes six generated 20-mark sets. Write the paper before using the review links. Forecasts are also generated practice.
+- Search notes, paper IDs, slide names or features with the search box or slash key. [Important](https://finxsub.github.io/pathology/#atlas) keeps all the original Pathology and Microbiology practicals together. Select a subject or topic group there.
 - Open a topic. Tap a number or its matching text to inspect the feature. Use the arrows to switch between the college specimen, gross views and supplemental examples. Expand for digital zoom. College notes opens the original annotated page.
 - In Compare, change either specimen using its title. Switch between microscopic findings, typical gross morphology, diagnostic prompts and viva questions. Some topics have no gross photograph. In that case the text changes and the existing photograph retains its true label.
 - In Spotter, choose Image spotter, Find a feature, Diagnosis cases or Viva cards. Choose Tumors to concentrate on the twelve tumor topics. College slides isolates the practicals. Extra examples tests transfer to other images. Practice cases are original revision prompts.
@@ -13,7 +15,9 @@
 
 ## Coverage
 
-20 pathology records, including one ungraded observation, and 29 microbiology records. 60 practical images and 42 reference photographs. 160 labelled points across 69 pathology images. Scored modes exclude the uncertain opening pathology field, leaving 101 spotter images, 157 feature prompts, 50 diagnosis cases and 51 viva questions. The twelve tumors have three cases and three viva questions each.
+Theory follows the [supplied Group D reference](https://github.com/Finxsub/syllabus/blob/e4a0f4a8330d54018a1afac0c416cbc85dd3810f/IBMS_Master_Import.md#subject-d). The 16 chapters contain 80 revision outlines, 47 board and 28 internal question summaries, and eight forecasts. Priorities describe historical chapter recurrence. They do not predict the next exam.
+
+Important contains 20 pathology and 29 microbiology records. 60 practical images and 42 reference photographs. 160 labelled points across 69 pathology images. Scored modes exclude the uncertain opening pathology field and the cabinet with conflicting labels on microbiology page 4, leaving 100 spotter images, 157 feature prompts, 50 diagnosis cases and 51 viva questions. The twelve tumors have three cases and three viva questions each.
 
 The uploads establish the supplied material, not a current official syllabus or exam frequency. See [course evidence](docs/coverage.md), [clinical review](docs/pathology-review.md), [landmark conventions](docs/pins.md) and [image provenance](docs/extra.md). No independent clinical review has been obtained. Source captions remain in the archive, including the discrepant diffuse astrocytoma grade. The app discusses the discrepancy. Do not use study answers for clinical decisions.
 
@@ -40,6 +44,7 @@ Read [PLAN.md](PLAN.md) and the latest git log. Keep edits on main. The gh-pages
 | site/data/pathology.json | Topic ID, physical pages, category, behavior, identification points, typical morphology, differential, scenarios and viva. |
 | site/data/microbiology.json | Compact rows with page number, title, group, recognition clue, explanation and distinction. |
 | site/data/media.json, pins.json, extra.json | Display dimensions, positions and reference cases. Source links and image-specific licence terms live in the credits and provenance files. |
+| site/theory.js, site/data/theory.json | Written revision, chapter filters, source question references, progress, mock papers and links to practicals. |
 | site/app.js, style.css | Hash routing, search, atlas, comparison, digital zoom, landmarks, notes, progress and persistence. |
 | site/quiz.js, quiz.css | Practice settings, question decks, timers, grading and retries. |
 | site/fonts, site/data/icons.json | Local Inter, DM Sans, Manrope, and Lucide icons with licence files. |
@@ -71,7 +76,7 @@ python scripts/offline.py Pathscope.html
 python scripts/smoke.py Pathscope.html
 ```
 
-The browser tests exercise each practice format, actual scoring, all image decodes, search, pair changes, bookmarks, label visibility and narrow-screen hit targets. The offline test serves only the single bundled file, then disconnects Chromium. It does not test a particular phone's file manager.
+The browser tests exercise each practice format, actual scoring, all image decodes, theory search, mock navigation, chapter review, ungraded exclusions, pair changes, bookmarks, label visibility and narrow-screen hit targets. The offline test serves only the single bundled file, then disconnects Chromium. It does not test a particular phone's file manager.
 
 After committing and pushing reviewed main changes, an authorized publisher runs the following. The scripts push new fast-forward commits without switching branches. The web publication contains only the committed site tree. The downloadable file is generated from the working tree, so start with a clean checkout.
 
@@ -96,4 +101,4 @@ python scripts/study_map.py
 graphify explain 'renderStudy()'
 ```
 
-The standard graph and report describe code relationships. The companion study-map.json and study-map.html include explicit joins from the runtime loader to topic groups, topics, original PDFs, course photographs, reference images and pin labels. They do not infer medical relationships from pixels. Rebuild after code or content changes. Only commit the graph outputs listed in .gitignore, never tool caches.
+The standard graph and report describe code relationships. The companion study-map.json and study-map.html include explicit joins from the runtime loader to topic groups, topics, original PDFs, course photographs, reference images pin labels, theory outlines, exam records and mock sets. They do not infer medical relationships from pixels. Rebuild after code or content changes. Only commit the graph outputs listed in .gitignore, never tool caches.

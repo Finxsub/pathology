@@ -46,3 +46,29 @@ for key, points in pins.items():
     for x,y,title,explanation in points:
         assert 0<x<100 and 0<y<100 and title and explanation, key
 print(f"{len(path)} pathology + {len(micro)} microbiology topics, {len(media)} course images, {len(extra)} extras, {sum(map(len,pins.values()))} landmarks")
+
+theory=read('theory')
+chapters=theory['chapters']
+ids={c['id'] for c in chapters}
+assert len(ids)==len(chapters)==16
+assert {c['block'] for c in chapters}=={'General','MSK','Neuro'}
+assert {s for c in chapters for s in c['slides']}=={t['id'] for t in path}
+assert sum(len(c['notes']) for c in chapters)==80
+assert {c['forecast']['id'] for c in chapters if 'forecast' in c}=={f'D0{i}' for i in range(1,9)}
+totals={}
+questions=[q for c in chapters for q in c['questions']]
+assert len({q['id'] for q in questions})==len(questions)==75
+assert sum(q['kind']=='Board' for q in questions)==47
+for c in chapters:
+    assert c['notes'] and all(n['title'] and len(n['points'])>=3 for n in c['notes'])
+    board=[q for q in c['questions'] if q['kind']=='Board']
+    assert len({q['paper'] for q in board})==c.get('count',0)
+    for q in board:
+        totals[q['paper']]=totals.get(q['paper'],0)+int(q['marks'])
+assert sorted(totals.values())==[20]*8,totals
+assert len(theory['mocks'])==6
+for mock in theory['mocks']:
+    assert [q['number'] for q in mock]==['12','13','14a','14b','14c','14d']
+    assert all(q['chapter'] in ids for q in mock)
+    assert sum(int(m) for q in mock for m in q['marks'].split('+'))==20
+print('16 chapters, 80 outlines, 75 historical questions, 8 forecasts and 6 complete mocks')

@@ -38,6 +38,17 @@ for file in sorted((sources/'pdf').glob('*.pdf')):
                 image=Image.composite(image,Image.new('RGB',image.size,'black'),opacity.resize(image.size))
             records[key]['images'].append(record)
             if prefix=='m' and n==1: continue
+            # Embedded lab photographs omit the page's orientation. Apply
+            # the deck's quarter turns without resampling or tilting labels.
+            if prefix=='m':
+                if n in {3,4,5,7,16,18,19,20,27}:
+                    image=image.transpose(Image.Transpose.ROTATE_270)
+                elif n==17:
+                    image=image.transpose(Image.Transpose.ROTATE_180)
+                elif n in {21,24}:
+                    image=image.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
+                elif tag=='m28-1':
+                    image=image.transpose(Image.Transpose.ROTATE_90)
             image.thumbnail((2000,1800))
             image.save(media/f'{tag}.webp', quality=92, method=4)
             web[tag]={'width':image.width,'height':image.height,'src':f'media/{tag}.webp','page':key}

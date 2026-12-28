@@ -29,10 +29,41 @@ with sync_playwright() as p:
         click('[data-act="'+action+'"]')
     def q(action):
         click('[data-q="'+action+'"]')
+    page.wait_for_selector('.t-tile')
+    assert page.locator('.t-tile').count()==16
+    click('a[href="#theory/first"]')
+    page.wait_for_function("document.querySelectorAll('.t-tile').length===6")
+    click('a[href="#theory/shock"]')
+    page.wait_for_selector('.t-done input')
+    assert 'hypoperfusion' in page.locator('.t-paper details[open]').first.inner_text()
+    click('.t-papers summary')
+    assert 'Q018' in page.locator('.t-papers details[open]').inner_text()
+    click('.t-done input')
+    click('.crumb a')
+    page.wait_for_selector('.t-guide')
+    assert '1 / 16 reviewed' in page.locator('.t-guide').inner_text()
+    act('search')
+    page.fill('#modal input','rickets')
+    click('.results a[href^="#theory/bone/"]')
+    page.wait_for_selector('.t-paper details[open]')
+    assert 'rickets' in page.locator('.t-paper details[open] summary').first.inner_text().lower()
+    click('a[href="#theory/mock/1"]')
+    page.wait_for_selector('.t-paper article')
+    click('a[href="#theory/mock/6"]')
+    page.wait_for_selector('.t-paper h2:text("Set 6")')
+    assert page.locator('.t-paper article').count()==6
+    click('.navitem[href="#atlas"]')
     page.wait_for_selector('.card')
     assert page.locator('.card').count()==20
     act('subject:Microbiology')
     assert page.locator('.card').count()==29
+    assert page.evaluate("study.topics.filter(t=>!t.graded).map(t=>t.id)")==['p2','m4']
+    assert page.evaluate("study.topics.filter(t=>t.graded).flatMap(t=>t.images).length")==100
+    click('.card a[href="#slide/m4"]')
+    page.wait_for_selector('.route-slide')
+    assert 'Fume Hood' in page.locator('main').inner_text()
+    assert not page.locator('.heading a[href^="#spotter"]').count()
+    click('.navitem[href="#atlas"]')
     act('subject:Pathology')
     act('search')
     page.fill('#modal input','keratin pearl')
@@ -72,7 +103,7 @@ with sync_playwright() as p:
     # Every route is tested at phone, tablet and/or desktop size.
     for width in [320,390,768,1100,1412]:
         page.set_viewport_size({'width':width,'height':840})
-        for r in ['atlas','slide/p11','compare/p22,p23','spotter','saved']:
+        for r in ['theory','atlas','theory/eye-ent','slide/p11','theory/mock/3','compare/p22,p23','spotter','saved']:
             goto(r)
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),(width,r)
     page.set_viewport_size({'width':390,'height':842})
@@ -137,5 +168,5 @@ with sync_playwright() as p:
           }
         }""",mode)
     assert not errors,errors
-    print('PASS', 'offline' if offline else 'server', verdict, '5 widths, all practice modes, scoring, bookmarks, search and compare')
+    print('PASS', 'offline' if offline else 'server', verdict, '5 widths, all practice modes, scoring, bookmarks, search, compare, theory and mocks')
     browser.close()
