@@ -268,3 +268,8 @@ dialog::backdrop{background:#030407d9;backdrop-filter:blur(4px)}
  .two .spec button{line-height:1.18}
 }
 @media(min-width:1190px){.two .spec{min-height:65px}}
+/* Reserve a dedicated strip below narrow images so paging never covers a marker. */
+@media(max-width:760px) {
+ .two .photo {height:calc(44vw + 34px);padding-bottom:34px}
+ .two .controls {bottom:5px}
+}
