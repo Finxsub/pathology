@@ -1,0 +1,132 @@
+{
+  "p2-0": [
+    [52, 25, "Pale central material", "In panel A, start with the rounded profile and its pale granular center. The page supplies no diagnostic caption."],
+    [24, 22, "Dark peripheral zone", "Compare the irregular dark material near the edge with the much paler center."],
+    [62, 86, "Surrounding tissue", "Panel B shows pink wavy tissue beneath the darker material. Describe the pattern before naming a lesion."]
+  ],
+  "p3-0": [
+    [46, 44, "Amorphous pink debris", "The field is dominated by finely granular eosinophilic material with few recognizable nuclei."],
+    [61, 65, "Loss of architecture", "Look for the absence of preserved tissue outlines here. A rim of granulomatous inflammation would help support caseation in a wider section."]
+  ],
+  "p4-0": [
+    [42.6, 46.7, "Brown pigment", "Look for brown granular pigment in the rounded cluster beneath the epithelial surface."],
+    [36, 58, "Surface epithelium", "Follow the pink outer lining to orient the section, then look deeper for the pigmented clusters."],
+    [54.5, 64, "Pigmented clusters", "Compare the patchy brown coloration with the surrounding pale pink connective tissue."]
+  ],
+  "p5-0": [
+    [70, 64, "Hyaline appearance", "Look for broad, smooth pink areas with few visible nuclei. Hyaline describes the glassy appearance on routine staining."],
+    [59, 45, "More cellular focus", "Use this more finely textured area as a contrast to the homogeneous pink material nearby."]
+  ],
+  "p6-0": [
+    [60, 65, "Appendiceal lumen", "Start at the pale space and trace outward through the mucosa into the wall."],
+    [53, 72, "Mucosal crypts", "The small gland profiles help identify bowel mucosa. Lymphoid tissue is often prominent in the appendix."],
+    [43, 81, "Appendiceal wall", "Scan the wall for inflammation. Confirm neutrophils in the muscularis propria at higher power before calling acute appendicitis."]
+  ],
+  "p7-0": [
+    [56.5, 24, "Tubular outline", "Trace the curved tubular specimen. In a fresh appendix, assess the serosa for congestion and fibrinous exudate."],
+    [41, 49, "Attached pale tissue", "The paler tissue along one side helps orient the mesoappendiceal border. Check the adjacent surface for exudate."]
+  ],
+  "p8-0": [
+    [65, 64, "Mucosal folds", "The projecting folds face the gallbladder lumen. Follow the lining toward the deeper wall."],
+    [38.4, 59.8, "Deep epithelial profile", "This small lumen lies within the wall. Look for deep mucosal outpouchings called Rokitansky–Aschoff sinuses."],
+    [45, 37, "Thick pink wall", "Trace the pink muscle bundles and surrounding fibrous tissue. Fibrosis and muscular thickening support chronic injury."],
+    [54, 61, "Inflammatory focus", "This darker cluster near the folds is a place to look for lymphocytes and plasma cells at higher power."]
+  ],
+  "p9-0": [
+    [28, 76, "Cut wall", "Inspect the pale rim of the opened gallbladder for thickening due to chronic inflammation and fibrosis."],
+    [39, 68, "Inner surface", "Follow the exposed mucosal surface and assess its folds. Gallstones can accompany chronic cholecystitis, but no definite stone is visible here."]
+  ],
+  "p10-0": [
+    [40, 48, "Granuloma", "Find the rounded pale focus. At higher power, look for clustered epithelioid macrophages."],
+    [29.5, 50.5, "Dark cellular cuff", "The small dark cells surrounding the paler aggregates form a lymphocyte-rich rim."],
+    [54, 66, "Multiple aggregates", "Several discrete and merging nodules repeat across the field. The pattern alone does not establish the cause."]
+  ],
+  "p11-0": [
+    [60.5, 26, "Dilated gland", "A large pale lumen contrasts with adjacent smaller glands. Variable gland size is typical of nodular hyperplasia."],
+    [56, 54, "Infolded gland lining", "Trace the epithelial projections into the irregular lumen. At higher power, check for a retained basal layer."],
+    [31, 55, "Fibromuscular stroma", "Pink bundles between and around the glands illustrate the stromal component of prostatic hyperplasia."]
+  ],
+  "p12-0": [
+    [72, 56, "Rounded nodule", "Look for a pale rounded area distinct from its neighbors. Multiple nodules give the cut prostate a lobulated appearance."],
+    [57.5, 62.5, "Small gland spaces", "The tiny pits give parts of the cut surface a spongy appearance. Compare them with the more solid pale areas."]
+  ],
+  "p13-0": [
+    [46, 59, "Branching stromal core", "Follow the pale branching tissue forming the axis of a papillary projection. Look for small vessels in this core."],
+    [37, 49, "Squamous covering", "The thick pink squamous epithelium covers the core. Check for orderly maturation toward the surface."],
+    [66, 62, "Papillary profile", "Another section through a projection repeats the pale core and thick epithelial covering. Compare with invasive squamous nests."]
+  ],
+  "p14-0": [
+    [26.7, 57, "Keratin pearl", "Concentric pink keratin within a squamous nest signals squamous differentiation."],
+    [45, 38, "Squamous tumor nest", "An irregular island of pink squamous cells lies within darker stroma. Look for similar islands at different depths."],
+    [49, 63, "Additional keratinization", "Scan across the field for repeated pink whorls. These support a keratinizing squamous carcinoma in this invasive pattern."]
+  ],
+  "p15-0": [
+    [66, 66, "Mature adipocytes", "The large clear profiles represent fat cells. Routine processing removes lipid, leaving an optically empty space."],
+    [46, 39.5, "Fibrous septum", "A branching pink band of connective tissue separates adjacent lobules of fat."],
+    [46, 76, "Lobular pattern", "Compare the similar-sized adipocytes across the lobules. A circumscribed mass of mature fat favors lipoma."]
+  ],
+  "p16-0": [
+    [19, 48, "Yellow cut surface", "The glossy yellow color suggests adipose tissue. Correlate with mature fat cells on microscopy."],
+    [30, 67, "Lobulation", "Trace the groove between rounded lobules. Delicate fibrous septa separate lobules microscopically."],
+    [44, 74, "Smooth contour", "Follow the rounded outer edge. A sharply outlined fatty nodule is typical of lipoma."]
+  ],
+  "p17-0": [
+    [40, 50, "Intersecting fascicles", "Follow the pink bundles as they run in different directions. This produces the characteristic whorled pattern."],
+    [52, 58, "Smooth muscle bundle", "Trace this elongated pink fascicle. At higher power, look for uniform spindle cells with blunt-ended nuclei."],
+    [42, 31, "Vessel profile", "This small lumen has a pink wall. Separate vessel profiles from the solid muscle bundles around them."]
+  ],
+  "p18-0": [
+    [37, 31, "Pale solid nodule", "The rounded gray-white mass has a solid cut surface. Look for the subtle swirling pattern of muscle bundles."],
+    [52, 41, "Circumscribed border", "Follow the smooth curved interface between the nodule and surrounding tissue."],
+    [41, 79, "Second cut profile", "Compare this solid oval profile with the upper mass. Follow the pale margin around its edge."]
+  ],
+  "p19-0": [
+    [44, 27.5, "Wavy spindle nuclei", "The thin purple nuclei bend and taper. Look for the same undulating shape elsewhere in the field."],
+    [35, 60, "Loose background", "Pale, delicate stroma separates scattered spindle cells. Compare this loose arrangement with the compact fascicles of leiomyoma."],
+    [63, 74, "Wavy bundles", "Follow the short undulating pink strands among the scattered elongated cells."]
+  ],
+  "p20-0": [
+    [59.2, 29, "Giant cell profile", "Find the large dark rounded cell against the pink background. Higher power is needed to resolve the many nuclei."],
+    [44, 55, "Stromal background", "Smaller cells occupy the space between giant cells. In giant cell tumor of bone, the mononuclear stromal cells are the neoplastic component."],
+    [65.6, 49.8, "Scattered giant cells", "Look for repeated large dark profiles distributed through the cellular background."]
+  ],
+  "p21-0": [
+    [50, 47, "Basaloid nest", "The dark rounded island is made of crowded basaloid cells. Compare its color with the surrounding pink stroma."],
+    [41.8, 49.2, "Retraction cleft", "Follow the pale slit separating the tumor island from its stroma. This is a useful clue to basal cell carcinoma."],
+    [59.7, 41, "Nest margin", "At higher power, inspect the edge of this smaller island for peripheral nuclear palisading."],
+    [35.5, 38, "Surface epithelium", "Use the epidermal surface as a landmark to locate the deeper tumor islands."]
+  ],
+  "p22-0": [
+    [47, 48, "Scattered glial nuclei", "Small dark nuclei are dispersed through a pale background. Assess cellularity and nuclear atypia at higher power."],
+    [60, 40, "Diffuse growth pattern", "The cellular tissue blends into the paler area without a sharp boundary here. A single field cannot establish the molecular type or grade."]
+  ],
+  "p23-0": [
+    [59, 21, "Prominent vessel", "This large blood-filled channel orients the field. True microvascular proliferation requires multilayered endothelial growth."],
+    [46, 45, "Crowded nuclei", "Look for the dark band of closely packed nuclei beside the paler focus. Check for pseudopalisading around necrosis at higher power."],
+    [61, 55, "Variable cellularity", "Compare nuclear spacing here with the denser band. Confirm pleomorphism and mitotic activity on higher power."]
+  ],
+  "p24-0": [
+    [46, 26, "Meningothelial whorl", "Trace the cells in concentric rings around the central focus. Repeated whorls are a strong clue to meningioma."],
+    [38.5, 57, "Dark rounded body", "Inspect this basophilic focus for concentric mineralization. A laminated calcified whorl is a psammoma body."],
+    [60, 55, "Overlapping whorls", "Several curved bundles form neighboring whorls. Contrast this pattern with the parallel nuclear rows of schwannoma."]
+  ],
+  "p25-0": [
+    [52, 47, "Pale band between nuclei", "Look for parallel nuclear rows bordering a pink fibrillary zone. This is the pattern to confirm for a Verocay body."],
+    [60.5, 39, "Compact spindle cells", "The more closely packed fascicles suggest an Antoni A area. Look for nuclear palisading at higher power."],
+    [42, 51, "Looser zone", "Compare the spacing between cells with the more compact bundles. Search for loose, less cellular Antoni B tissue across a wider section."]
+  ],
+  "p26-0": [
+    [40, 42, "Dense blue cell population", "Closely packed dark nuclei give this field its blue-purple appearance. Look for scant cytoplasm at higher power."],
+    [58, 43, "Rosette-like profiles", "Inspect these pale centers at higher power. A Flexner–Wintersteiner rosette requires cells arranged around a true lumen."],
+    [67, 33, "Pink stromal band", "Trace the pale pink band through the darker cell population. At higher power, look for vessels and the arrangement of tumor cells around them."]
+  ],
+  "p27-0": [
+    [56.5, 58, "Outer globe", "The smooth rounded surface helps identify the specimen as an eye. The external appearance alone cannot confirm retinoblastoma."],
+    [71, 44, "Ocular specimen", "Trace the pale curved wall of the second globe. Use the cut view to inspect the interior for a mass."]
+  ],
+  "p27-1": [
+    [33, 63, "Pale intraocular mass", "Look for the cream-colored tissue occupying part of the globe. Retinoblastoma typically forms a pale retinal mass."],
+    [61, 57, "Irregular cut surface", "Compare the pale lobulated tissue with the surrounding darker structures. Calcification requires confirmation."],
+    [17, 53, "Outer coat", "Follow the white scleral rim around the globe. Assess the tumor in relation to this wall."]
+  ]
+}
