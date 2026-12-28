@@ -1,0 +1,126 @@
+"""Run with python scripts/smoke.py http://localhost:3000/ or a bundled HTML file."""
+import sys
+import shutil
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+url=sys.argv[1] if len(sys.argv)>1 else 'http://localhost:3000/'
+offline=not url.startswith('http')
+errors=[]
+if offline:
+    html=Path(url).read_text()
+with sync_playwright() as p:
+    browser=p.chromium.launch(executable_path=shutil.which('chromium'))
+    page=browser.new_page(viewport={'width':1380,'height':940})
+    page.set_default_timeout(5000)
+    page.on('pageerror',lambda e: errors.append(str(e)))
+    page.on('response',lambda r: errors.append(str(r.status)+r.url[:130]) if r.status>=400 else None)
+    if offline:
+        # Supply only the local HTML, then disconnect and exercise the entire app.
+        url='http://localhost:39189/portable'
+        page.route('**/*',lambda route:route.fulfill(body=html,content_type='text/html') if route.request.url==url else route.abort())
+    page.goto(url,wait_until='load')
+    if offline:page.context.set_offline(True)
+    def goto(route):
+        page.evaluate('r=>location.hash=r',route)
+        page.wait_for_function('r=>document.querySelector("main").classList.contains("route-"+r)',arg=route.split('/')[0])
+    def click(selector):
+        page.locator(selector).first.click()
+    def act(action):
+        click('[data-act="'+action+'"]')
+    def q(action):
+        click('[data-q="'+action+'"]')
+    page.wait_for_selector('.card')
+    assert page.locator('.card').count()==20
+    act('subject:Microbiology')
+    assert page.locator('.card').count()==29
+    act('subject:Pathology')
+    act('search')
+    page.fill('#modal input','keratin pearl')
+    assert page.locator('.results a[href="#slide/p14"]').count()
+    click('.results a[href="#slide/p14"]')
+    page.wait_for_selector('.route-slide')
+    act('save:p14')
+    act('pin:0:0')
+    assert page.locator('.explain').is_visible()
+    act('zoom:0')
+    act('scale:1')
+    assert page.locator('#scale').inner_text()=='150%'
+    click('#modal .pin')
+    click('#modal [data-act="step:0:1"]')
+    act('close')
+    assert page.locator('.slide-foot a[target]').count()==1
+    act('step:0:-1')
+    act('notes:p14')
+    page.wait_for_function("document.querySelector('.original img').naturalWidth>0")
+    act('close')
+    goto('compare/p14,p21')
+    act('labels')
+    assert not page.locator('.pin').count()
+    act('labels')
+    act('tab:gross')
+    act('tab:viva')
+    click('details summary')
+    act('tab:cases')
+    assert page.locator('details').count()>=6
+    act('choose:0')
+    click('.results a[href="#compare/p13,p21"]')
+    page.wait_for_selector('[data-act="save:p13,p21"]')
+    act('save:p13,p21')
+    goto('saved')
+    assert page.locator('.pair-link').count()==1
+    assert page.locator('.card').count()==1
+    # Every route is tested at phone, tablet and/or desktop size.
+    for width in [320,390,768,1100,1412]:
+        page.set_viewport_size({'width':width,'height':840})
+        for r in ['atlas','slide/p11','compare/p22,p23','spotter','saved']:
+            goto(r)
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),(width,r)
+    page.set_viewport_size({'width':390,'height':842})
+    for mode in ['spotter','cases','viva','locate']:
+        goto('spotter/'+mode+'/p14,p21')
+        if mode in ['spotter','locate']:q('opt:source:external')
+        q('start')
+        if mode=='spotter':
+            q('expand')
+            q('close')
+        if mode=='locate': click('.q-locate .pin')
+        elif mode!='viva':q('pick:0')
+        q('check')
+        assert page.locator('.q-explain').is_visible()
+        if mode=='viva':q('know')
+        else:q('next')
+        q('setup')
+        goto('atlas')
+    goto('spotter/cases/p14')
+    q('start')
+    for i in range(3):
+        page.get_by_role('button',name='Squamous cell carcinoma',exact=False).first.click()
+        q('check')
+        q('next')
+    assert '3 / 3' in page.locator('.q-score').inner_text()
+    goto('saved')
+    assert '7 correct' in page.inner_text('.stats')
+    # Decode each study photograph and confirm every overlay has its explanation.
+    verdict=page.evaluate("""async()=>{
+      let frames=0,pins=0;
+      for(const topic of study.topics){
+        current=[topic];indices=[0];view='slide';activeTab='micro';
+        for(let j=0;j<topic.images.length;j++){
+          indices[0]=j;renderStudy();
+          const img=document.querySelector('.canvas img');
+          await img.decode();
+          if(img.naturalWidth!==topic.images[j].width || img.clientWidth===0)throw Error(topic.id);
+          for(const el of document.querySelectorAll('.pin')){
+            el.click();
+            if(!document.querySelector('.explain:not([hidden])'))throw Error(el.outerHTML);
+            pins++;
+          }
+          frames++;
+        }
+      }
+      return {frames,pins}
+    }""")
+    assert verdict['pins']>=160 and verdict['frames']>=102,verdict
+    assert not errors,errors
+    print('PASS', 'offline' if offline else 'server', verdict, '5 widths, all practice modes, scoring, bookmarks, search and compare')
+    browser.close()
