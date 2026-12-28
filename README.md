@@ -5,7 +5,7 @@
 ## Study workflow
 
 - Start with [Theory](https://finxsub.github.io/pathology/#theory) for General, Musculoskeletal or Neurosensory Pathology. Choose First priority for the six most recurrent chapters. Read the writing cue, try a past question, then expand the relevant answer outline. Mark reviewed to save chapter progress in the current browser.
-- [Mock papers](https://finxsub.github.io/pathology/#theory/mock/1) includes six generated 20-mark sets. Write the paper before using the review links. Forecasts are also generated practice.
+- The [Mock papers](https://finxsub.github.io/pathology/#theory/mock/1) section includes six generated 20-mark sets. Write the paper before using the review links. Forecasts are also generated practice.
 - Search notes, paper IDs, slide names or features with the search box or slash key. [Important](https://finxsub.github.io/pathology/#atlas) keeps all the original Pathology and Microbiology practicals together. Select a subject or topic group there.
 - Open a topic. Tap a number or its matching text to inspect the feature. Use the arrows to switch between the college specimen, gross views and supplemental examples. Expand for digital zoom. College notes opens the original annotated page.
 - In Compare, change either specimen using its title. Switch between microscopic findings, typical gross morphology, diagnostic prompts and viva questions. Some topics have no gross photograph. In that case the text changes and the existing photograph retains its true label.
@@ -101,4 +101,4 @@ python scripts/study_map.py
 graphify explain 'renderStudy()'
 ```
 
-The standard graph and report describe code relationships. The companion study-map.json and study-map.html include explicit joins from the runtime loader to topic groups, topics, original PDFs, course photographs, reference images pin labels, theory outlines, exam records and mock sets. They do not infer medical relationships from pixels. Rebuild after code or content changes. Only commit the graph outputs listed in .gitignore, never tool caches.
+The standard graph and report describe code relationships. The companion study-map.json and study-map.html include explicit joins from the runtime loader to topic groups, topics, original PDFs, course photographs, reference images, pin labels, theory outlines, exam records and mock sets. They do not infer medical relationships from pixels. Rebuild after code or content changes. Only commit the graph outputs listed in .gitignore, never tool caches.
