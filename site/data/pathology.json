@@ -30,13 +30,13 @@
   {
     "id":"p4","title":"Melanin pigment","group":"Cell injury & pigments","kind":"Pigment","pages":[4],
     "micro":[
-      "Identify epidermis overlying connective tissue. Inspect the basal layer for fine brown to black cytoplasmic granules.",
-      "Melanocytes synthesize pigment and transfer melanosomes to neighboring keratinocytes.",
+      "Find the intact epidermis and the darker nests beneath it. The teaching notes describe uniform nevus cells with brown-black cytoplasmic pigment.",
+      "In normal skin, melanocytes transfer melanosomes to keratinocytes. Look for fine brown granules along the basal epidermis.",
       "Pigment may also occur in dermal macrophages (melanophages), particularly after injury to the basal layer.",
       "Pigment alone does not establish a melanocytic tumor. Assess cell type, distribution and atypia separately."
     ],
     "gross":["Pigmented skin ranges from tan to deep brown or black.","Record whether pigmentation is diffuse or focal and whether a discrete lesion is present."],
-    "clues":["Fine brown-black granules","Intracellular pigment","Basal epidermis or melanophages"],
+    "clues":["Fine brown-black granules","Intracellular pigment","Pigmented nevus cell nests"],
     "differential":"Hemosiderin is coarse golden-brown pigment positive with Perls’ Prussian blue. Melanin is typically iron-negative and can be bleached.",
     "viva":[["Which stain highlights melanin?","Fontana–Masson stains argentaffin material black. Interpret it with morphology because other substances can react."],["Which enzyme initiates melanin synthesis?","Tyrosinase catalyzes the conversion of tyrosine to DOPA and subsequent oxidation to dopaquinone."]],
     "cases":[["A superficial skin section has fine dark pigment capping nuclei in basal keratinocytes. Name the pigment.","Supranuclear brown pigment in keratinocytes is typical of melanin."],["Brown granules in dermal macrophages are iron-negative, Fontana–Masson positive and bleach readily. What is the likely pigment?","These findings favor melanin in melanophages over iron-containing hemosiderin."]]
