@@ -9,14 +9,14 @@
   };
   const esc = x => String(x ?? '').replace(/[&<>"']/g, c =>
     ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
-  const eligible = t => t.id !== 'p2';
+  const eligible = t => t.graded;
   const external = img => img.id?.startsWith('x') || img.external || img.src.includes('extra/');
   let root, study, scope, cfg, run, timer;
   const icon = (name, n) => study.icon(name, n);
   const btn = (action, label, cls='', attrs='') =>
     `<button type="button" class="${cls}" data-q="${esc(action)}" ${attrs}>${label}</button>`;
   const arrow = () => icon('arrow-right', 18);
-  const atlas = () => `<a class="q-exit" href="#atlas">${icon('arrow-left',16)} Atlas</a>`;
+  const atlas = () => `<a class="q-exit" href="#atlas">${icon('arrow-left',16)} Important slides</a>`;
 
   function stop() {
     clearInterval(timer);

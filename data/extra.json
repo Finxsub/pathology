@@ -132,8 +132,8 @@
       [
         52,
         69,
-        "Inflamed wall",
-        "Dense inflammatory cells extend into the wall. At higher power, confirm neutrophils in the muscularis propria."
+        "Cellular area of the wall",
+        "Lymphoid tissue can be prominent in a normal appendix. Look deeper for neutrophils infiltrating the muscularis propria to support acute appendicitis."
       ]
     ]
   },
@@ -153,8 +153,8 @@
         "Notice the dark red, uneven mucosal surface along the opened lumen."
       ],
       [
-        65,
-        42,
+        70.8,
+        36.1,
         "Yellow material",
         "Pale material coats part of the inflamed lining. Confirm the diagnosis on a section of the wall."
       ]
@@ -245,8 +245,8 @@
         "Several nuclei share one broad expanse of pink cytoplasm within a non-necrotizing granuloma."
       ],
       [
-        64,
-        45,
+        60,
+        36,
         "Histiocyte cluster",
         "Look for cohesive groups of pale histiocytes above the airway lining. A granuloma alone does not establish its cause."
       ]
@@ -377,7 +377,7 @@
     "context": "Superficially invasive cutaneous carcinoma",
     "pins": [
       [
-        43,
+        40,
         68,
         "Invasive nest",
         "A rounded island of atypical squamous cells extends into the underlying dermis."
@@ -475,8 +475,8 @@
         "The relatively uniform yellow tissue reflects mature adipose tissue."
       ],
       [
-        80,
-        23,
+        84,
+        19,
         "Smooth contour",
         "The rounded border allowed the lesion to shell out from surrounding tissue."
       ]
@@ -860,8 +860,8 @@
     "context": "Psammomatous meningioma",
     "pins": [
       [
-        32,
-        78,
+        28.5,
+        79,
         "Psammoma body",
         "Note the concentric mineralized rings within this rounded body."
       ],

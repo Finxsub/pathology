@@ -47,7 +47,7 @@ const pairKey = a => a.map(t=>t.id).sort().join(',');
 const practice = (arr,mode='spotter') => 'spotter/'+mode+'/'+arr.map(t=>t.id).join(',');
 const aliases={p14:'SCC',p21:'BCC rodent ulcer',p11:'BPH',p20:'GCT osteoclastoma',p23:'GBM glioblastoma multiforme',p17:'fibroid',p25:'neurilemmoma',p26:'RB',m26:'TSI',m27:'AST'};
 async function load() {
-  const keys=['icons','pathology','microbiology','pins','media','extra'];
+  const keys=['icons','pathology','microbiology','pins','media','extra','theory'];
   const data=await Promise.all(keys.map(async key=>{
     if(window.bundle) return window.bundle.data[key];
     const r=await fetch('data/'+key+'.json');
@@ -55,6 +55,7 @@ async function load() {
     return r.json();
   }));
   const [symbols,path,micro,pins,media,extra]=data;
+  theory=data.at(-1);
   icons=symbols;
   const lab=micro.map(([n,title,group,clue,detail,differential])=>({
     id:'m'+n,title,group,kind:'Microbiology',pages:[n],clues:[clue,detail],differential,micro:[clue,detail],gross:[],cases:[],viva:[]
@@ -62,6 +63,7 @@ async function load() {
   topics=[...path,...lab];
   for(const t of topics){
     const isPath=t.id.startsWith('p');
+    t.graded=!['p2','m4'].includes(t.id);
     t.subject=isPath?'Pathology':'Microbiology';
     t.tumor=isPath&&Number(t.id.slice(1))>=13;
     const keys=t.pages.map(n=>t.id[0]+n);
@@ -74,11 +76,11 @@ async function load() {
   route();
 }
 function navbar(){
-  const items=[['atlas','layout-grid','Atlas'],['compare','columns-2','Compare'],['spotter','scan-eye','Spotter'],['saved','bookmark','Saved']];
+  const items=[['theory','book-open','Theory'],['atlas','star','Important'],['compare','columns-2','Compare'],['spotter','scan-eye','Spotter'],['saved','bookmark','Saved']];
   $('#header').innerHTML=`<div class="wrap bar">
-    <a class="brand" href="#atlas"><img src="${mediaUrl('logo.svg')}" width="39" alt="">Pathscope<span>by Subash</span></a>
+    <a class="brand" href="#theory"><img src="${mediaUrl('logo.svg')}" width="39" alt="">Pathscope<span>by Subash</span></a>
     <nav>${items.map(([id,i,n])=>`<a class="navitem ${id===(view==='slide'?'atlas':view)?'active':''}" href="#${id}">${icon(i)}${n}</a>`).join('')}</nav>
-    <button class="search" data-act="search" aria-label="Search slides and features">${icon('search',17)}<span>Search slides, features…</span><kbd>/</kbd></button>
+    <button class="search" data-act="search" aria-label="Search theory and slides">${icon('search',17)}<span>Search notes, slides…</span><kbd>/</kbd></button>
   </div>`;
 }
 const groups = {
@@ -106,22 +108,22 @@ function card(t) {
 }
 function groupBlock(name,arr,study=true) {
   return `<section class="group"><h2>${name}<span class="count">${arr.length}</span>
-   ${study?`<a class="study" href="#${practice(arr)}">Study set ${icon('arrow-right',16)}</a>`:''}</h2>
+   ${study&&arr.some(t=>t.graded)?`<a class="study" href="#${practice(arr)}">Study set ${icon('arrow-right',16)}</a>`:''}</h2>
    <div class="tiles">${arr.map(card).join('')}</div></section>`;
 }
 function atlas() {
   const deck=topics.filter(t=>t.subject===subject&&(!filter||t.group===filter));
   const pair = filter?deck.slice(0,2):subject==='Microbiology'?[find('m11'),find('m12')]:[find('p14'),find('p21')];
   if(pair.length===1)pair.push(find('p17'));
-  const title=heading(['M1 practicals',subject],'Slide atlas',link('compare/'+pair.map(t=>t.id).join(','),'columns-2','Compare slides')+link(practice(deck),'scan-eye','Start spotter',true));
+  const title=heading(['M1 practicals',subject],'Important slides',link('compare/'+pair.map(t=>t.id).join(','),'columns-2','Compare slides')+link(practice(deck),'scan-eye','Start spotter',true));
   const choose=`<div class="mobile-filters"><select aria-label="Subject" id="subject">${Object.keys(groups).map(k=>`<option ${subject===k?'selected':''}>${k}</option>`).join('')}</select><select id="group" aria-label="Topic group">${['',...groups[subject]].map(k=>`<option value="${k}" ${k===filter?'selected':''}>${k||'All topics'}</option>`).join('')}</select></div>`;
   app.innerHTML=title+choose+`<div class="browse">${side()}<div>${groups[subject].filter(g=>!filter||filter===g).map(g=>groupBlock(g,deck.filter(t=>t.group===g))).join('')}</div></div>`;
 }
 function bookmarks() {
-  const savedTopics=topics.filter(t=>saved(t.id)), missed=topics.filter(t=>personal.stats[t.id]?.miss);
+  const savedTopics=topics.filter(t=>saved(t.id)), missed=topics.filter(t=>t.graded&&personal.stats[t.id]?.miss);
   const pairs=personal.saved.filter(k=>k.includes(',')).map(k=>k.split(',').map(find)).filter(a=>a.every(Boolean));
   const progress=Object.values(personal.stats), score=progress.reduce((n,s)=>n+s.right,0), attempts=progress.reduce((n,s)=>n+s.total,0);
-  app.innerHTML=heading(['M1 practicals','Revision'],'Saved',link('atlas','layout-grid','Browse atlas')+(missed.length?link(practice(missed),'rotate-ccw','Retry misses',true):''))+
+  app.innerHTML=heading(['M1 practicals','Revision'],'Saved',link('atlas','star','Important slides')+(missed.length?link(practice(missed),'rotate-ccw','Retry misses',true):''))+
    `<div class="stats">${progress.length} topics practised <b>·</b> ${score} / ${attempts} correct <b>·</b> ${missed.length} to review</div>`+
    (pairs.length?`<section class="group"><h2>Saved pairs</h2>${pairs.map(a=>`<div class="pair-link"><a href="#compare/${pairKey(a)}">${icon('columns-2')}${a[0].title} &amp; ${a[1].title}</a>${small('save:'+pairKey(a),'x','Remove pair')}</div>`).join('')}</section>`:'')+
    (missed.length?groupBlock('Review next',missed):'')+(savedTopics.length?groupBlock('Bookmarks',savedTopics):'')+
@@ -143,16 +145,18 @@ function showDialog(html,css=''){
 }
 function search(slot=-1){
   const options=topics.filter(t=>slot<0 || (t.subject===current[0].subject&&t.id!==current[1-slot]?.id));
-  showDialog(`<div class="dialogbar">${icon('search')}<input type="search" placeholder="${slot<0?'Search slides, features…':'Choose a slide…'}" aria-label="Find a slide" autofocus>${small('close','x','Close')}</div><div class="results"></div>`);
+  showDialog(`<div class="dialogbar">${icon('search')}<input type="search" placeholder="${slot<0?'Search notes, slides…':'Choose a slide…'}" aria-label="${slot<0?'Find notes or slides':'Find a slide'}" autofocus>${small('close','x','Close')}</div><div class="results"></div>`);
   const input=$('#modal input');
   function update(){
     const query=input.value.trim().toLowerCase().split(/\s+/);
     const matches=options.filter(t=>query.every(word=>t.query.includes(word))).sort((a,b)=>Number(b.title.toLowerCase().includes(query.join(' ')))-Number(a.title.toLowerCase().includes(query.join(' '))));
-    $('.results').innerHTML=matches.map(t=>{
+    const slides=matches.map(t=>{
       const a=[...current];a[slot]=t;
       const hash=slot<0?'slide/'+t.id:'compare/'+a.map(x=>x.id).join(',');
       return `<a href="#${hash}"><img src="${mediaUrl(t.images[0].src)}" alt="" loading="lazy"><div>${t.title}<small>${t.group}</small></div>${icon('chevron-right',16)}</a>`;
-    }).join('')||'<p class="empty">No matching slides</p>';
+    }).join('');
+    const notes=slot<0?theoryResults(query):'';
+    $('.results').innerHTML=(view==='theory'?notes+slides:slides+notes)||'<p class="empty">No matches</p>';
   }
   input.oninput=update;
   input.onkeydown=e=>{if(e.key==='Enter')$('.results a')?.click();};
@@ -213,7 +217,7 @@ function renderStudy(){
   const title=heading([back,b?'Compare':a.group],head,
     (!b?link('compare/'+a.id+','+related(a).id,'columns-2','Compare'):'')+
     button('save:'+key,saved(key)?'bookmark-check':'bookmark',saved(key)?'Saved':b?'Save pair':'Save')+
-    (current.some(t=>t.id!=='p2')?link(practice(current),'scan-eye',b?'Practice pair':'Practise',true):''));
+    (current.some(t=>t.graded)?link(practice(current),'scan-eye',b?'Practice pair':'Practise',true):''));
   const tool=path?`<div class="toolbar">${b?small('swap','arrow-left-right','Swap slides'):''}<button class="labels" data-act="labels" aria-pressed="${labels}">Show labels <b></b></button></div>`:'';
   app.innerHTML=title+`<div class="study-layout ${b?'two':'one'}">
     <div class="viewers">${current.map(slide).join('')}</div>
@@ -272,13 +276,15 @@ function route(){
   if(modal.open)modal.close();
   window.quiz?.stop();
   const [name,arg='',ids='']=location.hash.slice(1).split('/');
-  view=name||'atlas';
+  view=name||'theory';
   const resolve=ids=>[...new Set(ids.split(',').map(find).filter(Boolean))];
   current=resolve(arg);
   indices=[0,0];activeTab='micro';
   navbar();
   app.className='wrap route-'+view;
-  if(view==='compare'){
+  window.scrollTo(0,0);
+  if(view==='theory')renderTheory(arg,ids);
+  else if(view==='compare'){
     const a=current[0]||find('p14'),b=current[1];
     current=[a,b&&b.subject===a.subject?b:related(a)];
     renderStudy();
@@ -290,10 +296,9 @@ function route(){
   }else if(view==='saved')bookmarks();
   else if(view==='spotter'){
     const deck=resolve(ids);
-    window.quiz.open((deck.length?deck:topics).filter(t=>t.id!=='p2'),arg||'spotter');
+    window.quiz.open((deck.length?deck:topics).filter(t=>t.graded),arg||'spotter');
   }else atlas();
   document.title=(app.querySelector('h1')?.textContent||'Spotter')+' · Pathscope';
-  window.scrollTo(0,0);
 }
 function selectSubject(value){subject=value;filter='';atlas();}
 document.addEventListener('change',e=>{
