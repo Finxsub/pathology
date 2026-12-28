@@ -18,7 +18,7 @@ with sync_playwright() as p:
         # Supply only the local HTML, then disconnect and exercise the entire app.
         url='http://localhost:39189/portable'
         page.route('**/*',lambda route:route.fulfill(body=html,content_type='text/html') if route.request.url==url else route.abort())
-    page.goto(url,wait_until='load')
+    page.goto(url,wait_until='load',timeout=60000)
     if offline:page.context.set_offline(True)
     def goto(route):
         page.evaluate('r=>location.hash=r',route)

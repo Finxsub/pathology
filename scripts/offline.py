@@ -43,7 +43,7 @@ window.bundle={files,data:STUDY_DATA};
 js=js.replace('MEDIA_JSON',literal(media)).replace('CREDIT_HTML',literal(credits))
 js=js.replace('DATA_EXTRA',literal(data['extra'])).replace('STUDY_DATA',literal(data))
 logo=data_uri(root/'logo.svg')
-js=js.replace('LOGO',literal(logo))
+js=js.replace('=LOGO;', '='+literal(logo)+';')
 page=page.replace('href="logo.svg"',f'href="{logo}"')
 page=page.replace('<script src="quiz.js" defer></script>','<script>{'+js+'}</script><script>'+(root/'quiz.js').read_text()+'</script>')
 page=page.replace('<script src="app.js" defer></script>','<script>'+(root/'app.js').read_text()+'</script>')
