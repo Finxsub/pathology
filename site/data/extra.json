@@ -1,0 +1,968 @@
+[
+  {
+    "id": "x5",
+    "topic": "p3",
+    "src": "media/extra/x5.webp",
+    "type": "micro",
+    "width": 1165,
+    "height": 829,
+    "context": "Caseation in a tuberculoid granuloma",
+    "pins": [
+      [
+        68,
+        26,
+        "Caseous center",
+        "Nuclei and normal architecture disappear in this pale, granular pink zone."
+      ],
+      [
+        25,
+        68,
+        "Cellular rim",
+        "Crowded inflammatory cells at the edge contrast with the sparsely cellular center."
+      ]
+    ]
+  },
+  {
+    "id": "x62",
+    "topic": "p3",
+    "src": "media/extra/x62.webp",
+    "type": "micro",
+    "width": 1600,
+    "height": 1093,
+    "context": "Pulmonary tuberculosis · necrotizing granuloma",
+    "pins": [
+      [
+        61,
+        47,
+        "Necrotic debris",
+        "The pink center contains debris rather than recognizable lung architecture."
+      ],
+      [
+        77,
+        77,
+        "Viable peripheral cells",
+        "Cells with intact dark nuclei gather along the boundary of necrosis."
+      ]
+    ]
+  },
+  {
+    "id": "x612",
+    "topic": "p4",
+    "src": "media/extra/x612.jpg",
+    "type": "micro",
+    "width": 760,
+    "height": 570,
+    "context": "Melanin in a pigmented melanoma",
+    "pins": [
+      [
+        56,
+        16,
+        "Melanin granules",
+        "Look for fine brown pigment in the cytoplasm. This example is from melanoma, but melanin alone cannot establish malignancy."
+      ],
+      [
+        40,
+        37,
+        "Nuclear contrast",
+        "Compare the darker purple nucleus with the brown granules nearby. In an unknown specimen, brown pigments can require special stains."
+      ]
+    ]
+  },
+  {
+    "id": "x611",
+    "topic": "p5",
+    "src": "media/extra/x611.jpg",
+    "type": "micro",
+    "width": 900,
+    "height": 664,
+    "context": "Hyaline change in a uterine leiomyoma",
+    "pins": [
+      [
+        31,
+        48,
+        "Hyalinized area",
+        "The glassy pink material contains few nuclei. Identify the change by comparing areas within the same field."
+      ],
+      [
+        82,
+        64,
+        "Cellular focus",
+        "Denser blue nuclei contrast with the sparsely cellular pink zone to the left."
+      ]
+    ]
+  },
+  {
+    "id": "x613",
+    "topic": "p5",
+    "src": "media/extra/x613.jpg",
+    "type": "micro",
+    "width": 600,
+    "height": 900,
+    "context": "Hyalinized scar in a lymph node",
+    "pins": [
+      [
+        55,
+        49,
+        "Hyaline scar",
+        "Look for broad, pale, nearly homogeneous bands within the node."
+      ],
+      [
+        31,
+        77,
+        "Lymphoid tissue",
+        "The surrounding tightly packed lymphocytes accentuate the loss of cellularity within the scar."
+      ]
+    ]
+  },
+  {
+    "id": "x364",
+    "topic": "p6",
+    "src": "media/extra/x364.webp",
+    "type": "micro",
+    "width": 1600,
+    "height": 1200,
+    "context": "Acute appendicitis · low power",
+    "pins": [
+      [
+        13,
+        87,
+        "Luminal debris",
+        "Inflammatory exudate collects in the lumen next to the crypts."
+      ],
+      [
+        52,
+        69,
+        "Inflamed wall",
+        "Dense inflammatory cells extend into the wall. At higher power, confirm neutrophils in the muscularis propria."
+      ]
+    ]
+  },
+  {
+    "id": "x114",
+    "topic": "p6",
+    "src": "media/extra/x114.webp",
+    "type": "gross",
+    "width": 1600,
+    "height": 657,
+    "context": "Acute appendicitis · opened appendix",
+    "pins": [
+      [
+        35,
+        33,
+        "Congested lining",
+        "Notice the dark red, uneven mucosal surface along the opened lumen."
+      ],
+      [
+        65,
+        42,
+        "Yellow material",
+        "Pale material coats part of the inflamed lining. Confirm the diagnosis on a section of the wall."
+      ]
+    ]
+  },
+  {
+    "id": "x135",
+    "topic": "p8",
+    "src": "media/extra/x135.webp",
+    "type": "micro",
+    "width": 1600,
+    "height": 1067,
+    "context": "Chronic recurrent cholecystitis",
+    "pins": [
+      [
+        35,
+        48,
+        "Thickened wall",
+        "Broad pink smooth muscle and connective tissue dominate the section."
+      ],
+      [
+        71,
+        24,
+        "Inflammatory infiltrate",
+        "Small dark cells cluster under the mucosal folds in this inflamed gallbladder."
+      ]
+    ]
+  },
+  {
+    "id": "x136",
+    "topic": "p8",
+    "src": "media/extra/x136.webp",
+    "type": "gross",
+    "width": 1080,
+    "height": 1600,
+    "context": "Chronic calculous cholecystitis",
+    "pins": [
+      [
+        42,
+        91,
+        "Gallstones",
+        "Multiple pale, faceted calculi lie below the opened organ."
+      ],
+      [
+        22,
+        49,
+        "Gallbladder wall",
+        "Trace the substantial pale wall around the darker inner lining. Correlate with fibrosis on microscopy."
+      ]
+    ]
+  },
+  {
+    "id": "x379",
+    "topic": "p10",
+    "src": "media/extra/x379.webp",
+    "type": "micro",
+    "width": 1360,
+    "height": 1024,
+    "context": "Non-necrotizing lymph node granuloma",
+    "pins": [
+      [
+        48,
+        54,
+        "Epithelioid histiocytes",
+        "A discrete collection of larger, pale cells replaces the normal lymphocyte-rich background."
+      ],
+      [
+        80,
+        24,
+        "Lymphocytes",
+        "Small deeply staining nuclei surround the paler aggregate. There is no obvious caseous center here."
+      ]
+    ]
+  },
+  {
+    "id": "x67",
+    "topic": "p10",
+    "src": "media/extra/x67.webp",
+    "type": "micro",
+    "width": 1600,
+    "height": 1077,
+    "context": "Sarcoidosis · airway granulomas",
+    "pins": [
+      [
+        34,
+        29,
+        "Giant cell",
+        "Several nuclei share one broad expanse of pink cytoplasm within a non-necrotizing granuloma."
+      ],
+      [
+        64,
+        45,
+        "Histiocyte cluster",
+        "Look for cohesive groups of pale histiocytes above the airway lining. A granuloma alone does not establish its cause."
+      ]
+    ]
+  },
+  {
+    "id": "x211",
+    "topic": "p11",
+    "src": "media/extra/x211.webp",
+    "type": "micro",
+    "width": 1600,
+    "height": 1046,
+    "context": "Nodular prostatic hyperplasia",
+    "pins": [
+      [
+        37,
+        47,
+        "Glandular nodule",
+        "Many small glands are grouped together in a rounded nodule."
+      ],
+      [
+        54,
+        22,
+        "Dilated gland",
+        "The irregular folded contour of this larger lumen contrasts with nearby smaller glands."
+      ]
+    ]
+  },
+  {
+    "id": "x210",
+    "topic": "p11",
+    "src": "media/extra/x210.webp",
+    "type": "gross",
+    "width": 1064,
+    "height": 1600,
+    "context": "Prostatic enlargement · median lobe",
+    "pins": [
+      [
+        81,
+        25,
+        "Prominent median lobe",
+        "The rounded mass of prostate tissue projects upward near the outlet."
+      ],
+      [
+        61,
+        29,
+        "Urethral course",
+        "A dark instrument passes through the urethra. Tissue enlargement here can obstruct urinary flow."
+      ]
+    ]
+  },
+  {
+    "id": "x609",
+    "topic": "p13",
+    "src": "media/extra/x609.jpg",
+    "type": "micro",
+    "width": 900,
+    "height": 847,
+    "context": "Vocal cord squamous papilloma",
+    "pins": [
+      [
+        61,
+        47,
+        "Fibrovascular core",
+        "The pale center of a cross-cut papillary frond contains supporting stroma and vessels."
+      ],
+      [
+        86,
+        31,
+        "Squamous covering",
+        "Follow the broad, orderly pink-purple epithelial cuff around the lighter core."
+      ]
+    ]
+  },
+  {
+    "id": "x550",
+    "topic": "p13",
+    "src": "media/extra/x550.jpg",
+    "type": "micro",
+    "width": 977,
+    "height": 624,
+    "context": "Squamous papilloma · low power",
+    "pins": [
+      [
+        38,
+        43,
+        "Projecting fronds",
+        "Rounded, branching epithelial projections produce the papillary outline."
+      ],
+      [
+        30,
+        30,
+        "Branching support",
+        "Trace the slender stromal axis into the fronds. Assess surface maturation and invasion at higher power."
+      ]
+    ]
+  },
+  {
+    "id": "x608",
+    "topic": "p14",
+    "src": "media/extra/x608.jpg",
+    "type": "micro",
+    "width": 900,
+    "height": 685,
+    "context": "Laryngeal squamous cell carcinoma",
+    "pins": [
+      [
+        74,
+        45,
+        "Keratin pearl",
+        "Concentrically layered pink keratin occupies the center of a squamous nest."
+      ],
+      [
+        35,
+        38,
+        "Squamous maturation",
+        "Cells encircle smaller foci of keratin. This supports squamous differentiation."
+      ]
+    ]
+  },
+  {
+    "id": "x320",
+    "topic": "p14",
+    "src": "media/extra/x320.webp",
+    "type": "micro",
+    "width": 1535,
+    "height": 1134,
+    "context": "Superficially invasive cutaneous carcinoma",
+    "pins": [
+      [
+        43,
+        68,
+        "Invasive nest",
+        "A rounded island of atypical squamous cells extends into the underlying dermis."
+      ],
+      [
+        23,
+        33,
+        "Surface epithelium",
+        "Orient to the keratinized epidermis before looking for deeper nests."
+      ]
+    ]
+  },
+  {
+    "id": "x321",
+    "topic": "p14",
+    "src": "media/extra/x321.webp",
+    "type": "micro",
+    "width": 1535,
+    "height": 1017,
+    "context": "Invasive squamous cell carcinoma · higher power",
+    "pins": [
+      [
+        38,
+        57,
+        "Nuclear variation",
+        "Compare nuclear sizes and shapes among these crowded keratinocytes."
+      ],
+      [
+        69,
+        68,
+        "Squamous cytoplasm",
+        "Polygonal cells with abundant pink cytoplasm form cohesive infiltrating groups."
+      ]
+    ]
+  },
+  {
+    "id": "x81",
+    "topic": "p15",
+    "src": "media/extra/x81.webp",
+    "type": "micro",
+    "width": 1600,
+    "height": 1067,
+    "context": "Lipoma · intermediate power",
+    "pins": [
+      [
+        46,
+        51,
+        "Mature adipocytes",
+        "Uniform large empty spaces correspond to lipid removed during tissue processing."
+      ],
+      [
+        31,
+        53,
+        "Delicate vessel",
+        "A small vessel passes between adipocytes. The supporting tissue is scant."
+      ]
+    ]
+  },
+  {
+    "id": "x83",
+    "topic": "p15",
+    "src": "media/extra/x83.webp",
+    "type": "micro",
+    "width": 1600,
+    "height": 1067,
+    "context": "Lipoma · higher power",
+    "pins": [
+      [
+        51,
+        39,
+        "Single large vacuole",
+        "A clear vacuole occupies almost the entire mature fat cell."
+      ],
+      [
+        79,
+        46,
+        "Peripheral nucleus",
+        "The dark, flattened nucleus lies against the edge of the lipid space."
+      ]
+    ]
+  },
+  {
+    "id": "x82",
+    "topic": "p15",
+    "src": "media/extra/x82.webp",
+    "type": "gross",
+    "width": 1600,
+    "height": 1473,
+    "context": "Subcutaneous lipoma · cut surface",
+    "pins": [
+      [
+        41,
+        49,
+        "Yellow cut surface",
+        "The relatively uniform yellow tissue reflects mature adipose tissue."
+      ],
+      [
+        80,
+        23,
+        "Smooth contour",
+        "The rounded border allowed the lesion to shell out from surrounding tissue."
+      ]
+    ]
+  },
+  {
+    "id": "x610",
+    "topic": "p17",
+    "src": "media/extra/x610.jpg",
+    "type": "micro",
+    "width": 900,
+    "height": 834,
+    "context": "Uterine leiomyoma · low power",
+    "pins": [
+      [
+        46,
+        42,
+        "Whorled architecture",
+        "The pink bundles curve and intersect in a sweeping pattern."
+      ],
+      [
+        72,
+        66,
+        "Fascicles",
+        "Look for repeated changes in direction of smooth muscle bundles. Assess nuclear detail at higher power."
+      ]
+    ]
+  },
+  {
+    "id": "x227",
+    "topic": "p17",
+    "src": "media/extra/x227.webp",
+    "type": "micro",
+    "width": 1107,
+    "height": 875,
+    "context": "Uterine leiomyoma · Van Gieson variant",
+    "pins": [
+      [
+        35,
+        43,
+        "Interlacing bundles",
+        "Follow the fibers diagonally across the field and note a change in direction."
+      ],
+      [
+        62,
+        68,
+        "Collagen contrast",
+        "The stain emphasizes red connective tissue between paler smooth muscle fascicles."
+      ]
+    ]
+  },
+  {
+    "id": "x228",
+    "topic": "p17",
+    "src": "media/extra/x228.webp",
+    "type": "gross",
+    "width": 1480,
+    "height": 1600,
+    "context": "Multiple uterine leiomyomas",
+    "pins": [
+      [
+        39,
+        78,
+        "Whorled cut surface",
+        "Swirls of intersecting tissue are visible in the rounded lower nodule."
+      ],
+      [
+        77,
+        50,
+        "Separate nodule",
+        "Several discrete, well-defined masses distort the normal uterine outline."
+      ]
+    ]
+  },
+  {
+    "id": "x553",
+    "topic": "p19",
+    "src": "media/extra/x553.jpg",
+    "type": "micro",
+    "width": 1600,
+    "height": 1067,
+    "context": "Cutaneous neurofibroma · intermediate power",
+    "pins": [
+      [
+        45,
+        47,
+        "Spindle cell proliferation",
+        "Wavy bundles of spindle cells blend with surrounding connective tissue."
+      ],
+      [
+        89,
+        53,
+        "Skin appendage",
+        "This epithelial structure at the margin helps orient the lesion within the skin."
+      ]
+    ]
+  },
+  {
+    "id": "x614",
+    "topic": "p19",
+    "src": "media/extra/x614.jpg",
+    "type": "micro",
+    "width": 900,
+    "height": 600,
+    "context": "Neurofibroma · higher power",
+    "pins": [
+      [
+        45,
+        45,
+        "Wavy nuclei",
+        "Slender dark nuclei curve along the interlacing bundles."
+      ],
+      [
+        72,
+        39,
+        "Collagen strands",
+        "Notice the undulating pink bands among scattered spindle cells. Compare with the organized palisades in schwannoma."
+      ]
+    ]
+  },
+  {
+    "id": "x311",
+    "topic": "p20",
+    "src": "media/extra/x311.webp",
+    "type": "micro",
+    "width": 1600,
+    "height": 1067,
+    "context": "Giant cell tumor of bone · low power",
+    "pins": [
+      [
+        34,
+        35,
+        "Giant cell distribution",
+        "Large pink giant cells recur throughout a densely cellular background."
+      ],
+      [
+        69,
+        66,
+        "Cellular background",
+        "Look between the large cells for the numerous smaller stromal cells. Confirm the two populations at higher power."
+      ]
+    ]
+  },
+  {
+    "id": "x312",
+    "topic": "p20",
+    "src": "media/extra/x312.webp",
+    "type": "micro",
+    "width": 1600,
+    "height": 1067,
+    "context": "Giant cell tumor of bone · intermediate power",
+    "pins": [
+      [
+        54,
+        48,
+        "Osteoclast-like giant cell",
+        "Multiple nuclei lie in a single large pink cell. These recruited giant cells are reactive."
+      ],
+      [
+        32,
+        58,
+        "Mononuclear stroma",
+        "The smaller mononuclear cells comprise the neoplastic population. Compare their nuclei with those inside the giant cells."
+      ]
+    ]
+  },
+  {
+    "id": "x316",
+    "topic": "p21",
+    "src": "media/extra/x316.webp",
+    "type": "micro",
+    "width": 600,
+    "height": 452,
+    "context": "Cutaneous basal cell carcinoma · nodular growth",
+    "pins": [
+      [
+        44,
+        57,
+        "Basaloid island",
+        "A broad rounded nest of densely packed purple cells occupies the dermis."
+      ],
+      [
+        23,
+        74,
+        "Cleft at nest edge",
+        "An empty slit separates part of the tumor nest from the surrounding stroma."
+      ]
+    ]
+  },
+  {
+    "id": "x551",
+    "topic": "p21",
+    "src": "media/extra/x551.jpg",
+    "type": "micro",
+    "width": 1920,
+    "height": 2560,
+    "context": "Nodular basal cell carcinoma · clefting",
+    "pins": [
+      [
+        43,
+        40,
+        "Retraction cleft",
+        "The broad pale gap follows the contour of the basaloid nest. This processing-related sign can support the diagnosis."
+      ],
+      [
+        38,
+        51,
+        "Basaloid cells",
+        "Densely packed cells form the darker rounded island adjacent to the cleft."
+      ]
+    ]
+  },
+  {
+    "id": "x318",
+    "topic": "p21",
+    "src": "media/extra/x318.webp",
+    "type": "micro",
+    "width": 600,
+    "height": 452,
+    "context": "Basal cell carcinoma · second field",
+    "pins": [
+      [
+        16,
+        49,
+        "Basaloid cords",
+        "Darker cords descend into the paler connective tissue."
+      ],
+      [
+        34,
+        30,
+        "Tumor islands",
+        "Compare the rounded nests of small cells with the larger pale central cystic space."
+      ]
+    ]
+  },
+  {
+    "id": "x600",
+    "topic": "p22",
+    "src": "media/extra/x600.jpg",
+    "type": "micro",
+    "width": 900,
+    "height": 667,
+    "context": "Diffuse astrocytoma · fibrillary pattern",
+    "pins": [
+      [
+        29,
+        35,
+        "Scattered glial nuclei",
+        "Dark irregular nuclei lie at uneven intervals in a fine fibrillary background."
+      ],
+      [
+        54,
+        64,
+        "Fibrillary matrix",
+        "Fine pink processes separate the cells. Molecular testing is required to classify a diffuse glioma."
+      ]
+    ]
+  },
+  {
+    "id": "x605",
+    "topic": "p22",
+    "src": "media/extra/x605.jpg",
+    "type": "micro",
+    "width": 900,
+    "height": 513,
+    "context": "Astrocytoma · gemistocytic pattern",
+    "pins": [
+      [
+        23,
+        52,
+        "Plump cells",
+        "Look for large rounded glial cells with abundant eosinophilic cytoplasm."
+      ],
+      [
+        64,
+        53,
+        "Gemistocytic morphology",
+        "Several nuclei lie eccentrically within broad pink cell bodies. This pattern alone does not determine tumor grade."
+      ]
+    ]
+  },
+  {
+    "id": "x601",
+    "topic": "p23",
+    "src": "media/extra/x601.jpg",
+    "type": "micro",
+    "width": 900,
+    "height": 667,
+    "context": "Glioblastoma · pseudopalisading necrosis",
+    "pins": [
+      [
+        26,
+        50,
+        "Geographic necrosis",
+        "The winding pale zone contains fewer intact nuclei than the surrounding tissue."
+      ],
+      [
+        50,
+        26,
+        "Pseudopalisade",
+        "A dense border of tumor nuclei sweeps around the area of necrosis."
+      ]
+    ]
+  },
+  {
+    "id": "x606",
+    "topic": "p23",
+    "src": "media/extra/x606.jpg",
+    "type": "micro",
+    "width": 900,
+    "height": 667,
+    "context": "Glioblastoma · vascular proliferation",
+    "pins": [
+      [
+        64,
+        46,
+        "Microvascular tuft",
+        "A bulky, multilayered vascular proliferation resembles a renal glomerulus."
+      ],
+      [
+        26,
+        33,
+        "Cellular tumor",
+        "Closely packed dark nuclei surround the conspicuous vascular structures."
+      ]
+    ]
+  },
+  {
+    "id": "x338",
+    "topic": "p23",
+    "src": "media/extra/x338.webp",
+    "type": "gross",
+    "width": 1600,
+    "height": 1058,
+    "context": "Glioblastoma · coronal brain section",
+    "pins": [
+      [
+        29,
+        57,
+        "Variegated mass",
+        "An irregular lesion with mixed pale and dark areas disrupts one hemisphere."
+      ],
+      [
+        41,
+        52,
+        "Indistinct margin",
+        "The edge merges with adjacent brain. The gross boundary can underestimate microscopic infiltration."
+      ]
+    ]
+  },
+  {
+    "id": "x602",
+    "topic": "p24",
+    "src": "media/extra/x602.jpg",
+    "type": "micro",
+    "width": 900,
+    "height": 667,
+    "context": "Meningothelial meningioma",
+    "pins": [
+      [
+        31,
+        67,
+        "Meningothelial whorl",
+        "Concentric layers of cells wrap around a central focus."
+      ],
+      [
+        63,
+        37,
+        "Syncytial groups",
+        "Pale cells with indistinct borders lie between the whorls."
+      ]
+    ]
+  },
+  {
+    "id": "x604",
+    "topic": "p24",
+    "src": "media/extra/x604.jpg",
+    "type": "micro",
+    "width": 800,
+    "height": 593,
+    "context": "Psammomatous meningioma",
+    "pins": [
+      [
+        32,
+        78,
+        "Psammoma body",
+        "Note the concentric mineralized rings within this rounded body."
+      ],
+      [
+        69,
+        36,
+        "Repeated calcifications",
+        "Many laminated bodies of varying diameter dominate this variant."
+      ]
+    ]
+  },
+  {
+    "id": "x607",
+    "topic": "p25",
+    "src": "media/extra/x607.jpg",
+    "type": "micro",
+    "width": 780,
+    "height": 520,
+    "context": "Schwannoma · biphasic pattern",
+    "pins": [
+      [
+        73,
+        63,
+        "Antoni A",
+        "Compact, more cellular spindle cell bundles occupy this pink region."
+      ],
+      [
+        29,
+        30,
+        "Antoni B",
+        "Compare the paler, less cellular and looser tissue with the dense zone on the right."
+      ]
+    ]
+  },
+  {
+    "id": "x556",
+    "topic": "p25",
+    "src": "media/extra/x556.jpg",
+    "type": "micro",
+    "width": 1400,
+    "height": 1050,
+    "context": "Schwannoma · high cellularity",
+    "pins": [
+      [
+        32,
+        61,
+        "Verocay body",
+        "A pale fibrillary band separates orderly rows of nuclei."
+      ],
+      [
+        57,
+        20,
+        "Nuclear palisading",
+        "Elongated nuclei align in parallel rows in this cellular region."
+      ]
+    ]
+  },
+  {
+    "id": "x335",
+    "topic": "p25",
+    "src": "media/extra/x335.webp",
+    "type": "gross",
+    "width": 983,
+    "height": 635,
+    "context": "Schwannoma · nerve specimen",
+    "pins": [
+      [
+        54,
+        47,
+        "Circumscribed tumor",
+        "A smooth pale mass forms a fusiform swelling along the nerve."
+      ],
+      [
+        11,
+        33,
+        "Nerve attachment",
+        "Look for the narrow stalk extending from the pole of the mass."
+      ]
+    ]
+  },
+  {
+    "id": "x700",
+    "topic": "p26",
+    "src": "media/extra/x700.jpg",
+    "type": "gross",
+    "width": 688,
+    "height": 690,
+    "context": "Retinoblastoma · sectioned globe",
+    "pins": [
+      [
+        66,
+        63,
+        "Cream-white tumor",
+        "An irregular pale mass projects inward and occupies much of the globe."
+      ],
+      [
+        44,
+        69,
+        "Residual vitreous cavity",
+        "The contrast between the open space and adjacent bulky tumor shows the direction of growth."
+      ]
+    ]
+  }
+]
