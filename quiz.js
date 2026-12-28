@@ -3,6 +3,7 @@
   'use strict';
   const modes = {
     spotter: ['scan-eye', 'Image spotter', 'Identify an unlabeled slide'],
+    locate: ['crosshair', 'Find a feature', 'Tap the correct landmark'],
     cases: ['book-open-text', 'Diagnosis cases', 'Read a vignette and diagnose'],
     viva: ['messages-square', 'Viva cards', 'Recall, reveal and self-assess']
   };
@@ -34,6 +35,10 @@
     setup();
   }
   function entries(t, mode=cfg.mode) {
+    if (mode === 'locate') {
+      return entries(t, 'spotter').filter(img=>img.pins.length>1)
+        .flatMap(img=>img.pins.map((pin,index)=>({img,index,pin})));
+    }
     if (mode !== 'spotter') return t[mode] || [];
     return t.images.filter(i => cfg.source === 'mixed' || external(i) === (cfg.source === 'external'));
   }
@@ -85,7 +90,7 @@
         return btn('opt:mode:'+k,`${icon(sym,23)}<strong>${title}</strong><span>${hint}</span>`, 'q-mode',
           `aria-pressed="${cfg.mode === k}"`);
       }).join('')}</div>
-      ${cfg.mode === 'spotter' && hasExtras && includeCollege ? options('Images','source',
+      ${['locate','spotter'].includes(cfg.mode) && hasExtras && includeCollege ? options('Images','source',
         [['mixed','All images'],['college','College slides'],['external','Extra examples']]) : ''}
       ${filters.length > 1 ? options('Topics','filter',filters) : ''}
       ${total > 1 ? options('Questions','size',sizes) : ''}
@@ -124,19 +129,25 @@
     run.chosen = -1;
     run.revealed = false;
     run.graded = false;
-    run.choices = cfg.mode === 'viva' ? [] : distractors(card.topic);
+    const locate=cfg.mode === 'locate';
+    run.choices = cfg.mode === 'viva' || locate ? [] : distractors(card.topic);
     const num = run.index + 1;
     const len = run.cards.length;
     const image = cfg.mode === 'spotter';
     const src = image ? esc(study.mediaUrl(card.entry.src)) : '';
-    const visual = image ? `
+    const field=locate?card.entry.img:null;
+    const visual = locate ? `
+      <div class="photo q-locate"><div class="canvas" style="--ratio:${field.width/field.height}">
+        <img src="${esc(study.mediaUrl(field.src))}" alt="Specimen with numbered landmarks">
+        ${field.pins.map((_,i)=>btn('pick:'+i, i+1, 'pin', `aria-pressed="false" aria-label="Point ${i+1}" style="left:${field.pins[i][0]}%;top:${field.pins[i][1]}%"`)).join('')}
+      </div></div>` : image ? `
       <button type="button" data-q="expand" class="q-image" aria-label="Enlarge specimen">
         <img alt="Unlabeled specimen" src="${src}"><span>${icon('maximize',18)}</span></button>
       <dialog class="q-view" aria-label="Full specimen"><div>
         <img alt="Enlarged specimen" src="${src}">
         ${btn('close',icon('x',21),'q-dismiss','aria-label="Close enlarged view"')}
       </div></dialog>` : '';
-    const prompt = image ? 'What do you see in this field?' : esc(card.entry[0]);
+    const prompt = locate ? 'Which point marks '+esc(card.entry.pin[2])+'?' : image ? 'What do you see in this field?' : esc(card.entry[0]);
     const prefix = cfg.mode === 'viva' ? `<span class="q-kicker">${esc(card.topic.title)}</span>` : '';
     render(`<div class="q-line">${btn('setup',icon('x',18)+' End session','q-exit')}
       <span>${modes[cfg.mode][1]}</span>
@@ -144,13 +155,13 @@
       ${num} <span>/ ${len}</span></span></div>
       <div class="q-track"><div style="width:${num/len*100}%"></div></div>
       <div class="q-stage">${visual}<div class="q-answers">
-      ${prefix}<h1>${prompt}</h1><div class="q-options">
+      ${prefix}<h1>${prompt}</h1>${locate?`<div class="q-wrap">${field.pins.map((_,i)=>btn("pick:"+i,"Point "+(i+1),"q-chip", 'aria-pressed="false"')).join('')}</div>`:''}<div class="q-options">
       ${run.choices.map((t,i) => btn('pick:'+i,`<b>${'ABCD'[i]}</b>${esc(t.title)}<span></span>`,
         'q-option','aria-pressed="false"')).join('')}</div>
       <div class="q-feedback" aria-live="polite"></div><div class="q-foot">
         ${cfg.mode === 'viva' ? btn('check','Reveal answer '+icon('eye'),'btn primary') :
           btn('check','Check answer '+arrow(),'btn primary','disabled')}
-      </div></div></div>`, image ? 'q-play' : 'q-play q-narrow');
+      </div></div></div>`, image || locate ? 'q-play' : 'q-play q-narrow');
     if (cfg.seconds) {
       const deadline = Date.now() + cfg.seconds * 1000;
       const label = root.querySelector('.q-timer');
@@ -166,6 +177,7 @@
   function choose(i) {
     if (run.revealed) return;
     run.chosen = i;
+    if(cfg.mode==='locate') root.querySelectorAll('[data-q^="pick:"]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.q==='pick:'+i));
     root.querySelectorAll('.q-option').forEach((b,n) => {
       b.setAttribute('aria-pressed', String(i === n));
       b.lastElementChild.innerHTML = i === n ? icon('circle-dot',18) : '';
@@ -190,7 +202,13 @@
     const {topic,entry} = run.cards[run.index];
     const viva = cfg.mode === 'viva';
     const selfGrade = viva && !expired;
-    const right = !expired && run.choices[run.chosen] === topic;
+    const locate=cfg.mode==='locate';
+    const right = !expired && (locate ? run.chosen===entry.index : run.choices[run.chosen] === topic);
+    if(locate)root.querySelectorAll('[data-q^="pick:"]').forEach(el=>{
+      el.disabled=true;
+      el.classList.toggle('q-correct', el.dataset.q==='pick:'+entry.index);
+      el.classList.toggle('q-wrong', !right && el.dataset.q==='pick:'+run.chosen);
+    });
     if (!selfGrade) record(right);
     root.querySelectorAll('.q-option').forEach((b,n) => {
       b.disabled = true;
@@ -200,7 +218,8 @@
       b.lastElementChild.innerHTML = match ? icon('circle-check') : n === run.chosen ? icon('circle-x') : '';
     });
     const msg = selfGrade ? 'Model answer' : expired ? 'Time up' : right ? 'Correct' : 'Review';
-    const reason = cfg.mode === 'spotter'
+    const reason = locate ? 'Point '+(entry.index+1)+' · '+entry.pin[2]+'. '+entry.pin[3]+
+      (!right&&run.chosen>=0?' You selected '+entry.img.pins[run.chosen][2]+'.':'') : cfg.mode === 'spotter'
       ? [entry.context, entry.pins?.[0]?.[3] || topic.clues.join(' · ')].filter(Boolean).join(' — ')
       : entry[1];
     const feedback = root.querySelector('.q-feedback');
@@ -213,7 +232,7 @@
     root.querySelector('.q-foot').innerHTML = selfGrade ?
       btn('miss','Review again','btn')+btn('know','Got it '+icon('check'),'btn primary') : advanceBtn();
     feedback.firstElementChild.focus({preventScroll:true});
-    if (root.querySelector('.q-foot').getBoundingClientRect().bottom > innerHeight)
+    if (root.querySelector('.q-foot').getBoundingClientRect().bottom > innerHeight-72)
       feedback.scrollIntoView({block:'center'});
   }
   function results() {

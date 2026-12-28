@@ -84,3 +84,7 @@ button.q-image{background:#000;display:block;position:sticky;top:24px;overflow:h
 @media(max-width:400px){
  .q-play .q-line>span:nth-child(2){display:none}
 }
+.q-locate{border-radius:16px;overflow:hidden}
+.quiz .q-locate .pin[aria-pressed=true],.quiz .q-locate .pin.q-correct{background:var(--mint);color:#081611;border-color:#195544}
+.quiz .q-locate .pin.q-wrong{background:var(--qrose);border-color:#651222;color:#45111e}
+@media(min-width:781px){.q-modes:has(> :nth-child(4)){grid-template-columns:1fr 1fr}}
