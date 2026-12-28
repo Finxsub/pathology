@@ -1,0 +1,282 @@
+[
+  {
+    "id":"p2","title":"Dermal deposits · likely calcification","group":"Cell injury & pigments","kind":"Deposition","pages":[2],
+    "micro":[
+      "Start at the skin surface. Keratinized stratified squamous epithelium overlies a circumscribed dermal lesion.",
+      "Look for coarse blue-purple clumps in the dermis, distinct from the thin basal layer of the epidermis.",
+      "Calcium salts typically appear granular or amorphous and deeply basophilic on H&E. A foreign-body giant cell reaction may surround them.",
+      "This figure has no diagnostic heading. Describe the deposits first and keep calcification provisional."
+    ],
+    "gross":["Cutaneous calcium deposits may form firm white or yellow papules, plaques or nodules.","A cut surface may feel gritty and release chalky material."],
+    "clues":["Coarse basophilic deposits","Dermal location","Confirm mineral deposition"],
+    "differential":"Melanin forms fine brown-black intracellular granules, often along the basal epidermis. Mineral deposits are generally coarse and extracellular.",
+    "viva":[["Which stain supports calcification?","Von Kossa demonstrates associated phosphate or carbonate as black deposits. Alizarin red S binds calcium."],["How do dystrophic and metastatic calcification differ?","Dystrophic deposits form in damaged tissue with normal serum calcium. Metastatic deposits arise from disordered mineral metabolism, often in otherwise normal tissues."]],
+    "cases":[["A firm skin nodule yields chalky white material. Sections show extracellular blue-purple clumps. What process is likely?","The texture and coarse basophilic deposits favor calcification. The specific cause needs further evidence."],["A scar contains gritty basophilic deposits with normal serum calcium. What type of mineral deposition fits?","An injured site and normal circulating calcium favor dystrophic calcification."]]
+  },
+  {
+    "id":"p3","title":"Caseous necrosis","group":"Cell injury & pigments","kind":"Necrosis","pages":[3],
+    "micro":[
+      "The center is largely acellular, pink and finely granular. Normal tissue architecture is lost.",
+      "Scattered basophilic specks represent fragmented nuclei (karyorrhectic debris).",
+      "At the margin, look for epithelioid histiocytes and giant cells if a granulomatous reaction is sampled.",
+      "A central field alone can show only necrotic debris. Examine the edge before naming an underlying disease."
+    ],
+    "gross":["Soft, crumbly white-yellow material resembles cheese.","Foci in a lymph node or lung may coalesce. Older areas can become fibrotic or calcified.","Drainage into an airway can leave a cavity in the lung."],
+    "clues":["Granular pink debris","Lost cell outlines","Cheese-like cut surface"],
+    "differential":"Coagulative necrosis initially preserves ghost outlines of cells. Liquefactive necrosis produces soft liquid debris, often with abundant neutrophils in abscesses.",
+    "viva":[["What disease is classically associated?","Tuberculosis. Some fungal infections can produce a similar pattern, so morphology alone cannot establish the organism."],["What is karyorrhexis?","Fragmentation of a condensed nucleus into small dark particles during cell death."]],
+    "cases":[["A lymph node has a crumbly pale center. Microscopy shows granular eosinophilic material without recognizable cells. Identify the necrosis.","Loss of architecture and the cheese-like center support caseous necrosis."],["The center of a lung granuloma contains pink granular debris and fragments of nuclei. Which pattern of cell death is present?","The necrotic center is caseous. The surrounding histiocytes constitute the inflammatory response."]]
+  },
+  {
+    "id":"p4","title":"Melanin pigment","group":"Cell injury & pigments","kind":"Pigment","pages":[4],
+    "micro":[
+      "Identify epidermis overlying connective tissue. Inspect the basal layer for fine brown to black cytoplasmic granules.",
+      "Melanocytes synthesize pigment and transfer melanosomes to neighboring keratinocytes.",
+      "Pigment may also occur in dermal macrophages (melanophages), particularly after injury to the basal layer.",
+      "Pigment alone does not establish a melanocytic tumor. Assess cell type, distribution and atypia separately."
+    ],
+    "gross":["Pigmented skin ranges from tan to deep brown or black.","Record whether pigmentation is diffuse or focal and whether a discrete lesion is present."],
+    "clues":["Fine brown-black granules","Intracellular pigment","Basal epidermis or melanophages"],
+    "differential":"Hemosiderin is coarse golden-brown pigment positive with Perls’ Prussian blue. Melanin is typically iron-negative and can be bleached.",
+    "viva":[["Which stain highlights melanin?","Fontana–Masson stains argentaffin material black. Interpret it with morphology because other substances can react."],["Which enzyme initiates melanin synthesis?","Tyrosinase catalyzes the conversion of tyrosine to DOPA and subsequent oxidation to dopaquinone."]],
+    "cases":[["A superficial skin section has fine dark pigment capping nuclei in basal keratinocytes. Name the pigment.","Supranuclear brown pigment in keratinocytes is typical of melanin."],["Brown granules in dermal macrophages are iron-negative, Fontana–Masson positive and bleach readily. What is the likely pigment?","These findings favor melanin in melanophages over iron-containing hemosiderin."]]
+  },
+  {
+    "id":"p5","title":"Hyaline degeneration","group":"Cell injury & pigments","kind":"Degeneration","pages":[5],
+    "micro":[
+      "Find intersecting bundles of bland smooth muscle with elongated, blunt-ended nuclei.",
+      "Between the bundles, homogeneous glassy pink material replaces portions of the cellular tissue.",
+      "Hyalinized areas are relatively acellular and eosinophilic, with few recognizable nuclei.",
+      "Name both findings if asked for the lesion and secondary change — smooth muscle tumor with hyalinization."
+    ],
+    "gross":["A typical uterine leiomyoma is firm, sharply demarcated and whorled.","Hyalinized portions may look smooth, pale and homogeneous, obscuring the usual whorls."],
+    "clues":["Glassy eosinophilic material","Low cellularity","Residual smooth muscle fascicles"],
+    "differential":"Caseous necrosis is granular and contains nuclear debris. Amyloid can look glassy but requires confirmation, typically with Congo red and polarized light.",
+    "viva":[["What does hyaline mean?","A descriptive term for a uniform glassy pink appearance on H&E. It can refer to different intracellular or extracellular materials."],["What is the commonest degenerative change in a uterine leiomyoma?","Hyaline degeneration, often associated with a relative loss of blood supply as the lesion enlarges."]],
+    "cases":[["A uterine nodule contains smooth muscle whorls separated by homogeneous extracellular pink zones. Name the secondary change.","The smooth, glassy, sparsely cellular material favors hyaline degeneration."],["A pale area in a fibroid has replaced muscle bundles with nearly acellular eosinophilic material. No granular nuclear debris is apparent. Identify the change.","Hyalinization accounts for this uniform appearance within an otherwise bland fibroid."]]
+  },
+  {
+    "id":"p6","title":"Acute appendicitis","group":"Inflammation","kind":"Acute","pages":[6,7],
+    "micro":[
+      "Orient the tubular organ by colonic-type crypts, prominent lymphoid tissue and a muscular wall.",
+      "The decisive finding is neutrophilic infiltration of muscularis propria. Inspect the muscle bundles at higher power.",
+      "Mucosal erosion or ulceration, edema and vascular congestion frequently accompany the infiltrate.",
+      "Advanced inflammation extends to the serosa with fibrin and pus. Necrosis can precede perforation."
+    ],
+    "gross":["The appendix is swollen and congested, with a thickened wall.","The smooth glistening serosa becomes dull and may carry a shaggy fibrinopurulent coating.","On section, the lumen may contain pus or a fecalith. Look for dusky necrosis or a perforation."],
+    "clues":["Blind-ended tube","Neutrophils within muscle","Dull inflamed serosa"],
+    "differential":"Luminal neutrophils alone are insufficient. Predominantly serosal inflammation with a spared wall may reflect disease in a nearby organ.",
+    "viva":[["Which microscopic feature should you state first?","Neutrophils infiltrating the muscularis propria in a section of appendix."],["Name two serious complications.","Perforation can lead to a localized periappendiceal abscess or generalized peritonitis."]],
+    "cases":[["Pain migrates from the umbilicus to the right iliac fossa. A narrow tubular specimen shows neutrophils between smooth muscle bundles. Diagnose the lesion.","The pain pattern and neutrophils in the appendiceal muscle wall support acute appendicitis."],["A swollen blind-ended structure from the cecum has a dull surface covered by yellow exudate. What gross diagnosis is favored?","The organ and fibrinopurulent serositis suggest acute appendicitis. Confirm inflammation of the muscular wall microscopically."]]
+  },
+  {
+    "id":"p8","title":"Chronic cholecystitis","group":"Inflammation","kind":"Chronic","pages":[8,9],
+    "micro":[
+      "Identify gallbladder by its folded columnar mucosa and irregular muscle bundles without a distinct submucosa.",
+      "Lymphocytes and plasma cells infiltrate the lamina propria and wall to varying degrees.",
+      "Mucosal outpouchings extending into the muscle are Rokitansky–Aschoff sinuses.",
+      "Muscle hypertrophy and mural or subserosal fibrosis thicken the wall. Mucosal folds may become flattened."
+    ],
+    "gross":["The wall is typically thick, firm and fibrotic. The gallbladder may be contracted or distended.","The external surface can appear dull, with adhesions to adjacent tissue.","Look for flattened or granular mucosa and one or more stones. Stones need not remain in the specimen."],
+    "clues":["Folded gallbladder mucosa","Rokitansky–Aschoff sinuses","Chronic infiltrate with fibrosis"],
+    "differential":"Acute cholecystitis shows prominent neutrophils and edema. Bland mucosal sinuses with orderly lining can mimic invasive glands but lack malignant cytology.",
+    "viva":[["What is a Rokitansky–Aschoff sinus?","An invagination of gallbladder mucosa into or through the muscular wall. It supports the diagnosis in context but is not specific."],["What commonly accompanies this process?","Cholelithiasis. Recurrent irritation and inflammation can lead to scarring of the gallbladder wall."]],
+    "cases":[["Recurrent right upper quadrant pain follows meals. A gallbladder shows fibrosis, plasma cells and deep mucosal invaginations. Diagnose the lesion.","Recurrent symptoms and a fibrotic wall with chronic inflammation favor chronic cholecystitis."],["A thick-walled sac from the liver bed contains faceted stones. The lining dips into hypertrophied muscle amid lymphocytes. What is the diagnosis?","Gallstones, chronic inflammation and Rokitansky–Aschoff sinuses support chronic calculous cholecystitis."]]
+  },
+  {
+    "id":"p10","title":"Granulomatous inflammation","group":"Inflammation","kind":"Chronic","pages":[10],
+    "micro":[
+      "Scan for discrete nodular collections of activated macrophages, called epithelioid histiocytes.",
+      "These cells have pale pink cytoplasm, oval or elongated nuclei and indistinct borders.",
+      "Multinucleated giant cells may occur. Langhans-type cells have nuclei arranged peripherally in arcs.",
+      "A lymphocytic cuff, central caseation and peripheral fibrosis may accompany the granulomas. Record which are present."
+    ],
+    "gross":["In a lymph node, look for enlargement, matting and small pale nodules on section.","Necrotizing lesions may contain soft yellow-white centers. Older lesions can scar or calcify."],
+    "clues":["Nodules of epithelioid histiocytes","Giant cells may be present","Check the center for necrosis"],
+    "differential":"Granulation tissue has new capillaries and fibroblasts in loose stroma. A granuloma is an organized aggregate of macrophages.",
+    "viva":[["Does a Langhans giant cell prove tuberculosis?","No. This nuclear arrangement can occur in other granulomatous diseases. Etiology needs additional evidence."],["What causes granulomas?","Persistent stimuli such as mycobacteria, fungi and foreign material. Sarcoidosis is a classic noninfectious cause."]],
+    "cases":[["An enlarged cervical node shows pale epithelioid aggregates with peripheral lymphocytes and occasional multinucleated cells. Name the inflammatory pattern.","Organized macrophage aggregates identify granulomatous inflammation."],["A lymph node has necrotic centers rimmed by epithelioid cells and Langhans giant cells. What pattern should be reported?","Necrotizing granulomatous inflammation. Tuberculosis is an important possibility but requires etiologic confirmation."]]
+  },
+  {
+    "id":"p11","title":"Benign prostatic hyperplasia","group":"Hyperplasia","kind":"Hyperplasia","pages":[11,12],
+    "micro":[
+      "Identify nodules of variably sized glands mixed with proliferating fibromuscular stroma.",
+      "Some glands are cystically dilated. Others have branching papillary infoldings into the lumen.",
+      "The epithelium retains luminal secretory cells and an outer basal cell layer, which may be inconspicuous on H&E.",
+      "Lumina may contain laminated pink concretions called corpora amylacea. They are supportive, not specific."
+    ],
+    "gross":["A symmetrically enlarged nodular prostate surrounds and narrows the urethra.","Transition-zone nodules bulge on section and compress peripheral tissue.","Gland-rich nodules are soft and yellow-pink, sometimes cystic. Stromal nodules are firm and gray-white."],
+    "clues":["Periurethral nodules","Variable glands with infoldings","Preserved basal cells"],
+    "differential":"Usual acinar adenocarcinoma often forms small infiltrating glands without basal cells, with enlarged nuclei and prominent nucleoli. Assess the whole pattern.",
+    "viva":[["Which zone is chiefly affected?","The transition zone around the proximal urethra."],["Which androgen drives growth?","Dihydrotestosterone, formed from testosterone by 5α-reductase."],["Is this a premalignant tumor?","No. This is non-neoplastic glandular and stromal hyperplasia. Prostatic carcinoma can coexist independently."]],
+    "cases":[["An older man reports nocturia and a weak stream. The enlarged prostate has multiple periurethral nodules. Identify the process.","Periurethral nodular enlargement with urinary obstruction favors benign prostatic hyperplasia."],["Prostate chips show cystically dilated glands with papillary folds, basal cells and fibromuscular nodules. Give the diagnosis.","The combination of bland two-layered glands and nodular stroma supports benign prostatic hyperplasia."]]
+  },
+  {
+    "id":"p13","title":"Squamous cell papilloma","group":"Epithelial tumors","kind":"Benign","pages":[13],
+    "micro":[
+      "At low power, branching finger-like fronds project away from the epithelial surface.",
+      "Each papilla contains a delicate core of connective tissue and small vessels.",
+      "Stratified squamous epithelium covers the cores and matures toward the surface. Keratinization varies by site.",
+      "Basal polarity and the basement membrane are preserved. A conventional benign lesion lacks significant atypia and stromal invasion."
+    ],
+    "gross":["Small exophytic growth with a narrow stalk or broad base.","The surface is papillary, warty or cauliflower-like, with multiple fine projections.","Oral examples may be pink or white depending on the keratin layer."],
+    "clues":["Finger-like papillae","Central fibrovascular cores","Orderly squamous maturation"],
+    "differential":"Invasive squamous carcinoma forms irregular malignant nests beneath the basement membrane. Examine the base before judging a papillary lesion.",
+    "viva":[["What makes a projection a true papilla?","A connective tissue core with vessels covered by epithelium."],["Which HPV types are associated with some oral papillomas?","Low-risk HPV types 6 and 11. Morphology alone cannot establish HPV status."],["Where else can squamous papillomas arise?","Examples include the larynx and esophagus."]],
+    "cases":[["A young adult has a painless, small, stalked oral growth. Delicate vascular cores are covered by mature squamous cells. Diagnose it.","An exophytic, orderly squamous proliferation around vascular cores favors squamous papilloma."],["A laryngeal growth causing hoarseness has branching fronds with preserved basal polarity and no invasion. Identify the lesion.","Bland squamous papillae on the vocal fold support a laryngeal squamous papilloma."],["A white warty tongue lesion has keratin on the surface of individual fibrovascular projections. The epithelium matures normally. What is the likely tumor?","Keratin on mature surface fronds with no invasive nests favors a benign squamous papilloma."]]
+  },
+  {
+    "id":"p14","title":"Squamous cell carcinoma","group":"Epithelial tumors","kind":"Malignant","pages":[14],
+    "micro":[
+      "Irregular islands and cords of atypical squamous cells breach the basement membrane and infiltrate stroma.",
+      "Look for polygonal cells with dense eosinophilic cytoplasm and intercellular bridges.",
+      "Concentric layers of pink keratin within tumor nests form keratin pearls in well-differentiated lesions.",
+      "Nuclear pleomorphism, hyperchromasia and atypical mitoses vary with differentiation. Poorly differentiated tumors may show little keratin."
+    ],
+    "gross":["A firm plaque or nodule may develop into a fungating or ulceroproliferative mass.","An ulcer can have raised, everted edges and an indurated base.","The cut surface is often gray-white and infiltrative, sometimes with friable necrotic areas."],
+    "clues":["Invasive squamous nests","Keratin pearls","Intercellular bridges"],
+    "differential":"Basal cell carcinoma usually has smaller basaloid cells with peripheral palisading and stromal clefts. A papilloma has orderly outward fronds and a noninvasive base.",
+    "viva":[["What separates invasive disease from carcinoma in situ?","Tumor cells cross the basement membrane into underlying tissue."],["What does a keratin pearl indicate?","Concentric keratinization within a nest indicates squamous differentiation. It is most evident in well-differentiated tumors."],["How does this cancer commonly spread?","By local invasion and lymphatic spread to regional nodes. Risk depends on site, depth and other factors."]],
+    "cases":[["An indurated lateral tongue ulcer contains malignant epithelial islands with central concentric pink whorls. Diagnose the lesion.","Keratin pearls within invasive epithelial nests indicate keratinizing squamous cell carcinoma."],["A smoker has a persistent laryngeal mass. Irregular cords of atypical polygonal cells with intercellular bridges invade connective tissue. Identify the tumor.","Squamous differentiation and stromal invasion establish invasive squamous cell carcinoma."],["A crusted lower-lip lesion shows atypical squamous cells extending below the epithelium and individual cell keratinization. What is the diagnosis?","Invasion excludes an in situ lesion. Keratinization supports squamous cell carcinoma."]]
+  },
+  {
+    "id":"p15","title":"Lipoma","group":"Soft tissue & bone tumors","kind":"Benign","pages":[15,16],
+    "micro":[
+      "Lobules of mature white fat are divided by thin fibrovascular septa.",
+      "A single large lipid vacuole gives each adipocyte an optically empty appearance in routine paraffin sections.",
+      "Small flattened nuclei lie at the periphery. Cell size is fairly uniform.",
+      "A conventional lipoma lacks hyperchromatic atypical stromal cells, conspicuous mitoses and tumor necrosis."
+    ],
+    "gross":["A soft, mobile, well-circumscribed subcutaneous mass, often enclosed in a thin capsule.","The cut surface is greasy, golden yellow and lobulated.","Delicate pale fibrous septa separate the lobules. Thick irregular septa or solid nodules warrant careful assessment."],
+    "clues":["Lobulated yellow cut surface","Mature univacuolated fat","Thin bland septa"],
+    "differential":"Atypical lipomatous tumor often has conspicuous size variation and atypical stromal nuclei in fibrous septa. MDM2 amplification supports that diagnosis in difficult cases.",
+    "viva":[["What is the cell of differentiation?","Mature adipocytes. Lipoma is a benign adipocytic neoplasm."],["Why do the cells look empty?","Routine tissue processing removes neutral lipid, leaving a clear space."],["How do you separate this lesion from normal fat?","Correlate the lobules with a discrete mass and a circumscribed edge or capsule. An isolated field of mature fat may be indistinguishable."]],
+    "cases":[["A soft mobile back swelling has a lobulated yellow cut surface and a thin capsule. Identify the likely lesion.","A discrete greasy yellow mass in subcutaneous tissue suggests lipoma. Look for mature uniform adipocytes."],["A forearm nodule shows lobules of clear cells with flattened peripheral nuclei separated by fine septa. No atypia is present. Diagnose it.","The univacuolated mature adipocytes and bland septa favor conventional lipoma."],["A slow-growing shoulder mass consists of mature fat bounded by a delicate fibrous rim. There are no atypical septal nuclei. What tumor fits?","The circumscribed fatty mass with bland morphology supports lipoma."]]
+  },
+  {
+    "id":"p17","title":"Leiomyoma","group":"Soft tissue & bone tumors","kind":"Benign","pages":[17,18],
+    "micro":[
+      "Intersecting fascicles of uniform spindle cells run in different directions, producing a whorled pattern.",
+      "Longitudinal sections show elongated cigar-shaped nuclei with blunt ends and abundant eosinophilic cytoplasm.",
+      "Transverse sections show round cell profiles, sometimes with a central nucleus.",
+      "Conventional lesions show little atypia, low mitotic activity and no coagulative tumor cell necrosis. Hyalinization is common."
+    ],
+    "gross":["Single or multiple firm, sharply demarcated, gray-white nodules arise in the myometrium.","Cut surfaces bulge and show interlacing, whorled smooth muscle bundles.","Submucosal masses can distort the endometrial cavity. Intramural and subserosal nodules alter the uterine contour.","Look for secondary hyaline, cystic, calcific or hemorrhagic changes."],
+    "clues":["Firm whorled uterine mass","Intersecting smooth muscle bundles","Blunt-ended spindle nuclei"],
+    "differential":"Conventional uterine leiomyosarcoma is assessed for diffuse significant atypia, increased mitoses and coagulative tumor cell necrosis. Gross size alone is unreliable.",
+    "viva":[["What is the cell of origin?","Smooth muscle of the myometrium in a uterine fibroid."],["Which position commonly causes heavy bleeding?","Submucosal lesions can distort the endometrial cavity and cause heavy menstrual bleeding."],["What is red degeneration?","Hemorrhagic infarction within a leiomyoma, classically associated with pregnancy."]],
+    "cases":[["Heavy menstrual bleeding accompanies a firm white uterine nodule with a whorled cut surface. Identify the most likely tumor.","The intramural location and whorled bundles favor uterine leiomyoma."],["A myometrial mass shows interlacing bundles of pink spindle cells with blunt-ended nuclei. Mitoses are rare and tumor cell necrosis is absent. Diagnose it.","Bland smooth muscle differentiation favors conventional leiomyoma."],["Multiple well-defined nodules distort the uterus. One contains glassy pink zones between bland muscle fascicles. Name the tumor and secondary change.","The tumor is a leiomyoma with hyaline degeneration."]]
+  },
+  {
+    "id":"p19","title":"Neurofibroma","group":"Soft tissue & bone tumors","kind":"Benign","pages":[19],
+    "micro":[
+      "A usually unencapsulated lesion contains haphazard spindle cells in collagenous or myxoid stroma.",
+      "The nuclei are slender, curved or wavy, with tapered ends and scant cytoplasm.",
+      "Wiry, undulating collagen bundles give a shredded-carrot appearance. Scattered mast cells may be present.",
+      "Axons commonly pass through the lesion. Schwann cells, fibroblasts and other nerve-associated cells contribute to the mixed appearance."
+    ],
+    "gross":["A localized cutaneous lesion is a soft, skin-colored papule or nodule, sometimes pedunculated.","The cut surface is usually pale gray-white and may be gelatinous.","Plexiform lesions expand multiple nerve fascicles, producing a tortuous bag-of-worms appearance."],
+    "clues":["Wavy tapered nuclei","Shredded-carrot collagen","Axons within lesion"],
+    "differential":"Schwannoma typically displaces the parent nerve, has a capsule and displays Antoni A and B zones with possible Verocay bodies. Neurofibroma entwines axons.",
+    "viva":[["Which inherited condition is associated?","Neurofibromatosis type 1 (NF1), especially with multiple or plexiform neurofibromas. A solitary lesion is often sporadic."],["What do mast cells look like?","Small round or oval cells with granular cytoplasm scattered among spindle cells."],["Which subtype raises particular concern?","Plexiform neurofibroma in NF1 carries a risk of malignant peripheral nerve sheath tumor."]],
+    "cases":[["A soft skin nodule shows randomly oriented spindle cells with buckled nuclei and wiry collagen. Diagnose this lesion.","Wavy nuclei and shredded-carrot collagen in an unencapsulated dermal mass suggest neurofibroma."],["Multiple café-au-lait macules accompany a tortuous mass expanding several nerve fascicles. What lesion is characteristic?","The plexiform growth pattern in an NF1 setting suggests plexiform neurofibroma."],["A nerve-associated nodule contains entrapped axons, mast cells and loose myxoid tissue without distinct cellular zones. Identify the tumor.","The mixed cellular composition and intralesional axons favor neurofibroma over schwannoma."]]
+  },
+  {
+    "id":"p20","title":"Giant cell tumor of bone","group":"Soft tissue & bone tumors","kind":"Intermediate","pages":[20],
+    "micro":[
+      "Numerous osteoclast-like multinucleated giant cells are distributed relatively evenly throughout the lesion.",
+      "The intervening neoplastic stromal cells are mononuclear, oval to spindle shaped, with vesicular nuclei.",
+      "Giant cell nuclei resemble those of adjacent mononuclear cells. Typical mitoses can occur in the stromal cells.",
+      "Hemorrhage, hemosiderin and secondary cystic change may occur. Look for marked atypia or malignant osteoid before settling on a conventional lesion."
+    ],
+    "gross":["A soft, friable red-brown mass often contains hemorrhagic areas.","An expansile lytic lesion extends toward the articular surface in a skeletally mature patient, often near the knee.","Cortical thinning or breakthrough may occur. Imaging can show a soap-bubble appearance."],
+    "clues":["Subarticular lytic lesion","Evenly dispersed giant cells","Matching nuclear morphology"],
+    "differential":"An aneurysmal bone cyst has blood-filled spaces with giant cells clustered in septa. Giant cell-rich osteosarcoma shows malignant stromal cells producing osteoid.",
+    "viva":[["Which cells are neoplastic?","The mononuclear stromal cells. The osteoclast-like giant cells are recruited reactive cells."],["What is the usual site?","The epiphysis extending into the metaphysis, typically distal femur or proximal tibia after growth plate closure."],["How does it behave?","Locally aggressive, with recurrence potential and rare pulmonary metastases even in otherwise conventional cases."]],
+    "cases":[["A 27-year-old has knee pain and an eccentric subarticular lytic lesion of the distal femur. Osteoclast-like cells are uniformly dispersed. Diagnose it.","The mature skeleton, epiphyseal location and giant cell distribution favor giant cell tumor of bone."],["A distal radius mass has a red-brown cut surface. Multinucleated cells and stromal cells share similarly shaped nuclei. What is the lesion?","Nuclear resemblance in an expansile subarticular lesion suggests giant cell tumor of bone."],["A closed growth plate lies next to a proximal tibial soap-bubble lesion. Sections show solid mononuclear stroma and evenly scattered giant cells. Identify the tumor.","The location and solid giant-cell-rich pattern support giant cell tumor of bone over a primary aneurysmal bone cyst."]]
+  },
+  {
+    "id":"p21","title":"Basal cell carcinoma","group":"Epithelial tumors","kind":"Malignant","pages":[21],
+    "micro":[
+      "Nests and cords of basaloid cells occupy the dermis and may connect to epidermis or adnexal epithelium.",
+      "Cells have small dark nuclei and scant cytoplasm. Peripheral nuclei align in a fence-like palisade.",
+      "Clefts often separate tumor nests from loose mucinous stroma, accentuated by processing.",
+      "Stromal inflammation, surface ulceration and pigment may be present. The classic nodular pattern lacks prominent squamous keratin pearls."
+    ],
+    "gross":["A slow-growing pearly or translucent papule appears on chronically sun-exposed skin, often the nose or face.","Fine surface telangiectasias may cross a raised rolled border.","Central crusting or ulceration can create a rodent ulcer. Some lesions are pigmented."],
+    "clues":["Dermal basaloid islands","Peripheral palisading","Peritumoral clefts"],
+    "differential":"Keratinizing squamous carcinoma shows polygonal cells with bridges and keratin pearls. Basaloid nests with palisading and clefting favor basal cell carcinoma.",
+    "viva":[["What is peripheral palisading?","Parallel alignment of the outermost tumor nuclei along the edge of a nest."],["Which signaling pathway is commonly activated?","Hedgehog signaling, frequently through loss of PTCH1 function."],["Why is the lesion malignant despite rare metastasis?","It invades locally and can destroy adjacent soft tissues, cartilage and bone."]],
+    "cases":[["An older adult has a pearly papule on the nasal ala with surface vessels. Islands of dark cells have aligned peripheral nuclei. Diagnose it.","A pearly sun-exposed lesion with palisaded basaloid islands favors basal cell carcinoma."],["A slowly enlarging facial ulcer has a rolled translucent margin. Clear clefts separate dark epithelial nests from surrounding stroma. Identify the cancer.","The rolled edge and stromal retraction are classic clues to nodular basal cell carcinoma."],["A pigmented temple nodule shows basaloid lobules attached to the epidermis with peripheral palisading and mucinous stroma. What is the likely diagnosis?","The architecture supports pigmented basal cell carcinoma. Pigment alone does not establish a melanocytic origin."]]
+  },
+  {
+    "id":"p22","title":"Diffuse astrocytoma","group":"CNS & eye tumors","kind":"Infiltrative","pages":[22],
+    "micro":[
+      "For the lower-grade pattern, look for increased cellularity in a delicate fibrillary glial background.",
+      "Scattered atypical astrocytic nuclei are enlarged, irregular or hyperchromatic. Tumor cells infiltrate brain and may surround neurons.",
+      "Mitoses are sparse or absent in a grade 2 pattern. Microvascular proliferation and tumor necrosis should be absent.",
+      "The slide’s grade I caption is unreliable. Adult-type astrocytoma, IDH-mutant is CNS WHO grade 2, 3 or 4. This field alone cannot establish molecular type or grade."
+    ],
+    "gross":["An ill-defined pale gray mass expands a cerebral hemisphere, often involving white matter.","The cut surface can look gelatinous or soft, with blurring of the gray-white junction.","A lower-grade pattern usually lacks conspicuous hemorrhage and necrosis. Infiltration may extend beyond the visible margin."],
+    "clues":["Infiltration of brain","Mild nuclear atypia in fibrillary matrix","Check mitoses, vessels and necrosis"],
+    "differential":"Reactive gliosis can increase astrocyte numbers. Infiltrative growth and atypical crowded nuclei raise suspicion for glioma. Pilocytic astrocytoma is a distinct, usually circumscribed grade 1 tumor.",
+    "viva":[["Can an adult diffuse astrocytoma be called grade 1 from the image?","No. The classical adult lower-grade diffuse pattern historically corresponded to grade II. Modern classification requires integrated molecular assessment."],["Which molecular distinction separates adult IDH-mutant astrocytoma from oligodendroglioma?","Oligodendroglioma requires an IDH mutation and whole-arm 1p/19q codeletion. Astrocytoma, IDH-mutant lacks that combined deletion and often shows ATRX loss."],["Can molecular findings change the grade?","Yes. Homozygous CDKN2A/B deletion establishes CNS WHO grade 4 in astrocytoma, IDH-mutant even without necrosis or microvascular proliferation."]],
+    "cases":[["A young adult presents with seizures. A poorly defined hemispheric lesion shows mildly irregular astrocytic nuclei in a fibrillary background with no appreciable mitoses. Name the pattern.","A lower-grade diffuse astrocytic glioma is favored. Molecular data are needed for a current integrated diagnosis."],["An infiltrative glioma has an IDH mutation, loss of ATRX, intact 1p/19q and low mitotic activity. Which adult tumor type fits?","This profile supports astrocytoma, IDH-mutant. Grading also requires assessment of high-grade features and CDKN2A/B status."],["A white matter lesion blurs the cortical boundary. Atypical glial cells infiltrate around neurons. Neither microvascular proliferation nor necrosis is sampled. What is the practical impression?","Diffuse astrocytoma is the teaching pattern. The absence of those features in a limited field does not establish grade."]]
+  },
+  {
+    "id":"p23","title":"Glioblastoma","group":"CNS & eye tumors","kind":"Malignant","pages":[23],
+    "micro":[
+      "A densely cellular infiltrative glial tumor contains pleomorphic, irregular hyperchromatic nuclei and frequent mitotic figures.",
+      "Look for serpentine zones of necrosis bordered by crowded tumor cells, termed pseudopalisading.",
+      "Proliferating microvessels may form multilayered, glomerulus-like tufts.",
+      "In adults, the current name is glioblastoma, IDH-wildtype, CNS WHO grade 4. IDH-mutant grade 4 astrocytoma is a separate diagnosis."
+    ],
+    "gross":["An ill-defined hemispheric mass can spread along white matter and cross the corpus callosum.","The cut surface is variegated, with gray viable tissue, yellow necrosis and red-brown hemorrhage.","Surrounding edema causes mass effect and may displace midline structures."],
+    "clues":["Serpentine necrosis","Pseudopalisading tumor cells","Microvascular proliferation"],
+    "differential":"A lower-grade diffuse glioma lacks the classic necrotic and proliferative vascular pattern. Grade 4 IDH-mutant astrocytoma may look identical, so assess molecular findings.",
+    "viva":[["What is pseudopalisading?","Dense bands of tumor cells bordering necrotic foci. Compare this with orderly basal cell alignment around an epithelial nest."],["What is a butterfly glioma?","A bilateral infiltrating mass crossing the corpus callosum, a classic but nonspecific imaging pattern."],["Which histologic findings support grade 4 in an adult diffuse astrocytic glioma?","Tumor necrosis or microvascular proliferation. Integrated tumor classification also requires molecular context."]],
+    "cases":[["An older adult develops progressive headache and focal weakness. A hemorrhagic frontal mass contains serpentine necrosis lined by crowded atypical glial cells. Identify the classic pattern.","Pseudopalisading necrosis in a high-grade glial tumor strongly suggests glioblastoma. Confirm molecular classification."],["An adult hemispheric diffuse astrocytic tumor is IDH-wildtype and H3-wildtype. It has glomeruloid microvascular proliferation and brisk mitoses. What is the likely diagnosis?","With the appropriate adult context and exclusion of other entities, these findings support glioblastoma, IDH-wildtype, CNS WHO grade 4."],["A mass traverses the corpus callosum. Microscopy shows highly pleomorphic astrocytic cells, mitoses and bands of cells surrounding dead tissue. What is the spot diagnosis?","The butterfly pattern and pseudopalisading necrosis favor glioblastoma. Imaging alone is insufficient."]]
+  },
+  {
+    "id":"p24","title":"Meningioma","group":"CNS & eye tumors","kind":"Usually benign","pages":[24],
+    "micro":[
+      "Uniform meningothelial cells form lobules or syncytial sheets with indistinct cell borders.",
+      "Cells curl into concentric whorls. Central mineralization may produce laminated basophilic psammoma bodies.",
+      "Oval nuclei have delicate chromatin and occasional intranuclear cytoplasmic pseudoinclusions.",
+      "Conventional low-grade examples have little atypia and few mitoses. Grade also depends on features such as brain invasion and molecular findings."
+    ],
+    "gross":["A well-defined, firm, round or lobulated mass usually has a broad attachment to dura.","It is extra-axial and often compresses the brain, leaving a shallow depression.","The cut surface is gray-tan and may be whorled or gritty from calcification. Adjacent bone can thicken."],
+    "clues":["Broad dural attachment","Meningothelial whorls","Laminated psammoma bodies"],
+    "differential":"Schwannoma has spindle cells with Antoni A and B areas and possible Verocay bodies. Meningothelial whorls and calcified lamellae favor meningioma.",
+    "viva":[["Which cells give rise to this tumor?","Meningothelial cells related to arachnoid cap cells."],["Are psammoma bodies specific?","No. They can also occur in papillary thyroid carcinoma and serous tumors of the ovary, among others."],["What is a psammoma body?","A rounded, concentrically laminated calcification, often forming in the center of a cellular whorl."]],
+    "cases":[["A middle-aged woman presents with seizures. A firm dural-based mass compresses the cerebral convexity and contains concentric cellular whorls. Diagnose it.","An extra-axial dural mass with meningothelial whorls suggests meningioma."],["A gritty parasagittal mass has laminated basophilic spheres among bland syncytial cells. Identify the lesion.","Psammoma bodies in a meningothelial background support meningioma."],["A skull-base tumor has a broad dural base and adjacent bone thickening. Oval cells form lobules and contain nuclear pseudoinclusions. What tumor fits?","Dural attachment, hyperostosis and meningothelial cytology favor meningioma."]]
+  },
+  {
+    "id":"p25","title":"Schwannoma","group":"Soft tissue & bone tumors","kind":"Benign","pages":[25],
+    "micro":[
+      "Scan for alternating compact Antoni A and loose, hypocellular Antoni B areas within a usually encapsulated lesion.",
+      "Antoni A areas contain fascicles of elongated spindle cells with nuclear palisading.",
+      "Two parallel rows of nuclei flanking a fibrillary, nuclei-free zone form a Verocay body.",
+      "Antoni B areas may be myxoid or microcystic. Thick hyalinized vessels and degenerative changes are common."
+    ],
+    "gross":["A sharply circumscribed, often encapsulated mass usually expands eccentrically from a nerve and displaces its fascicles.","The cut surface is firm, tan-white or yellow, sometimes with cysts and hemorrhage.","Vestibular tumors may widen the internal auditory canal and extend into the cerebellopontine angle."],
+    "clues":["Antoni A and B zones","Verocay bodies","Hyalinized vessels"],
+    "differential":"Neurofibroma usually incorporates nerve axons and contains mixed cell types with wavy nuclei and wiry collagen. A conventional schwannoma typically displaces axons to the edge.",
+    "viva":[["Which cranial nerve is classically affected?","The vestibular division of cranial nerve VIII. Unilateral hearing loss, tinnitus and imbalance can occur."],["Which immunostains support Schwann cell differentiation?","Diffuse strong S100 and nuclear SOX10 reactivity are typical in conventional schwannoma."],["What do bilateral vestibular tumors suggest?","NF2-related schwannomatosis, formerly called neurofibromatosis type 2."]],
+    "cases":[["A patient with unilateral sensorineural hearing loss has a cerebellopontine angle mass. Compact and loose spindle cell zones alternate. What is the likely lesion?","The cranial nerve distribution and Antoni A and B areas favor vestibular schwannoma."],["An encapsulated forearm tumor displaces a peripheral nerve. Rows of palisaded nuclei flank pink acellular bands. Identify it.","Verocay bodies within an eccentric encapsulated nerve mass favor schwannoma."],["A nerve sheath tumor has hyalinized vessels, dense fascicles and loose myxoid regions. Tumor cells are diffusely S100 and SOX10 positive. Diagnose it.","The biphasic architecture with diffuse Schwann cell markers supports conventional schwannoma."]]
+  },
+  {
+    "id":"p26","title":"Retinoblastoma","group":"CNS & eye tumors","kind":"Malignant","pages":[26,27],
+    "micro":[
+      "Sheets and nests of small round blue cells have scant cytoplasm and deeply staining nuclei.",
+      "Flexner–Wintersteiner rosettes consist of tumor cells around a true clear lumen, reflecting photoreceptor differentiation.",
+      "Homer Wright rosettes may occur around central fibrillary material without a true lumen.",
+      "Frequent mitoses, apoptosis, necrosis and dystrophic calcification are common. Examine the choroid and optic nerve for extension in a globe specimen."
+    ],
+    "gross":["A soft, friable white to cream retinal mass projects within the globe. Calcified foci may feel gritty.","Endophytic growth projects into the vitreous and may produce vitreous seeds.","Exophytic growth extends beneath the retina and may cause retinal detachment.","Advanced tumors can fill the globe or extend along the optic nerve."],
+    "clues":["Child with leukocoria","Small blue cells with true rosettes","Retinal mass with calcification"],
+    "differential":"Neuroblastoma may involve the orbit and form Homer Wright rosettes around neuropil. A retinal primary with Flexner–Wintersteiner rosettes favors retinoblastoma.",
+    "viva":[["Which gene is classically involved?","Biallelic inactivation of the RB1 tumor suppressor on chromosome 13q14 is the usual mechanism."],["What suggests a heritable form?","Early onset and bilateral or multifocal disease raise suspicion of a germline RB1 alteration. Unilateral disease can also be heritable."],["Which extensions are important to report?","Postlaminar optic nerve invasion, massive choroidal involvement and extraocular spread are high-risk features."]],
+    "cases":[["A toddler has a white pupillary reflex and strabismus. A calcified mass arises from the retina. Name the likely tumor.","Leukocoria and a calcified retinal mass in early childhood strongly suggest retinoblastoma."],["An enucleated eye contains friable white tissue. Small hyperchromatic cells surround clear central lumina. Identify the neoplasm.","True Flexner–Wintersteiner rosettes in an intraocular small round blue cell tumor favor retinoblastoma."],["An infant has bilateral retinal masses with vitreous seeding. A family member had a childhood eye tumor. What is the likely diagnosis?","Bilateral retinal disease in infancy suggests heritable retinoblastoma and warrants assessment for a germline RB1 alteration."]]
+  }
+]
