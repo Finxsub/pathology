@@ -77,12 +77,20 @@ with sync_playwright() as p:
     act('scale:1')
     assert page.locator('#scale').inner_text()=='150%'
     click('#modal .pin')
+    assert page.inner_text('#scale')=='250%'
+    act('marks')
+    assert not page.locator('#modal .ring').first.is_visible()
+    page.keyboard.press('0')
+    assert page.inner_text('#scale')=='100%'
+    act('marks')
     click('#modal [data-act="step:0:1"]')
     act('close')
     assert page.locator('.slide-foot a[target]').count()==1
     act('step:0:-1')
     act('notes:p14')
     page.wait_for_function("document.querySelector('.original img').naturalWidth>0")
+    page.keyboard.press('ArrowRight')
+    assert '15 / 28' in page.inner_text('#modal .scope-top')
     act('close')
     goto('compare/p14,p21')
     act('labels')
@@ -113,7 +121,10 @@ with sync_playwright() as p:
         q('start')
         if mode=='spotter':
             q('expand')
-            q('close')
+            click('#modal [data-act="close"]')
+        if mode=='cases':
+            assert not page.locator('.q-options button').count()
+            q('choices')
         if mode=='locate': click('.q-locate .pin')
         elif mode!='viva':q('pick:0')
         q('check')
@@ -125,6 +136,7 @@ with sync_playwright() as p:
     goto('spotter/cases/p14')
     q('start')
     for i in range(3):
+        q("choices")
         page.get_by_role('button',name='Squamous cell carcinoma',exact=False).first.click()
         q('check')
         q('next')

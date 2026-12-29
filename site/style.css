@@ -81,7 +81,7 @@ aside h3{font:600 12px inter;letter-spacing:.10em;color:var(--muted);text-transf
 .malignant{background:#3b242e;color:#ffa8b9}
 .intermediate{background:#372c1c;color:#e8c690}
 .photo{position:relative;isolation:isolate;height:clamp(305px,29vw,425px);background:black}
-.photo,.zoom-area{display:grid;place-items:center;container-type:size}
+.photo{display:grid;place-items:center;container-type:size}
 .canvas{position:relative;width:min(100cqw,100cqh * var(--ratio));aspect-ratio:var(--ratio)}
 .canvas img{width:100%;height:100%;display:block}
 .expand,.pages,.stain{border-radius:8px;background:#0b0c11da;color:white;justify-content:center;backdrop-filter:blur(10px)}
@@ -92,8 +92,6 @@ aside h3{font:600 12px inter;letter-spacing:.10em;color:var(--muted);text-transf
 .stain{padding:0 10px}
 .pages i{font-weight:400;opacity:.7;font-style:normal}
 .pages{font-variant-numeric:tabular-nums;pointer-events:auto}
-.pin{position:absolute;transform:translate(-50%,-50%);width:24px;height:24px;display:grid;place-items:center;background:#0c0f15e0;border:1.8px solid white;color:#fff;box-shadow:0 1px 5px #0007,0 0 0 4px #0002;border-radius:100%;font:650 12px inter}
-.pin[aria-pressed=true],.pin:hover:not(:disabled){background:var(--mint);color:#0b1716;border-color:#103930;z-index:1}
 .pin-names{gap:6px 14px;flex-wrap:wrap}
 .pin-names button{gap:6px;font-size:13px;min-height:28px;text-align:left;color:#d4d7db}
 .pin-names b{font:580 11px inter;background:#2d3135;color:var(--mint);border-radius:50%;width:19px;height:19px;display:grid;place-items:center;flex:none}
@@ -149,16 +147,7 @@ dialog::backdrop{background:#030407d9;backdrop-filter:blur(4px)}
 .results a:hover{background:#242629}
 .results small{display:block;color:var(--muted);margin-top:3px}
 .results .empty{padding-left:18px}
-.note-dialog{width:min(1300px,96vw)}
-.original{overflow:auto}
-.original img{width:100%;min-width:860px;display:block}
 .zoom{width:100vw;height:100dvh;max-height:100dvh;border:none;border-radius:0}
-.large{height:100%;display:flex;flex-direction:column}
-.zoom-port{flex:1;overflow:auto;background:black}
-.zoom-area{width:100%;height:100%}
-.zoom-under{display:flex;align-items:center;padding:10px 24px;gap:12px;max-height:35dvh;overflow:auto}
-.zoom-under .controls{position:static;gap:12px;flex:none}
-.zoom-under .pin-info{padding:0}
 #notice:not(:empty){position:fixed;bottom:32px;left:50%;transform:translateX(-50%);color:#111416;background:var(--mint);border-radius:10px;font-size:14px;font-weight:530;padding:12px 20px;box-shadow:0 2px 20px #0004;z-index:5}
 @media(max-width:1160px){
   .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -220,11 +209,9 @@ dialog::backdrop{background:#030407d9;backdrop-filter:blur(4px)}
   .tabs button{font-size:13px;white-space:nowrap}
   .labels{font-size:13px;margin-left:auto}
   .study-copy{font-size:14.5px}
-  .pin{width:21px;height:21px;font-size:11px}
   .pin-info{padding:11px 13px 0}
   .pin-names{gap:4px 12px}
   .pin-names button{font-size:12.5px}
-  .zoom-under{flex-direction:column;padding:12px 14px;align-items:stretch;gap:8px}
   .dialogbar{font-size:14px;gap:4px;padding:10px}
   .dialogbar input{font-size:16px;padding-left:8px}
   .dialogbar #scale{font-size:11px}
@@ -233,7 +220,6 @@ dialog::backdrop{background:#030407d9;backdrop-filter:blur(4px)}
   .two .spec button{font-size:15px;gap:3px;line-height:1.18}
   .two .spec svg{width:14px}
   .two .photo{height:44vw;padding:0}
-  .two .pin{width:17px;height:17px;font-size:9px;border-width:1px}
   .two .controls{bottom:4px;left:5px;right:5px;justify-content:center}
   .two .photo .stain{display:none}
   .two .pages{font-size:11px;height:26px}

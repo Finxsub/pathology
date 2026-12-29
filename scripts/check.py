@@ -72,3 +72,19 @@ for mock in theory['mocks']:
     assert all(q['chapter'] in ids for q in mock)
     assert sum(int(m) for q in mock for m in q['marks'].split('+'))==20
 print('16 chapters, 80 outlines, 75 historical questions, 8 forecasts and 6 complete mocks')
+
+regions=read('regions')
+extra_locations=0
+for image,features in regions.items():
+    assert image in pins
+    for index,points in features.items():
+        assert 0<=int(index)<len(pins[image]) and points
+        for x,y,r in points:
+            assert 0<x<100 and 0<y<100 and 0<r<25
+            extra_locations+=1
+assert extra_locations==238 and len(regions)==67
+for topic in path:
+    for prompt,answer in topic['cases']:
+        history,feature,question=prompt.splitlines()
+        assert history and feature and question.endswith('?') and answer
+print(f'{extra_locations} additional locations, {sum(len(t["cases"]) for t in path)} three-part diagnosis cases')

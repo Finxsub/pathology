@@ -18,7 +18,7 @@ def literal(obj):
     return json.dumps(obj, separators=(',', ':')).replace('<', r'\u003c')
 
 page = (root/'index.html').read_text()
-for name in ['style','quiz']:
+for name in ['style','quiz','viewer']:
     css=(root/f'{name}.css').read_text()
     for font in (root/'fonts').glob('*.woff2'):
         css=css.replace(f'fonts/{font.name}',data_uri(font))
@@ -46,7 +46,7 @@ logo=data_uri(root/'logo.svg')
 js=js.replace('=LOGO;', '='+literal(logo)+';')
 page=page.replace('href="logo.svg"',f'href="{logo}"')
 page=page.replace('<script src="quiz.js" defer></script>','<script>{'+js+'}</script><script>'+(root/'quiz.js').read_text()+'</script>')
-for name in ['theory.js','app.js']:
+for name in ['viewer.js','theory.js','app.js']:
     page=page.replace(f'<script src="{name}" defer></script>','<script>'+(root/name).read_text()+'</script>')
 licenses='\n'.join(p.read_text() for p in (root/'fonts').glob('*.txt'))
 output.write_text(page+'\n<!--\n'+licenses.replace('--','—')+'\n-->\n')
