@@ -81,6 +81,9 @@ for ref,points in pins.items():
 # their wording overlaps. Join practical slides only by the supplied IDs.
 theory=load('theory')
 visuals=load('visuals')
+prompts=load('prompts')
+references=load('reference-images')
+question_links=[]
 for identifier,figure in load('figures').items():
     node('figure:'+identifier,figure['label'],'site/'+figure['src'],'Theory figures','image')
 source='site/data/theory.json'
@@ -104,15 +107,18 @@ for chapter in theory['chapters']:
         node(ref,note['title'],source,section)
         connect(key,ref,'answer_outline')
         visual_id=f"{chapter['id']}/{i}"
+        exercise='exercise:'+visual_id
+        node(exercise,prompts[visual_id]['question'],'site/data/prompts.json',section)
+        connect(ref,exercise,'practice_question')
         visual=visuals[visual_id]
         for kind in ('flow','table'):
             if visual.get(kind):
                 aid=f'{kind}:{visual_id}'
                 node(aid,f"{kind.title()} · {note['title']}",'site/data/visuals.json',section)
                 connect(ref,aid,kind)
-        for image in visual['images']:
+        for image in references[visual_id]:
             target=image if image.startswith('x') else 'figure:'+image
-            connect(ref,target,'illustrated_by','site/data/visuals.json')
+            connect(exercise,target,'illustrated_by','site/data/reference-images.json')
     for q in chapter['questions']:
         paper=f"{q['kind']} · {q['paper']}"
         if paper not in g:
@@ -121,11 +127,13 @@ for chapter in theory['chapters']:
         node(ref,f"{q['id']} · {q['topic']} · {paper}",source,section)
         connect(paper,ref,'asked')
         connect(key,ref,'past_question')
+        question_links.append((ref,q['targets']))
     if 'forecast' in chapter:
         q=chapter['forecast']
         ref='theory:'+q['id']
         node(ref,f"Forecast {q['id']} · {q['prompt']}",source,section)
         connect(key,ref,'forecast')
+        question_links.append((ref,q['targets']))
 for i,questions in enumerate(theory['mocks'],1):
     key=f'theory:mock:{i}'
     section='Mock papers'
@@ -135,7 +143,12 @@ for i,questions in enumerate(theory['mocks'],1):
         ref=f"{key}:{q['number']}"
         node(ref,f"Mock {i:02} Q{q['number']} · {q['prompt']}",source,section)
         connect(key,ref,'mock_question')
+        question_links.append((ref,q['targets']))
         connect(ref,'theory:'+q['chapter'],'tests')
+
+for ref,targets in question_links:
+    for target in targets:
+        connect(ref,'exercise:'+target,'related_exercise',source)
 
 to_json(g,dict(groups),str(dest/'study-map.json'),force=True,community_labels=names,built_at_commit=ast.get('built_at_commit'))
 to_html(g,dict(groups),str(dest/'study-map.html'),community_labels=names)

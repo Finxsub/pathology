@@ -5,6 +5,7 @@
 ## Study workflow
 
 - Start with [Theory](https://finxsub.github.io/pathology/#theory) for General, Musculoskeletal or Neurosensory Pathology. Choose First priority for the six most recurrent chapters. Choose a topic from the chapter menu or follow the arrows. Use reading mode to hide navigation. Past questions opens a side panel that closes with Escape, the close button or a swipe to the right. Practice offers mock papers and related exercises. Mark reviewed to save chapter progress in the current browser.
+- Open a [practice question](https://finxsub.github.io/pathology/#theory/shock/2), then choose **Write your answer**. **Use answer plan** inserts the guiding questions into an empty draft. Use `# ` for headings, `- ` for bullets, `→` for flowchart steps and `|` between table cells. Put each row on a new line. Check off the parts you covered. Drafts and checklists stay in the current browser. Use your own copy of Robbins to check medical content. **Original course notes** opens the earlier revision material, which has no verified Robbins attribution.
 - The [Mock papers](https://finxsub.github.io/pathology/#theory/mock/1) section includes six generated 20-mark sets. Write the paper before using the review links. Forecasts are also generated practice.
 - Search notes, paper IDs, slide names or features with the search box or slash key. [Important](https://finxsub.github.io/pathology/#atlas) keeps all the original Pathology and Microbiology practicals together. Select a subject or topic group there.
 - Open a topic. Tap an open ring or a matching label to inspect a feature. Dashed rings mark further examples. Use the arrows to switch between the college specimen, gross views and supplemental examples. Tap the image or expand button for a full-screen view. Pinch, use the wheel, double-tap or press + and − to zoom. Drag to pan. Press 0 to fit, use the left and right arrow keys to change specimens and press L to toggle landmarks. Select a feature to centre it, then choose Next to inspect additional examples. The opacity slider adjusts ring visibility. College notes uses the same viewer for the original annotated pages.
@@ -15,9 +16,9 @@
 
 ## Coverage
 
-Theory follows the [supplied Group D reference](https://github.com/Finxsub/syllabus/blob/e4a0f4a8330d54018a1afac0c416cbc85dd3810f/IBMS_Master_Import.md#subject-d). The 16 chapters contain 80 illustrated answers with 321 additional explanatory points, 80 flow diagrams, 80 tables, 47 board and 28 internal question summaries, and eight forecasts. Priorities describe historical chapter recurrence. They do not predict the next exam.
+Theory follows the [supplied Group D reference](https://github.com/Finxsub/syllabus/blob/e4a0f4a8330d54018a1afac0c416cbc85dd3810f/IBMS_Master_Import.md#subject-d). The 16 chapters contain 80 written exercises with 252 guiding questions, archived notes with 321 additional explanatory points, 80 flow diagrams, 80 tables, 47 board and 28 internal question summaries, and eight forecasts. Priorities describe historical chapter recurrence. They do not predict the next exam.
 
-The reader uses 46 newly bundled reference figures alongside existing credited images. 52 topics have dedicated figures. Each figure has a source and licence link.
+The theory reader uses [31 non-microscopic visual references](docs/reference-images.md) across 34 topics. Each has a source and licence link. The practical slide viewer remains separate.
 
 Important contains 20 pathology and 29 microbiology records. 60 practical images and 42 reference photographs. 160 labelled features and 238 additional locations across 69 pathology images. Scored modes exclude the uncertain opening pathology field and the cabinet with conflicting labels on microbiology page 4, leaving 100 spotter images, 157 feature prompts, 50 diagnosis cases and 51 viva questions. The twelve tumors have three cases and three viva questions each.
 
@@ -47,6 +48,7 @@ Read [PLAN.md](PLAN.md) and the latest git log. Keep edits on main. The gh-pages
 | site/data/microbiology.json | Compact rows with page number, title, group, recognition clue, explanation and distinction. |
 | site/data/media.json, pins.json, extra.json | Display dimensions, positions and reference cases. Source links and image-specific licence terms live in the credits and provenance files. |
 | site/theory.js, site/data/theory.json | Written revision, chapter filters, source question references, progress, mock papers and links to practicals. |
+| site/data/prompts.json, reference-images.json | Exam prompts, answer checklists and selected non-microscopic references keyed by chapter and topic number. |
 | site/data/visuals.json, figures.json | Per-topic flow steps, tables, figure IDs, author credits, licences, pinned file URLs and digests. |
 | site/viewer.js, viewer.css, data/regions.json | Gesture controls, feature rings and additional coordinates. |
 | site/app.js, style.css | Hash routing, search, atlas, comparison, digital zoom, landmarks, notes, progress and persistence. |

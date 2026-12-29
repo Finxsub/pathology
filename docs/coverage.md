@@ -2,7 +2,7 @@
 
 ## Written Pathology · Group D
 
-The [IBMS I master reference, version 1.0](https://github.com/Finxsub/syllabus/blob/e4a0f4a8330d54018a1afac0c416cbc85dd3810f/IBMS_Master_Import.md#subject-d) is the scope for [Theory](../site/data/theory.json). Each answer pairs an exam-length response with a deeper explanation, a concept sequence and a comparison or recall table. These are original revision notes without faculty sign-off. The reader shows historical board marks by paper on the chapter cards. The shortened year labels run from 74 to 82 BS with 77 absent from the supplied corpus. The exam records are summaries from that compilation. They have been checked against the supplied Markdown, without an independent review of the original paper scans.
+The [IBMS I master reference, version 1.0](https://github.com/Finxsub/syllabus/blob/e4a0f4a8330d54018a1afac0c416cbc85dd3810f/IBMS_Master_Import.md#subject-d) is the scope for [Theory](../site/data/theory.json). Every topic opens with an [original practice question](../site/data/prompts.json) and three or four writing prompts. The archived notes pair a short response with further detail, a concept sequence and a table. These notes predate the practice questions and have neither faculty sign-off nor verified Robbins citations. The reader shows historical board marks by paper on the chapter cards. The shortened year labels run from 74 to 82 BS with 77 absent from the supplied corpus. The exam records are summaries from that compilation. They have been checked against the supplied Markdown, without an independent review of the original paper scans.
 
 | Block | Coverage |
 | --- | --- |
@@ -16,7 +16,7 @@ Eight forecasts and six 20-mark mock papers are generated exercises. Keep them s
 
 ## Theory illustrations
 
-[Visuals](../site/data/visuals.json) uses the chapter ID and the one-based topic position. Keep that mapping aligned with the notes and existing links. Numeric image keys resolve to [credited figures](../site/data/figures.json) and x-prefixed keys to the existing practical reference collection. The 80 figure placements illustrate 52 of 80 answers. Some support differential diagnosis or show the same process in another organ. Follow the figure caption for the actual site and diagnosis. The 46 new files are unchanged WebP derivatives from [PathDeck's pinned Commons collection](https://github.com/PranayJuneja/PathDeck/blob/f9480d8ebbd74f7c1eeda0a30c189c5acfc09106/content/media.json). Image credits preserve the author's attribution, original source link, licence, transformation and file checksum. The app embeds these files offline. External credit links still need a connection.
+The [selected figures](reference-images.md) use chapter ID and one-based topic position. The theory reader displays gross photographs, clinical images, scans and illustrations. Earlier image associations in [visuals.json](../site/data/visuals.json) are retained for archival use. The app embeds the files offline. External credit links still need a connection.
 
 ## What the four practical uploads establish
 
