@@ -1,17 +1,17 @@
 # Graph Report - pathology  (2026-12-29)
 
 ## Corpus Check
-- 31 files · ~60,982 words
+- 34 files · ~68,406 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 5 file(s) not represented in the graph (top: .woff2 3, (none) 2)
 
 ## Summary
-- 172 nodes · 312 edges · 14 communities (12 shown, 2 thin omitted)
+- 183 nodes · 331 edges · 14 communities (12 shown, 2 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 10 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `5593ab3f`
+- Built from commit: `da9f111b`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -19,7 +19,7 @@
 - app.js
 - quiz.js
 - slide
-- icon
+- bookmarks
 - Pathscope · production handoff
 - offline.py
 - smoke.py
@@ -39,9 +39,9 @@
 5. `click()` - 11 edges
 6. `atlas()` - 10 edges
 7. `slide()` - 9 edges
-8. `small()` - 8 edges
-9. `route()` - 8 edges
-10. `next()` - 8 edges
+8. `renderTheory()` - 9 edges
+9. `small()` - 8 edges
+10. `route()` - 8 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `load()` --indirect_call--> `mediaUrl()`  [INFERRED]
@@ -72,20 +72,20 @@ Nodes (25): advanceBtn(), answerOptions(), casePrompt(), choose(), click(), deck
 Cohesion: 0.33
 Nodes (9): escapeHtml(), list(), mediaUrl(), pageControls(), photo(), pinInfo(), showPin(), slide() (+1 more)
 
-### Community 3 - "icon"
+### Community 3 - "bookmarks"
 Cohesion: 0.33
 Nodes (11): atlas(), bookmarks(), find(), groupBlock(), heading(), link(), pairKey(), practice() (+3 more)
 
 ### Community 4 - "Pathscope · production handoff"
 Cohesion: 0.07
-Nodes (23): Comparison with external study material, Course coverage and exam evidence, Practical questions and priority, Theory illustrations, What the four practical uploads establish, Written Pathology · Group D, Maintenance, Supplemental pathology media (+15 more)
+Nodes (26): Comparison with external study material, Course coverage and exam evidence, Practical questions and priority, Theory illustrations, What the four practical uploads establish, Written Pathology · Group D, Maintenance, Supplemental pathology media (+18 more)
 
 ### Community 5 - "offline.py"
-Cohesion: 0.10
+Cohesion: 0.11
 Nodes (4): read(), data_uri(), encode(), literal()
 
 ### Community 6 - "smoke.py"
-Cohesion: 0.32
+Cohesion: 0.28
 Nodes (3): act(), click(), q()
 
 ### Community 7 - "renderStudy"
@@ -101,8 +101,8 @@ Cohesion: 0.31
 Nodes (9): card(), icon(), navbar(), search(), update(), showDialog(), side(), small() (+1 more)
 
 ### Community 12 - "theory.js"
-Cohesion: 0.43
-Nodes (5): blocks, figureMarkup(), paperChart(), questionDrawer(), renderTheory()
+Cohesion: 0.24
+Nodes (11): bindDraft(), refresh(), blocks, draftSheet(), figureMarkup(), formatDraft(), noteBullets(), paperChart() (+3 more)
 
 ### Community 13 - "openViewer"
 Cohesion: 0.24
@@ -117,6 +117,6 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `Pathscope · IBMS I Pathology theory and M1 practicals` connect `Pathscope · IBMS I Pathology theory and M1 practicals` to `Pathscope · production handoff`?**
   _High betweenness centrality (0.015) - this node is a cross-community bridge._
 - **Should `Pathscope · production handoff` be split into smaller, more focused modules?**
-  _Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06628787878787878 - nodes in this community are weakly interconnected._
 - **Should `offline.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.10256410256410256 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.1076923076923077 - nodes in this community are weakly interconnected._
