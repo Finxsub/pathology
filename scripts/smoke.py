@@ -35,6 +35,30 @@ with sync_playwright() as p:
     page.wait_for_function("document.querySelectorAll('.t-tile').length===6")
     click('a[href="#theory/shock"]')
     page.wait_for_selector('.t-done input')
+    assert not page.locator('.core').is_visible()
+    assert 'classify shock' in page.locator('.exam-question h2').inner_text()
+    click('[data-part="0"]')
+    assert '1 / 3' in page.inner_text('#covered')
+    click('.draft summary')
+    click('.use-plan')
+    assert page.locator('.draft-preview h3').count()==3
+    text='# Heading\n- one\n- <b>plain</b>\na -> b → c\nA | B\nx | y'
+    page.fill('textarea',text)
+    assert not page.locator('.use-plan').is_visible()
+    assert page.locator('.draft-preview ul li').count()==2
+    assert page.locator('.draft-preview ol li').count()==3
+    assert page.locator('.draft-preview table td').inner_text()=='y'
+    assert not page.locator('.draft-preview b').count()
+    click('#past')
+    click('.question-links a[href="#theory/shock/2"]')
+    page.wait_for_selector('.reader h1:text-is("Septic shock")')
+    assert not page.input_value('textarea')
+    assert '0 / 4' in page.inner_text('#covered')
+    page.select_option('#reading-topic','0')
+    page.wait_for_selector('.reader h1:text-is("Shock")')
+    assert page.input_value('textarea')==text
+    assert '1 / 3' in page.inner_text('#covered')
+    click('.archive summary')
     assert 'hypoperfusion' in page.locator('.core').inner_text()
     assert page.locator('.deeper h3').count()>=4
     click('#past')
@@ -195,6 +219,16 @@ with sync_playwright() as p:
     assert page.evaluate("""async()=>{
       for(const key of Object.keys(theory.visuals)){
         renderTheory(...key.split('/'));
+        const archive=document.querySelector('.archive');
+        if(archive.open||document.documentElement.scrollWidth>innerWidth||
+           document.querySelectorAll('[data-part]').length!==theory.prompts[key].parts.length||
+           document.querySelectorAll('.gallery img').length!==theory.references[key].length)throw Error(key);
+        archive.open=true;
+        const [id,n]=key.split('/');
+        const note=theory.chapters.find(c=>c.id===id).notes[n-1];
+        const points=Array.from(document.querySelectorAll('.core ol>li'),li=>
+          Array.from(li.querySelectorAll('p'),p=>p.textContent).join(' '));
+        if(JSON.stringify(points)!==JSON.stringify(note.points))throw Error('Changed text '+key);
         if(document.documentElement.scrollWidth>innerWidth ||
           !document.querySelector('.reader .core p') ||
           document.querySelectorAll('.reader .deeper h3').length<4 ||

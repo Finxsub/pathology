@@ -10,7 +10,7 @@ function theoryResults(words) {
     <div>${escapeHtml(title)}<small>Theory · ${c.title}</small></div>${icon('chevron-right',16)}</a>`;
   return theory.chapters.map(c=>{
     if(matches([c.title,blocks[c.block],c.block].join(' ')))return result(c,c.title);
-    const notes=c.notes.map((n,i)=>matches([c.title,n.title,...n.points,...n.details.flat()].join(' '))?
+    const notes=c.notes.map((n,i)=>matches([c.title,n.title,theory.prompts[c.id+'/'+(i+1)].question,...theory.prompts[c.id+'/'+(i+1)].parts,...n.points,...n.details.flat()].join(' '))?
       result(c,n.title,'/'+(i+1)):'').join('');
     return notes || (c.questions.some(q=>matches([q.id,q.prompt,q.paper].join(' ')))?result(c,c.title,'/papers'):'');
   }).join('');
@@ -25,13 +25,13 @@ function topicLinks(q){
 }
 
 function renderTheory(id,part){
-  const {chapters,mocks}=theory;
+  const {chapters,mocks,prompts}=theory;
   const chapter=chapters.find(c=>c.id===id);
   const reviewed=c=>personal.reviewed?.includes(c.id);
   const home='<a href="#theory">Theory</a>';
   const back=link('theory','arrow-left','All chapters');
   const footer=`<p class="t-foot">Based on <a href="${source}" target="_blank" rel="noopener">IBMS I · Group D ↗</a>.
-    Question summaries and priorities come from the supplied study corpus. Answer notes are revision aids and have no independent clinical review.</p>`;
+    Past questions are summaries. Practice questions are original exercises. The archived notes have no independent clinical review.</p>`;
   const filters=(items,active)=>`<div class="t-filters">${Object.entries(items).map(([key,value])=>
     `<a href="#theory${key?'/'+key:''}" ${key===active?'aria-current="page"':''}>${value}</a>`).join('')}</div>`;
   if(id==='mock'){
@@ -50,10 +50,11 @@ function renderTheory(id,part){
     const show=c=>!filter||(filter==='first'?c.rank==='First':c.block===filter);
     const tile=c=>`<a class="t-tile" href="#theory/${c.id}">
       <small>${c.rank?`<b class="${c.rank==='First'?'t-high':''}">${c.rank}</b> · ${c.count}/8 board papers`:'Syllabus only'}${reviewed(c)?' · ✓ Reviewed':''}</small>
-      <h3>${c.title}</h3>${c.rank?paperChart(c):''}<span>${c.notes.length} ${c.notes.length===1?'topic':'topics'}${c.questions.length?' · '+c.questions.length+ (c.questions.length===1?' past question':' past questions'):''}${icon('arrow-right',17)}</span></a>`;
+      <h3>${c.title}</h3>${c.rank?paperChart(c):''}<span>${c.notes.length} ${c.notes.length===1?'exercise':'exercises'}${c.questions.length?' · '+c.questions.length+ (c.questions.length===1?' past question':' past questions'):''}${icon('arrow-right',17)}</span></a>`;
     app.innerHTML=heading(['TU MBBS','IBMS I · Group D'],'Pathology theory',
       link('atlas','star','Important slides')+link('theory/mock/1','pencil-line','Mock papers'))+
-      `<div class="t-guide"><div><strong>20 marks</strong> · Two 4-mark answers and four 3-mark notes in the latest four papers.
+      `<div class="t-guide"><div><strong>${Object.keys(prompts).length} written questions</strong> · Choose a chapter to practise, write an answer and check each part.
+      <p>The latest four board papers each had two 4-mark answers and four 3-mark notes. Total 20 marks.</p>
       <p>First, Next and Reserve reflect chapter recurrence across eight board papers and three internal batches. Bars show marks by paper year (BS). Future questions may differ.</p></div>
       <span>${chapters.filter(reviewed).length} / ${chapters.length} reviewed</span></div>`+
       filters(groups,filter)+Object.entries(blocks).map(([key,name])=>{
@@ -74,7 +75,17 @@ function renderTheory(id,part){
   const next=chapters[chapters.indexOf(c)+1];
   const nextLink=c.notes[index+1]?routeFor(index+1):next?'#theory/'+next.id:'#theory';
   const nextTitle=c.notes[index+1]?.title.split(' • ')[0]||next?.title||'All chapters';
-  const [title,subtitle]=note.title.split(' • ');
+  const [title]=note.title.split(' • ');
+  const prompt=prompts[key];
+  const past=c.questions.filter(q=>q.targets.includes(key));
+  const gallery=references.length?`<aside class="gallery">
+      <h2>${icon('image',17)}Visual reference${references.length>1?'s':''}</h2>
+      <section class="illustrations">${references.map((id,i)=>figureMarkup(id,key,i)).join('')}</section>
+    </aside>`:'';
+  const relatedPapers=past.length?`<details class="topic-papers">
+    <summary>Past questions on this topic (${past.length})${icon('chevron-down',16)}</summary>
+    ${past.map(q=>`<div><small>${q.kind} · ${q.paper} · ${q.id} · ${q.marks} marks</small><p>${escapeHtml(q.prompt)}</p></div>`).join('')}
+  </details>`:'';
   const [head,...rows]=visual.table;
   const tools=`<div class="read-tools">
     ${c.questions.length?`<button class="btn" id="past">${icon('history',16)}Past questions (${c.questions.length})</button>`:''}
@@ -94,13 +105,30 @@ function renderTheory(id,part){
     <article class="reader">
       <div class="chapter-name">${escapeHtml(c.title)}</div>
       <h1>${escapeHtml(title)}</h1>
-      ${subtitle?`<p class="read-sub">${escapeHtml(subtitle)}</p>`:''}
+      <div class="exercise${gallery?' with-gallery':''}">
+        <div>
+          <div class="exam-question">
+            <div class="prompt-label">Practice question</div>
+            <h2>${escapeHtml(prompt.question)}</h2>
+            <div class="check-head"><h3>Answer plan</h3><span id="covered" role="status"></span></div>
+            <ol class="checklist">${prompt.parts.map((part,i)=>`
+              <li><label><input type="checkbox" data-part="${i}"><span>${escapeHtml(part)}</span></label></li>`).join('')}</ol>
+            <p class="guide-text">Tick each part as you cover it. Check your answer against your copy of Robbins.</p>
+          </div>
+          ${relatedPapers}
+        </div>
+        ${gallery}
+      </div>
       ${draftSheet()}
+      <details class="archive">
+        <summary><span>Original course notes<small>These earlier notes have not been verified against Robbins.</small></span>${icon('chevron-down')}</summary>
+        <h2>Flowchart</h2>
       <ol class="pathway" aria-label="Concept sequence">${visual.flow.map(step=>`<li>${escapeHtml(step)}</li>`).join('')}</ol>
       <div class="answer-grid">
         <section class="core">
-          <h2>Exam answer</h2>
-          ${note.points.map(point=>`<p>${escapeHtml(point)}</p>`).join('')}
+          <h2>Key points</h2>
+          <ol>${note.points.map((point,i)=>`
+            <li><h3>${escapeHtml(prompt.parts[i])}</h3>${noteBullets(point)}</li>`).join('')}</ol>
         </section>
         <div class="comparison">
           <h2>At a glance</h2>
@@ -110,11 +138,11 @@ function renderTheory(id,part){
           </div>
         </div>
       </div>
-      ${references.length?`<section class="illustrations">${references.map((id,i)=>figureMarkup(id,key,i)).join('')}</section>`:''}
       <h2>In depth</h2>
       <section class="deeper">${note.details.map(([label,body])=>
-        `<div><h3>${escapeHtml(label)}</h3><p>${escapeHtml(body)}</p></div>`).join('')}</section>
+        `<div><h3>${escapeHtml(label)}</h3>${noteBullets(body)}</div>`).join('')}</section>
       <p class="exam-cue">${icon('pencil-line')} ${escapeHtml(c.tip)}</p>
+      </details>
       ${c.slides.length?`<div class="read-slides">${c.slides.map(id=>link('slide/'+id,'microscope',find(id).title)).join('')}</div>`:''}
     </article>
     <div class="read-base">
@@ -122,6 +150,21 @@ function renderTheory(id,part){
       <a href="${nextLink}">Next · ${escapeHtml(nextTitle)}${icon('arrow-right')}</a>
     </div>`+footer;
   bindDraft(key);
+  const parts=[...app.querySelectorAll('[data-part]')];
+  function showCount(){
+    $('#covered').textContent=parts.filter(input=>input.checked).length+' / '+parts.length+' covered';
+  }
+  for(const input of parts){
+    const index=Number(input.dataset.part);
+    input.checked=personal.coverage?.[key]?.includes(index)||false;
+    input.onchange=()=>{
+      const coverage=personal.coverage ||= {};
+      coverage[key]=parts.filter(el=>el.checked).map(el=>Number(el.dataset.part));
+      showCount();
+      write();
+    };
+  }
+  showCount();
   $('.t-done input').onchange=e=>{
     const done=new Set(personal.reviewed);
     if(e.target.checked)done.add(c.id);
@@ -143,6 +186,17 @@ function renderTheory(id,part){
     openViewer({src:mediaUrl(m.src),title:m.label?.split(' · ')[0]||m.context,caption:m.label?.split(' · ')[1]});
   });
   if(part==='papers')questionDrawer(c,false);
+}
+
+// Keep the original wording and abbreviations intact when separating sentences.
+function noteBullets(text){
+  const sentences=[];
+  for(const part of text.split(/\.\s+(?=[A-Z])/)){
+    if(sentences.length&&/\b(e\.g|i\.e|vs)$/.test(sentences.at(-1)))sentences[sentences.length-1]+='. '+part;
+    else sentences.push(part);
+  }
+  for(let i=0;i<sentences.length-1;i++)sentences[i]+='.';
+  return '<ul>'+sentences.map(s=>`<li><p>${escapeHtml(s)}</p></li>`).join('')+'</ul>';
 }
 
 function paperChart(c){
@@ -223,6 +277,7 @@ function draftSheet(){
     <div class="draft-grid">
       <div>
         <div class="draft-tools">
+          <button class="use-plan">Use answer plan</button>
           <button data-insert="# ">Heading</button><button data-insert="- ">• Bullet</button>
           <button data-insert=" → ">→ Flow</button><button data-insert=" | ">Table column</button>
         </div>
@@ -241,6 +296,7 @@ function bindDraft(key){
   try{field.value=localStorage.getItem(storageKey)||'';}catch{available=false;}
   function refresh(){
     const text=field.value.trim();
+    $('.use-plan').hidden=!!text;
     $('.draft-preview').innerHTML=formatDraft(text)||
       '<p>Use arrows between steps to draw a flowchart. Separate columns with | and put each row on a new line.</p>';
     const count=text?text.split(/\s+/).filter(s=>/[\p{L}\d]/u.test(s)).length:0;
@@ -255,7 +311,16 @@ function bindDraft(key){
     }catch{available=false;}
     refresh();
   };
-  for(const b of draft.querySelectorAll('button'))b.onclick=()=>{
+  $('.use-plan').onclick=()=>{
+    if(field.value.trim())return;
+    const parts=theory.prompts[key].parts;
+    field.value=parts.map(part=>'# '+part+'\n- ').join('\n\n');
+    const start=field.value.indexOf('\n- ')+3;
+    field.focus();
+    field.setSelectionRange(start,start);
+    field.oninput();
+  };
+  for(const b of draft.querySelectorAll('[data-insert]'))b.onclick=()=>{
     const token=b.dataset.insert;
     const pos=field.selectionStart;
     const startLine=!token.startsWith(' ')&&pos&&field.value[pos-1]!=='\n';
