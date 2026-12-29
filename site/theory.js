@@ -10,7 +10,7 @@ function theoryResults(words) {
     <div>${escapeHtml(title)}<small>Theory · ${c.title}</small></div>${icon('chevron-right',16)}</a>`;
   return theory.chapters.map(c=>{
     if(matches([c.title,blocks[c.block],c.block].join(' ')))return result(c,c.title);
-    const notes=c.notes.map((n,i)=>matches([c.title,n.title,...n.points].join(' '))?
+    const notes=c.notes.map((n,i)=>matches([c.title,n.title,...n.points,...n.details.flat()].join(' '))?
       result(c,n.title,'/'+(i+1)):'').join('');
     return notes || (c.questions.some(q=>matches([q.id,q.prompt,q.paper].join(' ')))?result(c,c.title,'/papers'):'');
   }).join('');
@@ -24,7 +24,6 @@ function renderTheory(id,part){
   const back=link('theory','arrow-left','All chapters');
   const footer=`<p class="t-foot">Based on <a href="${source}" target="_blank" rel="noopener">IBMS I · Group D ↗</a>.
     Question summaries and priorities come from the supplied study corpus. Answer notes are revision aids and have no independent clinical review.</p>`;
-  const panel=(label,body,open=false)=>`<details ${open?'open':''}><summary>${escapeHtml(label)}${icon('chevron-down')}</summary>${body}</details>`;
   const filters=(items,active)=>`<div class="t-filters">${Object.entries(items).map(([key,value])=>
     `<a href="#theory${key?'/'+key:''}" ${key===active?'aria-current="page"':''}>${value}</a>`).join('')}</div>`;
   if(id==='mock'){
@@ -43,11 +42,11 @@ function renderTheory(id,part){
     const show=c=>!filter||(filter==='first'?c.rank==='First':c.block===filter);
     const tile=c=>`<a class="t-tile" href="#theory/${c.id}">
       <small>${c.rank?`<b class="${c.rank==='First'?'t-high':''}">${c.rank}</b> · ${c.count}/8 board papers`:'Syllabus only'}${reviewed(c)?' · ✓ Reviewed':''}</small>
-      <h3>${c.title}</h3><span>${c.notes.length} ${c.notes.length===1?'outline':'outlines'}${c.questions.length?' · '+c.questions.length+' past questions':''}${icon('arrow-right',17)}</span></a>`;
+      <h3>${c.title}</h3>${c.rank?paperChart(c):''}<span>${c.notes.length} ${c.notes.length===1?'topic':'topics'}${c.questions.length?' · '+c.questions.length+ (c.questions.length===1?' past question':' past questions'):''}${icon('arrow-right',17)}</span></a>`;
     app.innerHTML=heading(['TU MBBS','IBMS I · Group D'],'Pathology theory',
-      link('atlas','star','Important slides')+link('theory/mock/1','pencil-line','Mock papers',true))+
+      link('atlas','star','Important slides')+link('theory/mock/1','pencil-line','Mock papers'))+
       `<div class="t-guide"><div><strong>20 marks</strong> · Two 4-mark answers and four 3-mark notes in the latest four papers.
-      <p>First, Next and Reserve reflect chapter recurrence across eight board papers and three internal batches. Future questions may differ.</p></div>
+      <p>First, Next and Reserve reflect chapter recurrence across eight board papers and three internal batches. Bars show marks by paper year (BS). Future questions may differ.</p></div>
       <span>${chapters.filter(reviewed).length} / ${chapters.length} reviewed</span></div>`+
       filters(groups,filter)+Object.entries(blocks).map(([key,name])=>{
         const items=chapters.filter(c=>c.block===key&&show(c));
@@ -55,26 +54,62 @@ function renderTheory(id,part){
       }).join('')+footer;
     return;
   }
-  const c=chapter, f=c.forecast;
-  const papers=['Board','Internal'].map(kind=>{
-    const rows=c.questions.filter(q=>q.kind===kind);
-    return rows.length?panel(kind+' questions · '+rows.length,rows.map(q=>
-      `<article><small>${kind==='Internal'?'Batch ':''}${q.paper} · Q${q.number} · ${q.marks} marks</small>
-      <p>${escapeHtml(q.prompt)}</p><small>${q.id} · PDF p. ${q.page}</small></article>`).join(''),part==='papers'):'';
-  }).join('');
-  const selected=c.notes[Number(part)-1]?Number(part)-1:0;
-  app.innerHTML=heading([home,blocks[c.block]],c.title,back)+`
-    <div class="t-layout"><section class="t-paper">
-    <p class="t-tip">${escapeHtml(c.tip)}</p><h2>Answer outlines</h2>
-    ${c.notes.map((n,i)=>panel(n.title,list(n.points),i===selected)).join('')}
-    <label class="t-done"><input type="checkbox" ${reviewed(c)?'checked':''}> Mark chapter reviewed</label>
-    </section><section class="t-paper t-papers">
-    ${papers?'<h2>Past questions</h2><p>Summaries from the supplied papers.</p>'+papers:''}
-    ${f?`<article><small>Forecast · generated practice · ${f.id}</small><p>${escapeHtml(f.prompt)}</p>
-      ${panel('Answer plan · '+f.marks,`<p>${escapeHtml(f.outline)}</p>`)}</article>`:''}
-    ${c.slides.length?'<h2>Important slides</h2>'+c.slides.map(id=>link('slide/'+id,'microscope',find(id).title)).join(''):''}
-    <h2>Keep practising</h2>${link('theory/mock/1','pencil-line','Mock papers')}
-    </section></div>`+footer;
+  const c=chapter;
+  const index=c.notes[Number(part)-1]?Number(part)-1:0;
+  const note=c.notes[index];
+  const visual=theory.visuals[c.id+'/'+(index+1)];
+  const routeFor=i=>'#theory/'+c.id+'/'+(i+1);
+  const pager=(i,side)=>c.notes[i]?
+    `<a class="tiny" href="${routeFor(i)}" aria-label="${side==='left'?'Previous':'Next'} topic">${icon('chevron-'+side)}</a>`:'';
+  const next=chapters[chapters.indexOf(c)+1];
+  const nextLink=c.notes[index+1]?routeFor(index+1):next?'#theory/'+next.id:'#theory';
+  const nextTitle=c.notes[index+1]?.title.split(' • ')[0]||next?.title||'All chapters';
+  const [title,subtitle]=note.title.split(' • ');
+  const [head,...rows]=visual.table;
+  const tools=`<div class="read-tools">
+    ${c.questions.length?`<button class="btn" id="past">${icon('history',16)}Past questions (${c.questions.length})</button>`:''}
+    <button class="btn" id="practice">${icon('pencil-line',16)}Practice</button>
+    <button class="tiny" id="focus" aria-label="Toggle reading mode" aria-pressed="false">${icon('maximize')}</button>
+    </div>`;
+  app.classList.add('reading');
+  app.innerHTML=`<div class="read-head">
+    <div class="crumb">${home}${icon('chevron-right',14)}<a href="#theory/${c.block}">${blocks[c.block]}</a></div>
+    ${tools}</div>
+    <div class="topic-rail">
+      ${pager(index-1,'left')}
+      <select aria-label="Topic in this chapter" id="reading-topic">
+        ${c.notes.map((n,i)=>`<option value="${i}" ${i===index?'selected':''}>${i+1}. ${escapeHtml(n.title)}</option>`).join('')}
+      </select>${pager(index+1,'right')}<span>${index+1} / ${c.notes.length}</span>
+    </div>
+    <article class="reader">
+      <div class="chapter-name">${escapeHtml(c.title)}</div>
+      <h1>${escapeHtml(title)}</h1>
+      ${subtitle?`<p class="read-sub">${escapeHtml(subtitle)}</p>`:''}
+      <ol class="pathway" aria-label="Concept sequence">${visual.flow.map(step=>`<li>${escapeHtml(step)}</li>`).join('')}</ol>
+      <div class="answer-grid">
+        <section class="core">
+          <h2>Exam answer</h2>
+          ${note.points.map(point=>`<p>${escapeHtml(point)}</p>`).join('')}
+        </section>
+        <div class="comparison">
+          <h2>At a glance</h2>
+          <div tabindex="0" class="table-wrap" aria-label="Scrollable comparison">
+            <table><thead><tr>${head.map(x=>`<th scope="col">${escapeHtml(x)}</th>`).join('')}</tr></thead>
+            <tbody>${rows.map(row=>`<tr><th scope="row">${escapeHtml(row[0])}</th>${row.slice(1).map(x=>`<td>${escapeHtml(x)}</td>`).join('')}</tr>`).join('')}</tbody></table>
+          </div>
+        </div>
+      </div>
+      ${visual.images.length?`<section class="illustrations">${visual.images.map((id,i)=>figureMarkup(id,c.id+'/'+(index+1),i)).join('')}</section>`:''}
+      <h2>In depth</h2>
+      <section class="deeper">${note.details.map(([label,body])=>
+        `<div><h3>${escapeHtml(label)}</h3><p>${escapeHtml(body)}</p></div>`).join('')}</section>
+      <p class="exam-cue">${icon('pencil-line')} ${escapeHtml(c.tip)}</p>
+      ${c.slides.length?`<div class="read-slides">${c.slides.map(id=>link('slide/'+id,'microscope',find(id).title)).join('')}</div>`:''}
+    </article>
+    <div class="read-base">
+      <label class="t-done"><input type="checkbox" ${reviewed(c)?'checked':''}> Mark chapter reviewed</label>
+      <a href="${nextLink}">Next · ${escapeHtml(nextTitle)}${icon('arrow-right')}</a>
+    </div>`+footer;
   $('.t-done input').onchange=e=>{
     const done=new Set(personal.reviewed);
     if(e.target.checked)done.add(c.id);
@@ -82,5 +117,60 @@ function renderTheory(id,part){
     personal.reviewed=[...done];
     write();
   };
-  if(part) (part==='papers'?$('.t-papers'):$('.t-paper details[open]')).scrollIntoView();
+  $('#reading-topic').onchange=e=>location.hash=routeFor(Number(e.target.value));
+  $('#focus').onclick=e=>{
+    const on=app.classList.toggle('immersive');
+    e.currentTarget.setAttribute('aria-pressed',on);
+    e.currentTarget.innerHTML=icon(on?'minimize':'maximize');
+  };
+  $('#practice').onclick=()=>questionDrawer(c,true);
+  if($('#past'))$('#past').onclick=()=>questionDrawer(c,false);
+  app.querySelectorAll('[data-figure]').forEach(btn=>btn.onclick=()=>{
+    const m=theory.figures[btn.dataset.figure];
+    openViewer({src:mediaUrl(m.src),title:m.label?.split(' · ')[0]||m.context,caption:m.label?.split(' · ')[1]});
+  });
+  if(part==='papers')questionDrawer(c,false);
+}
+
+function paperChart(c){
+  const years=['2074','2075','2076','2078','2079','2080','2081','2082'];
+  return `<div class="history-bars" aria-label="Board marks by year">${years.map(year=>{
+    const marks=c.questions.filter(q=>q.kind==='Board'&&q.paper.startsWith(year)).reduce((a,q)=>a+Number(q.marks),0);
+    return `<div title="${year} · ${marks} marks"><i style="height:${3+marks*2}px"></i>${year.slice(2)}</div>`;
+  }).join('')}</div>`;
+}
+
+function figureMarkup(id,key,i){
+  const m=theory.figures[id],label=m.label||m.context;
+  const external=(href,text)=>`<a href="${escapeHtml(href)}" target="_blank" rel="noopener">${escapeHtml(text)} ↗</a>`;
+  const credit=m.attribution?`<details><summary>Image credit ${icon('chevron-down',14)}</summary>
+    <p>${escapeHtml(m.attribution)} ${external(m.sourceUrl,'Original')} · ${external(m.licenseUrl,m.license)} · ${external(m.original,'File')}</p></details>`:
+    external(mediaUrl('media/extra/credits.html')+'#'+id,'Image credit');
+  const context=key==='meningitis/2'?'Comparison from lung tissue · ':key==='eye-ent/3'?'Compare with the retinal tumour · ':'';
+  return `<figure><button data-figure="${id}" aria-label="Enlarge ${escapeHtml(label)}">
+    <img src="${mediaUrl(m.src)}" alt="${escapeHtml(label)}" loading="lazy">${icon('maximize',16)}</button>
+    <figcaption><b>Fig. ${i+1}</b> ${context}${escapeHtml(label)}</figcaption>${credit}</figure>`;
+}
+
+function questionDrawer(c,practice){
+  const f=c.forecast;
+  const past=['Board','Internal'].map(kind=>{
+    const rows=c.questions.filter(q=>q.kind===kind);
+    return rows.length?`<h3>${kind} · ${rows.length}</h3>`+rows.map(q=>
+      `<article><small>${kind==='Internal'?'Batch ':''}${q.paper} · Q${q.number} · ${q.marks} marks</small>
+      <p>${escapeHtml(q.prompt)}</p><small>${q.id} · PDF p. ${q.page}</small></article>`).join(''):'';
+  }).join('');
+  const exercises=`${f?`<article><small>Generated forecast · ${f.id} · ${f.marks}</small><p>${escapeHtml(f.prompt)}</p>
+      <details><summary>Reveal answer plan ${icon('chevron-down')}</summary><p>${escapeHtml(f.outline)}</p></details></article>`:''}
+    <h3>Mock papers · 20 marks each</h3>${theory.mocks.map((_,i)=>link('theory/mock/'+(i+1),'pencil-line','Set '+(i+1))).join('')}
+    ${c.slides.some(id=>find(id).graded)?'<h3>Practical revision</h3>'+link('spotter/cases/'+c.slides.join(','),'target','Diagnosis cases'):''}`;
+  showDialog(`<div class="dialogbar"><strong>${practice?'Practice':'Past questions'}</strong>${small('close','x','Close')}</div>
+    <div class="drawer-pages"><h2>${escapeHtml(c.title)}</h2>${practice?exercises:past}</div>`,'question-drawer');
+  let start;
+  modal.ontouchstart=e=>{start=e.touches[0];};
+  modal.ontouchend=e=>{
+    const end=e.changedTouches[0];
+    if(start&&end.clientX-start.clientX>80&&Math.abs(end.clientY-start.clientY)<45)modal.close();
+  };
+  modal.addEventListener('close',()=>{modal.ontouchstart=modal.ontouchend=null;},{once:true});
 }

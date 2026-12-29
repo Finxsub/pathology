@@ -84,6 +84,24 @@
             "Shock is systemic hypoperfusion with inadequate cellular oxygen delivery or use. Cells switch to anaerobic metabolism, accumulate lactate and lose ATP.",
             "Classify by mechanism. Hypovolaemic shock follows fluid or blood loss. Cardiogenic shock follows pump failure, e.g. a large myocardial infarct. Obstructive shock follows impaired flow, e.g. massive pulmonary embolism.",
             "Distributive shock involves loss of vascular tone and maldistributed blood flow in sepsis, anaphylaxis or spinal injury. Compensatory tachycardia and renal salt retention may give way to progressive hypoxia, acidosis and irreversible multiorgan injury."
+          ],
+          "details": [
+            [
+              "Compensated stage",
+              "Baroreceptor unloading increases sympathetic tone. Vasoconstriction redirects blood from skin and gut to heart and brain. Renin–angiotensin–aldosterone signalling and vasopressin conserve salt and water, so blood pressure may initially remain normal."
+            ],
+            [
+              "Progressive stage",
+              "Tissue hypoxia and lactic acidosis blunt vasomotor responses. Blood pools in dilated microvessels, venous return falls and declining cardiac output further impairs perfusion. Confusion, tachypnoea and oliguria reflect organ dysfunction."
+            ],
+            [
+              "Irreversible stage",
+              "Extensive cell injury, myocardial depression and loss of gut barrier integrity amplify circulatory failure. Renal tubular injury and centrilobular hepatic necrosis reflect vulnerability to reduced oxygen delivery."
+            ],
+            [
+              "Bedside distinction",
+              "Haemorrhage usually gives cold clammy skin with low filling pressures. Left ventricular pump failure may add pulmonary congestion. Early septic shock may produce warm flushed skin despite severe maldistribution of flow."
+            ]
           ]
         },
         {
@@ -93,6 +111,24 @@
             "Microbial products activate innate immune receptors. TNF, IL-1 and other mediators activate endothelium. Nitric oxide dilates vessels, lowering systemic vascular resistance.",
             "Leaky capillaries reduce effective circulating volume. Tissue factor activation and impaired anticoagulant pathways promote microthrombi and sometimes disseminated intravascular coagulation.",
             "Poorly distributed blood flow and impaired oxygen use lead to cellular injury. Give acute tubular injury and diffuse alveolar damage as organ examples."
+          ],
+          "details": [
+            [
+              "Vascular tone",
+              "Widespread vasodilatation increases vascular capacity and reduces venous return. Even an initially high cardiac output may bypass poorly perfused capillary beds. Later myocardial depression can compound the fall in effective flow."
+            ],
+            [
+              "Coagulation",
+              "Activated endothelium loses thrombomodulin activity and suppresses fibrinolysis. Fibrin deposits impair capillary flow. Consumption of platelets and clotting factors explains simultaneous thrombosis and bleeding in severe disseminated intravascular coagulation."
+            ],
+            [
+              "Organ morphology",
+              "In lung, damage to alveolar epithelium and capillaries produces protein-rich oedema and hyaline membranes. In kidney, tubular epithelial flattening, brush border loss and granular casts may accompany oliguria."
+            ],
+            [
+              "Clinical distinction",
+              "Under adult Sepsis-3 criteria, septic shock requires vasopressors to maintain mean arterial pressure of at least 65 mmHg and lactate above 2 mmol/L despite adequate volume resuscitation. Sepsis alone does not require either finding."
+            ]
           ]
         },
         {
@@ -101,6 +137,24 @@
             "Excess interstitial fluid accumulates when filtration exceeds lymphatic drainage. Increased hydrostatic pressure in heart failure and reduced plasma oncotic pressure in nephrotic syndrome produce protein-poor transudates.",
             "Inflammation increases vascular permeability, producing protein-rich exudate. Lymphatic obstruction impairs protein clearance. Renal sodium retention expands plasma volume.",
             "Localised oedema can follow venous obstruction in one limb. Generalised severe oedema is called anasarca. Dependent oedema often pits under pressure. Pulmonary oedema impairs gas exchange and cerebral oedema risks herniation."
+          ],
+          "details": [
+            [
+              "Heart versus kidney",
+              "Raised systemic venous pressure in right heart failure favours ankle oedema when upright or sacral oedema when recumbent. Renal protein loss lowers plasma albumin, often producing conspicuous morning periorbital swelling."
+            ],
+            [
+              "Amplification",
+              "Reduced effective arterial filling activates renal sodium retention. In heart failure, retained fluid further raises venous pressure. In severe hypoalbuminaemia, newly retained fluid also escapes into interstitial spaces."
+            ],
+            [
+              "Lymphoedema",
+              "Axillary node removal can leave a swollen arm. Persistent protein accumulation drives inflammation, skin thickening and fibrosis, making chronic swelling less compressible than early oedema."
+            ],
+            [
+              "Gross and microscopic clues",
+              "Oedematous lungs are heavy and wet with frothy cut surfaces and pale pink intra-alveolar fluid. Brain swelling flattens gyri, narrows sulci and compresses ventricles."
+            ]
           ]
         },
         {
@@ -109,6 +163,24 @@
             "A thrombus forms from blood constituents within the living cardiovascular system. Virchow’s triad comprises endothelial injury, abnormal flow (stasis or turbulence) and hypercoagulability.",
             "Platelet-rich arterial thrombi often overlie ruptured plaques. Red cell-rich venous thrombi commonly arise in deep leg veins. Attached thrombi may show lines of Zahn, alternating pale platelet/fibrin layers and darker red cell layers.",
             "List propagation, embolisation, dissolution and organisation with possible recanalisation. Arterial occlusion risks infarction. Venous occlusion causes congestion and oedema."
+          ],
+          "details": [
+            [
+              "Endothelial injury",
+              "Exposed collagen binds platelets through von Willebrand factor and platelet GPIb. Activation releases ADP and thromboxane A₂. Fibrinogen bridges activated GPIIb/IIIa receptors and thrombin generates stabilising fibrin."
+            ],
+            [
+              "Abnormal flow",
+              "Stasis prevents dilution of activated clotting factors in immobilised legs or a fibrillating atrium. Turbulence damages endothelium and creates local pockets of stasis near plaques and aneurysms."
+            ],
+            [
+              "Hypercoagulability",
+              "Factor V Leiden resists activated protein C. Acquired risks include malignancy, pregnancy, oestrogen exposure and antiphospholipid syndrome. Surgery can combine all three arms of the triad."
+            ],
+            [
+              "Specimen distinction",
+              "A postmortem clot is usually unattached, gelatinous and separates into yellow and dark red layers. An older living thrombus becomes infiltrated by endothelial cells and fibroblasts. New channels may partly restore flow."
+            ]
           ]
         },
         {
@@ -118,6 +190,24 @@
             "Other examples include gas bubbles in decompression sickness and amniotic fluid entering maternal vessels with sudden respiratory distress, shock and coagulopathy.",
             "After a long-bone fracture, marrow fat enters torn venules. Fat globules obstruct pulmonary capillaries and free fatty acids injure endothelium. Platelet activation and inflammation aggravate leakage.",
             "Fat embolism syndrome can present after 1–3 days with hypoxaemia, neurological changes and petechiae. Most microscopic fat emboli remain silent."
+          ],
+          "details": [
+            [
+              "Pulmonary outcomes",
+              "Small emboli may be silent. A large saddle embolus can acutely overload the right ventricle and reduce left ventricular filling. Repeated unresolved emboli may cause chronic thromboembolic pulmonary hypertension."
+            ],
+            [
+              "Systemic outcomes",
+              "Atrial fibrillation predisposes to left atrial appendage thrombi. Emboli may produce stroke, renal infarction or acute limb ischaemia. A venous embolus that crosses a right-to-left shunt is called paradoxical."
+            ],
+            [
+              "Fat embolism morphology",
+              "Marrow elements and fat globules can lodge in small lung vessels. Routine processing removes neutral lipid, leaving clear spaces. Lipid stains on frozen sections can demonstrate the fat."
+            ],
+            [
+              "Gas embolism",
+              "Rapid reduction of ambient pressure allows dissolved nitrogen to form bubbles. Joint and muscle pain characterise the bends. Pulmonary vascular obstruction causes respiratory distress and repeated exposure may injure bone."
+            ]
           ]
         },
         {
@@ -126,6 +216,24 @@
             "Ischaemia means inadequate tissue blood flow. An infarct is an area of ischaemic necrosis following arterial obstruction or loss of venous drainage. Collaterals, speed of occlusion, oxygenation and tissue vulnerability affect the result.",
             "White infarcts are pale, often wedge-shaped, in solid end-arterial organs such as kidney or spleen. Red infarcts occur with venous obstruction or reperfusion, and in tissues with dual blood supply such as lung. Blood enters and pools in the damaged tissue.",
             "Draw the occluded vessel at the apex and organ surface at the base. Coagulative necrosis usually gives way to inflammation and scar. Brain infarcts undergo liquefactive necrosis."
+          ],
+          "details": [
+            [
+              "Rate of occlusion",
+              "Gradual coronary narrowing permits collateral enlargement. Sudden plaque rupture and thrombosis may overwhelm the same vascular bed. Anaemia or hypoxaemia lowers the oxygen reserve even when some flow remains."
+            ],
+            [
+              "White infarct evolution",
+              "Initially indistinct, the injured area becomes pale with a hyperaemic rim. Ghost cell outlines persist after nuclei disappear. Neutrophils enter at the margin, macrophages clear debris and granulation tissue matures into a depressed scar."
+            ],
+            [
+              "Red infarct examples",
+              "Testicular torsion obstructs venous outflow before arterial inflow ceases. In lung, bronchial blood enters necrotic alveolar walls after pulmonary arterial occlusion, especially when underlying cardiac disease compromises perfusion."
+            ],
+            [
+              "Septic infarct",
+              "Infected emboli from valvular vegetations can seed an infarct. Neutrophilic digestion may convert it to an abscess, changing the expected pattern of healing."
+            ]
           ]
         }
       ],
@@ -233,6 +341,24 @@
             "Macrophages ingest material, present antigen and release IL-1 and TNF. Natural killer cells kill stressed cells, particularly those with reduced class I MHC, and release IFN-γ.",
             "Major histocompatibility complex (MHC) class I molecules (HLA-A, HLA-B and HLA-C) on most nucleated cells present intracellular peptides to CD8 cytotoxic T cells. Class II (DP, DQ, DR) on professional antigen-presenting cells presents processed extracellular peptides to CD4 helpers.",
             "Th1-derived IFN-γ activates macrophages. Th17-derived IL-17 recruits neutrophils. Follicular helper T cells support B-cell class switching. B cells form antibody-secreting plasma cells and memory cells."
+          ],
+          "details": [
+            [
+              "Class I structure",
+              "A polymorphic heavy chain associates with β₂-microglobulin. Proteasome-derived cytosolic peptides enter the endoplasmic reticulum through TAP and occupy the peptide-binding groove. CD8 cells recognise the peptide–MHC complex."
+            ],
+            [
+              "Class II structure",
+              "Both α and β chains span the membrane. An invariant chain protects the groove during transport. Endosomal processing and HLA-DM-mediated peptide exchange allow presentation of ingested antigens."
+            ],
+            [
+              "T-cell activation",
+              "A dendritic cell supplies peptide–MHC recognition and B7–CD28 co-stimulation. IL-2 supports clonal expansion. Recognition without adequate co-stimulation may leave a naive T cell unresponsive."
+            ],
+            [
+              "Effector distinction",
+              "CD8 cells recognise a specific peptide on class I and induce apoptosis through perforin and granzymes or Fas. NK cells integrate activating and inhibitory signals and can also kill IgG-coated targets through CD16."
+            ]
           ]
         },
         {
@@ -241,6 +367,24 @@
             "Antibody complexes activate the classical pathway, microbial carbohydrates the lectin pathway and suitable surfaces the alternative pathway. All generate C3 convertases.",
             "C3b opsonises targets. C3a and C5a promote inflammation and C5a recruits leukocytes. C5b–9 forms the membrane attack complex.",
             "Early classical component deficiency impairs immune complex clearance and predisposes to lupus-like disease. Terminal component deficiency predisposes to Neisseria infection."
+          ],
+          "details": [
+            [
+              "Early steps",
+              "C1q recognises antigen-bound IgM or adjacent IgG molecules in the classical pathway. Mannose-binding lectin and associated proteases initiate a parallel route. Both pathways produce the C4b2a C3 convertase."
+            ],
+            [
+              "Amplification",
+              "Surface-bound C3b recruits factor B. Factor D cleavage generates C3bBb, stabilised by properdin. Adding C3b to either C3 convertase gives a C5 convertase and starts the terminal sequence."
+            ],
+            [
+              "Host protection",
+              "CD55 accelerates convertase decay and CD59 inhibits membrane attack complex formation. Loss of their membrane anchors in paroxysmal nocturnal haemoglobinuria permits complement-mediated intravascular haemolysis."
+            ],
+            [
+              "Clinical patterns",
+              "Severe C3 deficiency impairs opsonisation and predisposes to recurrent pyogenic infection. C1 inhibitor deficiency causes bradykinin-mediated hereditary angioedema, often with low C4 and no urticaria."
+            ]
           ]
         },
         {
@@ -250,6 +394,24 @@
             "II • IgG or IgM against fixed antigens causes opsonisation, inflammation or altered receptor function. Examples include autoimmune haemolysis and Graves disease.",
             "III • Circulating antigen–antibody complexes deposit, activate complement and recruit neutrophils, as in serum sickness.",
             "IV • Sensitised T cells release inflammatory cytokines or kill targets directly. Examples include contact dermatitis and type 1 diabetes."
+          ],
+          "details": [
+            [
+              "Type I sequence",
+              "IL-4 and IL-13 drive B-cell switching to IgE, which binds high-affinity mast-cell receptors. Re-exposure produces an immediate vascular and bronchial response, followed hours later by eosinophil-rich inflammation promoted by IL-5."
+            ],
+            [
+              "Type II patterns",
+              "Antibody against glomerular basement membrane produces continuous linear staining. Receptor antibodies can stimulate the TSH receptor in Graves disease or impair acetylcholine signalling in myasthenia gravis without lysing target cells."
+            ],
+            [
+              "Type III morphology",
+              "Complexes tend to lodge in small vessels, glomeruli and joints. Complement consumption may lower circulating C3 and C4. Look for granular immune deposits and neutrophilic vessel injury with fibrinoid necrosis."
+            ],
+            [
+              "Type IV timing",
+              "A delayed skin response typically peaks at 48–72 hours. Th1 cytokines activate macrophages, while Th17 cells recruit additional inflammatory cells. Persistent stimulation can organise a granuloma."
+            ]
           ]
         },
         {
@@ -259,6 +421,24 @@
             "Inherited HLA and immune regulatory variants combine with environmental triggers. Failure of tolerance permits responses to self. Classify disease as organ-specific (Hashimoto thyroiditis) or systemic (systemic lupus erythematosus).",
             "In SLE, impaired clearance of apoptotic debris and UV-induced injury expose nuclear antigens. Nucleic acid sensing and type I interferons sustain autoreactive B and T cells.",
             "Anti-nuclear antibodies form complexes that deposit in glomeruli, skin and vessels, activating complement and inflammation. Antibodies against blood cells can also cause cytopenias."
+          ],
+          "details": [
+            [
+              "Central checkpoints",
+              "Thymic expression of tissue antigens under AIRE control helps delete autoreactive T cells. Immature B cells in marrow can rearrange light-chain genes again to change specificity. Failure lets self-reactive clones escape."
+            ],
+            [
+              "Peripheral checkpoints",
+              "Regulatory T cells expressing FOXP3 restrain responses through CTLA-4 and inhibitory cytokines. Anergy and activation-induced deletion provide additional control outside primary lymphoid organs."
+            ],
+            [
+              "SLE evidence",
+              "ANA is sensitive but has low specificity. Anti-dsDNA and anti-Sm support the diagnosis. Rising anti-dsDNA with falling complement can accompany active nephritis, interpreted alongside urine findings and renal function."
+            ],
+            [
+              "Organ examples",
+              "Subendothelial immune deposits can thicken glomerular capillary loops into wire loops. Skin may show interface dermatitis. Sterile Libman–Sacks vegetations can involve either surface of cardiac valves."
+            ]
           ]
         },
         {
@@ -268,6 +448,24 @@
             "HIV gp120 binds CD4 and a co-receptor, usually CCR5 early in infection. Reverse transcription converts viral RNA to DNA, which integrates into the host genome. Direct viral injury, inflammatory cell death, immune killing and chronic activation deplete CD4 cells.",
             "Acute viraemia may produce a febrile illness. During clinical latency, replication continues in lymphoid tissue and CD4 counts decline without effective therapy.",
             "Advanced disease impairs cellular immunity. In adults with HIV, CDC criteria for AIDS include an AIDS-defining illness or a CD4 count below 200 cells/µL. Examples include Pneumocystis pneumonia and Kaposi sarcoma."
+          ],
+          "details": [
+            [
+              "Localise the defect",
+              "Antibody deficiency favours recurrent sinopulmonary infection by encapsulated bacteria. Severe T-cell defects impair control of opportunistic infection and also reduce B-cell help. Phagocyte defects often present with deep recurrent abscesses."
+            ],
+            [
+              "Primary examples",
+              "BTK deficiency arrests B-cell maturation, leaving small tonsils and very low immunoglobulins after maternal IgG wanes. Defective common γ-chain signalling in X-linked severe combined immunodeficiency impairs T- and NK-cell development."
+            ],
+            [
+              "Lymphoid changes",
+              "Early HIV infection rapidly depletes mucosal CD4 cells. Persistent antigen stimulation can cause follicular hyperplasia and generalised lymphadenopathy. Advanced disease produces lymphoid depletion and disrupted nodal architecture."
+            ],
+            [
+              "Clinical correlation",
+              "Loss of helper function weakens macrophage activation and cytotoxic responses. Oesophageal candidiasis and Pneumocystis pneumonia suggest severe cellular immune loss. Viral load measures circulating viral RNA, while CD4 count estimates immune reserve."
+            ]
           ]
         }
       ],
@@ -358,6 +556,24 @@
             "A neoplasm is a clonal abnormal proliferation whose growth persists after the initiating stimulus ceases. Benign mesenchymal tumours often end in -oma (lipoma). Malignant mesenchymal tumours are sarcomas. Malignant epithelial tumours are carcinomas.",
             "Benign epithelial examples include adenoma and papilloma. Melanoma and lymphoma are malignant despite their endings. Compare circumscribed, differentiated, local growth with infiltrative growth, variable differentiation and metastatic capacity.",
             "Anaplasia shows pleomorphism, hyperchromasia, high nuclear-to-cytoplasmic ratio, atypical mitoses and loss of polarity. Grade measures differentiation and proliferative features. Stage describes extent of spread."
+          ],
+          "details": [
+            [
+              "Components",
+              "Neoplastic parenchymal cells determine the tumour name and behaviour. Supporting stroma supplies vessels and connective tissue. A marked collagen response called desmoplasia can make a carcinoma hard and irregular on palpation."
+            ],
+            [
+              "Differentiation",
+              "A well-differentiated adenocarcinoma forms recognisable malignant glands. A poorly differentiated carcinoma may require immunohistochemistry to identify its lineage. Loss of differentiation often accompanies more aggressive growth."
+            ],
+            [
+              "Local effects",
+              "A benign pituitary adenoma can compress the optic chiasm or secrete excess hormone. Conversely, a basal cell carcinoma can destroy adjacent tissue while seldom metastasising. Clinical severity and malignant potential are separate judgments."
+            ],
+            [
+              "Reporting",
+              "In a TNM system, T describes primary tumour size or local extent, N regional nodal involvement and M distant spread. A small primary with a proven distant metastasis can therefore have an advanced stage."
+            ]
           ]
         },
         {
@@ -366,6 +582,24 @@
             "Dysplasia shows disordered maturation and atypia. Epidermal carcinoma in situ has full-thickness atypia and suprabasal mitoses with an intact basement membrane.",
             "Invasive cells loosen adhesion, degrade basement membrane and matrix, attach to exposed matrix and migrate. They enter vessels, survive transit, exit and establish a distant colony.",
             "Give routes with examples. Breast carcinoma can reach axillary lymph nodes, osteosarcoma spreads via blood to lung and ovarian carcinoma seeds peritoneal surfaces."
+          ],
+          "details": [
+            [
+              "Microscopic boundary",
+              "Compare orderly basal maturation, partial-thickness atypia, full-thickness atypia and irregular epithelial nests entering stroma. Stromal reaction and single infiltrating cells favour invasion. Adequate underlying tissue is needed to assess the boundary."
+            ],
+            [
+              "Local invasion",
+              "Reduced E-cadherin function weakens cell adhesion. Proteases such as matrix metalloproteinases remodel basement membrane and interstitial collagen. Integrin-mediated attachment and chemotactic signals permit migration through the altered matrix."
+            ],
+            [
+              "Survival in transit",
+              "Tumour cells may travel as clusters coated with platelets, helping them resist shear stress and immune attack. Arrest, extravasation and growth in a compatible distant microenvironment are necessary for a macroscopic metastasis."
+            ],
+            [
+              "Distribution",
+              "Portal drainage helps explain colorectal spread to liver. A sentinel lymph node is the first draining regional node or group of nodes. Carcinomas and sarcomas can each use more than one route of spread."
+            ]
           ]
         },
         {
@@ -374,6 +608,24 @@
             "Age, inherited predisposition, chronic inflammation and immunosuppression influence risk. Tobacco carcinogens form DNA adducts, UV produces pyrimidine dimers and ionising radiation causes strand breaks.",
             "High-risk HPV E6 and E7 interfere with p53 and RB. Persistent hepatitis can drive cycles of cell death and regeneration.",
             "Activating oncogene changes promote growth (RAS). Loss of suppressors removes restraints. BCL2 can block apoptosis and mismatch repair loss increases mutation accumulation."
+          ],
+          "details": [
+            [
+              "Multistep model",
+              "Initiation produces a lasting genetic change. Promotion expands an initiated clone through proliferative signals. Further alterations select subclones able to invade, evade immunity and survive in new sites."
+            ],
+            [
+              "Oncogene activation",
+              "A point mutation can keep RAS active, ERBB2 amplification can increase receptor signalling and t(9,22) generates the constitutively active BCR–ABL1 kinase in chronic myeloid leukaemia. One activated allele can confer a growth advantage."
+            ],
+            [
+              "DNA repair",
+              "Mismatch repair defects produce microsatellite instability in Lynch-associated colorectal and endometrial cancers. BRCA1 or BRCA2 loss impairs homologous recombination and predisposes to breast and ovarian cancer."
+            ],
+            [
+              "Exposure examples",
+              "Aflatoxin exposure is associated with hepatocellular carcinoma. Asbestos increases risks of mesothelioma and bronchogenic carcinoma. Chronic Helicobacter pylori gastritis predisposes to gastric adenocarcinoma and MALT lymphoma."
+            ]
           ]
         },
         {
@@ -382,6 +634,24 @@
             "A tumour suppressor normally restrains proliferation or protects genome integrity. Both alleles often lose function in the tumour. In heritable retinoblastoma one RB1 alteration is present in the germline, either inherited or new. A second hit occurs in a retinal cell.",
             "RB restrains E2F at the G1/S checkpoint. APC limits β-catenin signalling. Its loss promotes colorectal adenomas and carcinoma. VHL permits degradation of hypoxia-inducible factors and is linked to clear cell renal carcinoma.",
             "DNA damage stabilises p53, inducing p21 and cell-cycle arrest for repair. Persistent injury may trigger senescence or apoptosis. TP53 loss allows damaged clones to survive. Germline variants cause Li–Fraumeni syndrome with sarcomas and other cancers."
+          ],
+          "details": [
+            [
+              "RB checkpoint",
+              "Hypophosphorylated RB binds E2F. Mitogenic signalling activates cyclin D–CDK4/6, leading to RB phosphorylation, E2F release and transcription of genes required for DNA synthesis. RB loss bypasses this restraint."
+            ],
+            [
+              "Second hits",
+              "Deletion, mutation or epigenetic silencing may remove the remaining functional allele. Heritable disease often gives early bilateral or multifocal retinoblastoma. Sporadic tumours usually require both hits in one retinal precursor."
+            ],
+            [
+              "p53 response",
+              "DNA damage signalling limits MDM2-mediated p53 degradation. Accumulated p53 induces p21, which inhibits cyclin-dependent kinases and keeps RB active. With severe damage, pro-apoptotic signals such as PUMA favour mitochondrial apoptosis."
+            ],
+            [
+              "Inheritance distinction",
+              "Cancer susceptibility may appear dominant in a pedigree because one inherited alteration greatly increases risk. Loss of both functional copies within a tumour cell is the classic cellular two-hit model, with exceptions such as dominant-negative TP53 variants."
+            ]
           ]
         },
         {
@@ -390,6 +660,24 @@
             "These are remote effects of cancer unexplained by local growth, metastatic deposits or the normal hormone output of the tissue of origin.",
             "Squamous lung carcinoma can release PTH-related peptide causing hypercalcaemia. Small cell lung carcinoma can secrete ACTH causing Cushing syndrome or ADH causing hyponatraemia.",
             "Immune cross-reaction with presynaptic calcium channels can cause Lambert–Eaton syndrome in small cell carcinoma. These effects may precede detection of the primary lesion."
+          ],
+          "details": [
+            [
+              "Calcium clue",
+              "PTH-related peptide increases bone resorption and renal calcium retention. Hypercalcaemia suppresses native PTH. Distinguish this humoral effect from calcium release by direct skeletal metastases."
+            ],
+            [
+              "Coagulation",
+              "Procoagulant products from adenocarcinomas, classically pancreatic adenocarcinoma, can cause recurrent migratory thrombophlebitis (Trousseau syndrome). Sterile platelet–fibrin vegetations may embolise from cardiac valves."
+            ],
+            [
+              "Other associations",
+              "Renal cell carcinoma can produce erythropoietin with secondary erythrocytosis. Sudden extensive acanthosis nigricans in an adult may accompany gastric adenocarcinoma, although insulin resistance is a much more common cause."
+            ],
+            [
+              "Neuromuscular distinction",
+              "Reduced acetylcholine release in Lambert–Eaton syndrome produces proximal weakness, depressed reflexes and transient improvement with activity. Postsynaptic myasthenia gravis more often gives fatigable ocular weakness and preserved reflexes."
+            ]
           ]
         }
       ],
@@ -473,6 +761,24 @@
             "Hypoxia, toxins, infections, immune reactions, nutritional imbalance, genetic defects and physical agents can injure cells. Ischaemia reduces oxidative phosphorylation and ATP, causing sodium pump failure, swelling, acidosis and ribosome detachment.",
             "Reversible degeneration shows pale swollen cells, membrane blebs, dilated endoplasmic reticulum or fatty change. Restoring oxygen early may allow recovery.",
             "Persistent mitochondrial dysfunction and severe membrane damage mark irreversibility. Calcium activates degradative enzymes and reactive oxygen species damage lipids, proteins and DNA. Lysosomal leakage accelerates digestion."
+          ],
+          "details": [
+            [
+              "Hypoxia versus ischaemia",
+              "Severe anaemia or carbon monoxide exposure can lower oxygen delivery despite continued circulation. Ischaemia also removes nutrient supply and prevents waste clearance, so injury often advances faster."
+            ],
+            [
+              "Cell swelling",
+              "Water follows intracellular sodium as ATP-dependent pumps fail. Small clear cytoplasmic vacuoles represent distended endoplasmic reticulum in hydropic change. Anaerobic glycolysis consumes glycogen and falling pH clumps chromatin."
+            ],
+            [
+              "Oxidative stress",
+              "Superoxide dismutase converts superoxide to hydrogen peroxide. Catalase and glutathione peroxidase remove peroxide. Free iron promotes hydroxyl radical formation, driving membrane lipid peroxidation."
+            ],
+            [
+              "Reperfusion",
+              "Restored flow can add oxidative stress, calcium overload and leukocyte-mediated damage. Membrane failure releases intracellular proteins such as cardiac troponins into blood, sometimes before obvious light microscopic necrosis."
+            ]
           ]
         },
         {
@@ -481,6 +787,24 @@
             "Necrosis involves membrane rupture, enzyme leakage and inflammation. Cytoplasm becomes eosinophilic. Nuclei shrink (pyknosis), fragment (karyorrhexis) and fade (karyolysis).",
             "Coagulative necrosis preserves outlines in myocardial infarcts. Liquefactive necrosis digests tissue in brain infarcts and abscesses. Caseous necrosis forms granular acellular debris within tuberculous granulomas.",
             "Fat necrosis with chalky calcium soaps follows pancreatic enzyme release. Fibrinoid necrosis stains vessel walls bright pink in immune injury. Dry gangrene is ischaemic coagulation, with superadded infection and liquefaction in wet gangrene."
+          ],
+          "details": [
+            [
+              "Coagulation versus digestion",
+              "Denaturation of structural proteins and enzymes delays proteolysis in a pale firm renal infarct. In a brain infarct, enzymatic digestion instead leaves a soft lesion that evolves into a fluid-filled cavity."
+            ],
+            [
+              "Caseation",
+              "Friable white material corresponds to amorphous pink granular debris with complete loss of architecture. Surrounding epithelioid macrophages and lymphocytes identify a granulomatous response. Some fungal infections also produce this pattern."
+            ],
+            [
+              "Fat necrosis",
+              "Lipases split triglycerides into fatty acids that bind calcium by saponification. Histology shows shadowy adipocyte outlines, basophilic calcium deposits and inflammation. Traumatic breast fat necrosis can later form a firm scar mimicking a tumour."
+            ],
+            [
+              "Fibrinoid change",
+              "Severe vascular injury allows fibrin and plasma proteins to accumulate in the damaged wall. The smudgy eosinophilic band may accompany immune-complex vasculitis or severe hypertension."
+            ]
           ]
         },
         {
@@ -489,6 +813,24 @@
             "Programmed cell death removes unwanted or damaged cells during development, hormone withdrawal and DNA injury. Cells shrink, chromatin condenses and membrane-bound bodies are phagocytosed with little inflammation.",
             "Intrinsic stress activates BAX and BAK, releasing mitochondrial cytochrome c and activating caspase-9. BCL2 opposes this step.",
             "Extrinsic death receptor signalling such as Fas activates caspase-8. Both pathways activate executioner caspases that cleave cellular proteins."
+          ],
+          "details": [
+            [
+              "Physiological examples",
+              "Apoptosis eliminates interdigital cells during development, self-reactive lymphocytes during immune maturation and surplus effector cells after antigen clearance. A single dying cell may lie among healthy neighbours."
+            ],
+            [
+              "Mitochondrial control",
+              "Loss of survival signals or DNA damage activates BH3-only proteins. Cytochrome c released through permeabilised mitochondria binds APAF-1 to form the apoptosome, which recruits the initiator procaspase-9."
+            ],
+            [
+              "Receptor pathway",
+              "Fas ligand clusters Fas receptors, recruiting FADD and procaspase-8 into a signalling complex. Activated caspase-8 can also engage the mitochondrial pathway through BID cleavage."
+            ],
+            [
+              "Execution and clearance",
+              "Caspases 3 and 7 cleave the nuclear lamina and activate DNA fragmentation. Externalised phosphatidylserine signals phagocytes to clear membrane-bound fragments before contents spill into tissue."
+            ]
           ]
         },
         {
@@ -497,6 +839,24 @@
             "Fatty liver follows imbalance of triglyceride synthesis, oxidation and export. A yellow greasy liver shows clear cytoplasmic vacuoles. Cholesterol-laden macrophages form foam cells in plaques.",
             "Protein reabsorption droplets occur in renal tubules during proteinuria. Russell bodies contain immunoglobulin in plasma cells. Hyaline describes a glassy pink appearance with several possible causes.",
             "Distinguish melanin (brown-black), lipofuscin (fine golden wear pigment), haemosiderin (iron, Prussian blue positive), bilirubin (bile pigment) and inhaled carbon in lung macrophages."
+          ],
+          "details": [
+            [
+              "Steatosis",
+              "Alcohol exposure, metabolic dysfunction and hypoxia can cause triglyceride retention in hepatocytes. A large macrovesicular droplet pushes the nucleus to the edge. Numerous small droplets in microvesicular change may leave it central."
+            ],
+            [
+              "Protein handling",
+              "Misfolded α₁-antitrypsin can accumulate in periportal hepatocytes as PAS-positive globules that resist diastase. Retention injures the liver while reduced circulating inhibitor predisposes to emphysema."
+            ],
+            [
+              "Iron localisation",
+              "Local haemorrhage leaves haemosiderin-laden macrophages as red cells break down. In chronic pulmonary congestion these are called heart failure cells. Systemic iron overload may injure liver, pancreas and heart."
+            ],
+            [
+              "Pigment clues",
+              "Lipofuscin accumulates around nuclei in ageing cardiac and liver cells as a residue of lipid oxidation. Carbon travels in macrophages to hilar lymph nodes. Bile plugs within canaliculi suggest cholestasis."
+            ]
           ]
         },
         {
@@ -505,6 +865,24 @@
             "Abnormal deposition of calcium salts appears as gritty white foci grossly and granular basophilic material microscopically.",
             "Dystrophic calcification occurs in injured or necrotic tissue with usually normal circulating calcium. Membrane debris nucleates mineral in atheromas, damaged valves or old caseous lesions.",
             "Metastatic calcification involves otherwise viable tissue due to abnormal calcium or phosphate balance, e.g. hyperparathyroidism or renal failure. Typical sites include kidney, lung and gastric mucosa."
+          ],
+          "details": [
+            [
+              "Dystrophic mechanism",
+              "Calcium binds membrane phospholipids in injured tissue and concentrates within damaged mitochondria or extracellular vesicles. Calcium phosphate crystals grow on these sites even when systemic mineral balance is normal."
+            ],
+            [
+              "Functional effects",
+              "Aortic valve calcification stiffens cusps and narrows outflow. Concentric laminated psammoma bodies can accompany meningioma, papillary thyroid carcinoma and serous neoplasms. Their interpretation depends on the surrounding cells."
+            ],
+            [
+              "Metastatic mechanism",
+              "Bone destruction, excessive vitamin D activity and hyperparathyroidism may elevate calcium. Phosphate retention in chronic kidney disease can favour precipitation even without hypercalcaemia. Extensive renal deposition can impair tubular function."
+            ],
+            [
+              "Demonstration",
+              "Von Kossa staining detects associated phosphate or carbonate as black deposits. Alizarin red S binds calcium. True ossification requires bone matrix, whereas mineral alone can deposit in damaged tissue."
+            ]
           ]
         },
         {
@@ -514,6 +892,24 @@
             "Causes include disuse after immobilisation, denervation, poor blood flow, malnutrition, endocrine withdrawal and pressure. Contrast physiological thymic involution with pathological muscle wasting.",
             "Hypertrophy increases cell size, as in a pressure-loaded ventricle. Hyperplasia increases cell number in responsive tissues, e.g. liver regeneration or androgen-driven prostatic hyperplasia.",
             "Metaplasia replaces one mature cell type with another through progenitor reprogramming. Squamous metaplasia in smokers sacrifices mucociliary clearance. Persistent stress can favour dysplasia."
+          ],
+          "details": [
+            [
+              "Atrophy morphology",
+              "Remaining fibres become thin after disuse. Denervation may produce groups of angulated fibres. Autophagic residual bodies can leave lipofuscin and give an atrophic heart a brown colour."
+            ],
+            [
+              "Hypertrophy mechanism",
+              "Mechanical stretch and growth-factor signals increase synthesis of contractile proteins. Pressure overload adds sarcomeres in parallel, thickening the ventricular wall. Prolonged demand can outstrip perfusion and lead to fibrosis and failure."
+            ],
+            [
+              "Hyperplasia mechanism",
+              "Hormones or growth factors stimulate mature cells and progenitors. Pregnancy combines smooth muscle hypertrophy and hyperplasia in uterus. Prostatic hyperplasia produces glandular and stromal nodules around the urethra, obstructing urine flow."
+            ],
+            [
+              "Metaplasia example",
+              "Chronic reflux can replace distal oesophageal squamous mucosa with intestinal-type columnar epithelium containing goblet cells. This adaptation in Barrett oesophagus increases the risk of dysplasia and adenocarcinoma."
+            ]
           ]
         }
       ],
@@ -569,6 +965,24 @@
             "Inflammation is the vascularised tissue response to infection or injury that removes the cause and initiates repair. Triggers include microbes, necrosis, foreign material and immune reactions.",
             "Histamine and nitric oxide dilate arterioles, causing redness and heat. Endothelial contraction in venules increases permeability. Protein-rich exudate causes swelling and haemoconcentration slows flow.",
             "Stasis favours leukocyte margination. Bradykinin and prostaglandin E2 contribute to pain. TNF and IL-1 activate endothelium and contribute to fever."
+          ],
+          "details": [
+            [
+              "Order of events",
+              "Brief vasoconstriction may precede sustained arteriolar dilatation. Opening capillary beds increases flow. Subsequent plasma loss concentrates erythrocytes, increases viscosity and slows blood movement, bringing leukocytes to the periphery."
+            ],
+            [
+              "Leakage patterns",
+              "Histamine-induced venular gaps close quickly in a mild reaction. Direct endothelial necrosis in severe burns produces sustained leakage from multiple vessel levels. Newly formed capillaries also leak until their junctions mature."
+            ],
+            [
+              "Exudate versus transudate",
+              "Inflammatory fluid carries immunoglobulins, complement and sometimes enough fibrinogen to deposit fibrin. Fluid from raised hydrostatic pressure with intact endothelium is relatively poor in protein and cells."
+            ],
+            [
+              "Systemic response",
+              "IL-1 and TNF stimulate hypothalamic prostaglandin production. IL-6 promotes hepatic synthesis of C-reactive protein and fibrinogen. Fever, leukocytosis and raised acute-phase proteins can therefore accompany a local lesion."
+            ]
           ]
         },
         {
@@ -577,6 +991,24 @@
             "Margination brings leukocytes near the vessel wall. Selectins mediate rolling. Chemokines increase integrin affinity, enabling firm adhesion to ICAM-1 or VCAM-1.",
             "PECAM-1 facilitates passage between endothelial cells in postcapillary venules. C5a, leukotriene B4 and bacterial products guide chemotaxis. Neutrophils usually precede monocytes.",
             "IgG and C3b promote recognition. Engulfment produces a phagolysosome where reactive oxygen species and enzymes kill and digest microbes. Extracellular release also injures host tissue."
+          ],
+          "details": [
+            [
+              "Rolling ligands",
+              "Histamine rapidly mobilises endothelial P-selectin from Weibel–Palade bodies. TNF and IL-1 induce E-selectin expression. Weak reversible bonds to sialylated leukocyte ligands permit repeated attachment and release."
+            ],
+            [
+              "Adhesion defect",
+              "β₂ integrin deficiency in leukocyte adhesion deficiency type 1 impairs firm arrest. Circulating neutrophilia coexists with poor tissue recruitment, scant pus, delayed umbilical cord separation and impaired wound healing."
+            ],
+            [
+              "Oxidative killing",
+              "NADPH oxidase generates superoxide during the respiratory burst. Hydrogen peroxide and chloride provide substrates for neutrophil myeloperoxidase to generate hypochlorous acid. NADPH oxidase defects underlie chronic granulomatous disease."
+            ],
+            [
+              "Time course",
+              "Neutrophils often predominate during the first 6–24 hours. Longer-lived monocytes and macrophages become prominent over 24–48 hours. Viral lesions may instead show early lymphocyte predominance."
+            ]
           ]
         },
         {
@@ -585,6 +1017,24 @@
             "Serous inflammation produces thin fluid, fibrinous inflammation a fibrin coat and suppuration neutrophil-rich pus. An ulcer is a surface defect from tissue loss.",
             "Acute inflammation may resolve, form an abscess, heal by fibrosis or become chronic. Persistent infections, immune diseases and prolonged toxic exposures sustain chronic inflammation.",
             "Describe the triad of macrophages, lymphocytes and plasma cells, ongoing tissue destruction and repair with angiogenesis and fibrosis. Macrophage–T-cell signalling sustains injury while TGF-β promotes scarring."
+          ],
+          "details": [
+            [
+              "Pattern examples",
+              "A skin blister after a mild burn illustrates serous fluid accumulation. Fibrinous pericarditis gives rough shaggy surfaces. Failure to clear deposited fibrin permits vascular and fibroblast ingrowth with permanent adhesions."
+            ],
+            [
+              "Abscess",
+              "Central liquefied tissue, dead neutrophils and debris form pus. A peripheral zone of viable neutrophils gives way to congested vessels, granulation tissue and eventually a fibrous wall. Diffuse spreading suppurative inflammation is called cellulitis."
+            ],
+            [
+              "Resolution",
+              "Removal of the trigger, neutrophil apoptosis, macrophage clearance and lymphatic drainage allow recovery when the scaffold survives. Extensive necrosis or injury to cells with little proliferative capacity favours scarring."
+            ],
+            [
+              "Chronic injury",
+              "IFN-γ promotes macrophage antimicrobial activity and tissue-damaging mediator release. IL-4 and IL-13 favour reparative macrophage functions. Persistent activation couples continuing injury with collagen deposition and progressive loss of organ function."
+            ]
           ]
         },
         {
@@ -593,6 +1043,24 @@
             "A granuloma is an organised collection of epithelioid macrophages, sometimes with multinucleated giant cells and a lymphocyte cuff. Persistent antigen drives Th1 responses and IFN-γ activates macrophages.",
             "Draw central caseous debris in typical tuberculosis, then epithelioid cells and Langhans giant cells with peripheral nuclei, then lymphocytes and outer fibrosis. These cells alone do not establish the cause.",
             "Contrast non-caseating granulomas of sarcoidosis and foreign-body granulomas around sutures. Granulation tissue instead contains new capillaries and fibroblasts in a healing wound."
+          ],
+          "details": [
+            [
+              "Immune sequence",
+              "Antigen-presenting cells release IL-12, favouring Th1 differentiation. IFN-γ sustains activated macrophages and TNF helps maintain the aggregate. Fibroblast recruitment can leave a dense scar even after the stimulus resolves."
+            ],
+            [
+              "Cell morphology",
+              "Epithelioid histiocytes have elongated pale nuclei and abundant pink cytoplasm with indistinct borders. Fusion produces giant cells. Langhans cells typically have peripheral horseshoe nuclei, whereas foreign-body forms often show scattered nuclei."
+            ],
+            [
+              "Differential",
+              "Compact non-necrotising granulomas with sparse lymphocytes suggest sarcoidosis. Crohn disease can give focal non-necrotising granulomas. Refractile material in or near giant cells supports a foreign-body reaction."
+            ],
+            [
+              "Diagnostic limit",
+              "Necrosis favours infection but morphology overlaps. Interpret acid-fast and fungal stains with clinical and microbiological evidence. A negative tissue stain alone cannot exclude infection."
+            ]
           ]
         },
         {
@@ -601,6 +1069,24 @@
             "Surviving cells regenerate when proliferative capacity and scaffold remain. Extensive matrix loss favours scar. Haemostasis and inflammation precede epithelial migration, angiogenesis, fibroblast proliferation and collagen remodelling.",
             "Primary intention follows a clean approximated incision with little tissue loss, scant granulation tissue and a thin scar. Secondary intention fills a larger defect with more inflammation, granulation tissue and myofibroblast contraction.",
             "VEGF promotes vessels and TGF-β promotes collagen. Type III collagen gives way to stronger type I. Infection, poor perfusion, diabetes and vitamin C deficiency impair healing. Complications include dehiscence, keloid and contracture."
+          ],
+          "details": [
+            [
+              "Incision timeline",
+              "During the first day a fibrin clot bridges the cut and neutrophils enter. Within roughly 48 hours epithelial cells can cover a clean incision. By day three macrophages predominate. Around day five vascular granulation tissue fills the gap."
+            ],
+            [
+              "Secondary intention",
+              "A broad ulcer contains more necrotic material and requires a larger vascular bed. Myofibroblasts reduce the surface area by contraction. Excess contraction across a joint can restrict movement after a burn."
+            ],
+            [
+              "Remodelling",
+              "Matrix metalloproteinases remove extracellular matrix under control of tissue inhibitors. Collagen cross-linking and fibre reorientation increase tensile strength over months, generally reaching only about 70–80% of uninjured skin."
+            ],
+            [
+              "Abnormal scars",
+              "A hypertrophic scar stays inside the wound boundaries and can regress. A keloid extends beyond the original injury and often recurs. Excess granulation tissue can protrude above the surface and prevent epithelial closure."
+            ]
           ]
         }
       ],
@@ -632,6 +1118,28 @@
             "Many single-gene disorders follow Mendelian patterns. Autosomal dominant Marfan syndrome involves fibrillin, autosomal recessive sickle cell disease involves β-globin and X-linked Duchenne dystrophy involves dystrophin.",
             "Chromosomal disorders involve number (trisomy 21 from nondisjunction) or structure (5p deletion in cri-du-chat). A balanced translocation carrier can produce unbalanced gametes.",
             "Multifactorial disorders reflect multiple variants plus environment, e.g. type 2 diabetes and neural tube defects. Additional patterns include maternal mitochondrial inheritance and repeat expansion in Huntington disease."
+          ],
+          "details": [
+            [
+              "Pedigree clues",
+              "A heterozygous parent with an autosomal dominant variant transmits it to half of offspring on average. Two carriers of the same recessive disorder have a one-in-four affected risk each pregnancy. X-linked disorders show no father-to-son transmission."
+            ],
+            [
+              "Mechanism examples",
+              "FBN1 alterations weaken connective tissue in Marfan syndrome, predisposing to aortic root dilatation and lens displacement. In sickle cell disease, deoxygenated HbS polymerises, damaging red cells and obstructing small vessels."
+            ],
+            [
+              "Chromosome number",
+              "Trisomy 21 can follow meiotic nondisjunction, Robertsonian translocation or postzygotic mosaicism. Associated findings include hypotonia, atrioventricular septal defects and increased leukaemia risk. Karyotyping helps distinguish mechanisms with different recurrence implications."
+            ],
+            [
+              "Structural change",
+              "Deletion removes a segment and duplication adds a copy. An inversion reverses a segment. A balanced reciprocal translocation exchanges segments without substantial net loss but meiotic segregation can produce an unbalanced conception."
+            ],
+            [
+              "Non-Mendelian patterns",
+              "Mixed normal and mutant mitochondrial DNA can produce variable tissue involvement among siblings. Repeat expansion can lead to anticipation, with earlier presentation across generations. In imprinting disorders the effect depends on the parental origin of the altered region."
+            ]
           ]
         }
       ],
@@ -717,6 +1225,24 @@
             "Fibroma is firm with bland spindle cells and collagen. Conventional adult fibrosarcoma can show atypical spindle cells in intersecting herringbone fascicles with mitoses.",
             "Smooth muscle leiomyoma is circumscribed and whorled with uniform blunt-ended nuclei. Leiomyosarcoma shows atypia, mitoses and often tumour cell necrosis. Rhabdomyoma is a benign tumour with striated muscle differentiation. Rhabdomyosarcoma is the malignant skeletal muscle example.",
             "Add vascular examples (haemangioma, angiosarcoma) and peripheral nerve sheath examples (schwannoma, malignant peripheral nerve sheath tumour)."
+          ],
+          "details": [
+            [
+              "Gross clues",
+              "A superficial freely mobile encapsulated mass supports lipoma. Large deep masses with thick septa, fleshy nodules, haemorrhage or necrosis merit assessment for sarcoma. A smooth border alone does not establish benignity."
+            ],
+            [
+              "Adipocytic distinction",
+              "Atypical lipomatous tumour and well-differentiated liposarcoma share MDM2 amplification. Recurrence risk depends strongly on site and resectability. Metastatic capacity develops with dedifferentiation."
+            ],
+            [
+              "Smooth muscle",
+              "Interlacing fascicles of eosinophilic spindle cells express smooth muscle actin, desmin and h-caldesmon. In conventional uterine smooth muscle tumours, assess diffuse cytological atypia, mitotic activity and abrupt coagulative tumour cell necrosis together."
+            ],
+            [
+              "Behaviour",
+              "Most adult soft tissue sarcomas spread predominantly by blood to lungs. Grade considers differentiation, mitotic activity and necrosis in commonly used grading systems. Margin involvement increases local recurrence risk."
+            ]
           ]
         },
         {
@@ -725,6 +1251,24 @@
             "A malignant tumour with skeletal muscle differentiation, often in children. Common sites include head and neck, genitourinary tract and extremities, even where little skeletal muscle is present.",
             "A fleshy infiltrative mass may show haemorrhage or necrosis. Primitive small cells intermingle with rhabdomyoblasts with eccentric nuclei and dense eosinophilic strap-like cytoplasm. Cross-striations are uncommon.",
             "Embryonal lesions may have loose myxoid stroma. Alveolar lesions show discohesion within fibrous septa and often PAX–FOXO1 fusions. Nuclear myogenin and MyoD1 support differentiation."
+          ],
+          "details": [
+            [
+              "Embryonal pattern",
+              "Often presents in younger children in the orbit or genitourinary tract. The botryoid pattern forms grape-like polypoid masses beneath mucosa with a dense subepithelial cambium layer of tumour cells."
+            ],
+            [
+              "Alveolar pattern",
+              "More common in older children and adolescents, especially in extremities. Fibrous septa outline nests with central loss of cohesion. Peripheral cells remain attached, mimicking pulmonary alveoli."
+            ],
+            [
+              "Differential",
+              "Desmin supports muscle lineage but also occurs in smooth muscle tumours. Nuclear skeletal muscle transcription factors help distinguish rhabdomyoblasts from lymphoma and Ewing sarcoma in a small round cell lesion."
+            ],
+            [
+              "Outcome",
+              "Site, size, extent, nodal spread and fusion status affect prognosis. Metastases may involve lung, bone and marrow. FOXO1 fusion-positive disease generally carries a less favourable course."
+            ]
           ]
         },
         {
@@ -733,6 +1277,24 @@
             "Nodular fasciitis is a rapidly growing benign myofibroblastic proliferation often associated with USP6 rearrangement. Plump spindle cells, myxoid areas, extravasated red cells and typical mitoses can mimic sarcoma.",
             "Benign fibrous histiocytoma (dermatofibroma) is a firm dermal nodule with bland storiform spindle cells and peripheral collagen entrapment.",
             "Distinguish locally aggressive dermatofibrosarcoma protuberans with honeycomb fat infiltration. Many lesions historically called malignant fibrous histiocytoma are now classified as undifferentiated pleomorphic sarcoma after excluding specific differentiation."
+          ],
+          "details": [
+            [
+              "Nodular fasciitis",
+              "Typically a small tender subcutaneous nodule that enlarges over weeks, often on the forearm. Short irregular fascicles resemble tissue-culture fibroblasts. Brisk mitoses may occur without atypical forms or marked pleomorphism."
+            ],
+            [
+              "Dermatofibroma",
+              "Common on adult legs. Epidermal hyperplasia and basal pigmentation overlie a poorly circumscribed dermal proliferation. Lateral pressure can produce a central dimple because the lesion tethers overlying skin."
+            ],
+            [
+              "Dermatofibrosarcoma protuberans",
+              "A slowly enlarging trunk plaque may develop protuberant nodules. Uniform storiform spindle cells commonly show diffuse CD34 and a COL1A1–PDGFB fusion. Long infiltrating extensions help explain local recurrence."
+            ],
+            [
+              "Undifferentiated pleomorphic sarcoma",
+              "An older adult may have a deep enlarging thigh mass with necrosis, highly pleomorphic spindle cells, bizarre giant cells and atypical mitoses. Exclude specific sarcoma lineages, melanoma and carcinoma before assigning this diagnosis."
+            ]
           ]
         },
         {
@@ -741,6 +1303,24 @@
             "Both are X-linked recessive disorders caused by variants in the DMD gene. Loss of dystrophin support makes the sarcolemma vulnerable to contraction injury, calcium influx and fibre necrosis.",
             "Duchenne usually has an out-of-frame variant with virtually absent dystrophin. Early proximal weakness causes Gowers sign, waddling gait and calf pseudohypertrophy. Becker usually retains partly functional dystrophin and presents later with slower progression.",
             "Both show fibre size variation, necrosis, regeneration with central nuclei and eventual fatty and fibrous replacement. Creatine kinase rises. Dilated cardiomyopathy and respiratory muscle weakness are major complications."
+          ],
+          "details": [
+            [
+              "Normal function",
+              "Dystrophin links subsarcolemmal actin to a membrane glycoprotein complex connected to extracellular laminin. Repeated mechanical damage in its absence explains muscle enzyme leakage and rounds of degeneration and repair."
+            ],
+            [
+              "Examination",
+              "Weak pelvic girdle muscles make rising from the floor difficult. The child pushes on the thighs with the hands in Gowers manoeuvre. Enlarged calves can contain fat and collagen replacing lost muscle rather than stronger fibres."
+            ],
+            [
+              "Biopsy progression",
+              "Early lesions show necrotic fibres invaded by macrophages beside small basophilic regenerating fibres. Regenerative capacity eventually fails, leaving extensive endomysial fibrosis and fatty replacement."
+            ],
+            [
+              "Confirmation",
+              "Genetic findings can establish a dystrophinopathy. Sarcolemmal dystrophin staining is typically absent or nearly absent in Duchenne and reduced or patchy in Becker. Cardiomyopathy can be important even with mild limb weakness."
+            ]
           ]
         }
       ],
@@ -838,6 +1418,24 @@
             "Disrupted vessels form a haematoma. Inflammatory cells remove debris and activate osteoprogenitors. New vessels and fibroblasts enter from periosteal and surrounding tissues.",
             "Fibrocartilage bridges the gap as soft callus. Woven bone forms by endochondral and intramembranous ossification, creating hard callus. Remodelling restores lamellar bone and the medullary cavity.",
             "Excess movement, infection and poor blood supply delay union. Distinguish malunion in abnormal alignment from non-union with a persistent gap or false joint."
+          ],
+          "details": [
+            [
+              "Early phase",
+              "Ruptured vessels leave dead bone at the fracture margins. The clot provides a temporary scaffold. Platelet and macrophage mediators recruit mesenchymal cells while osteoclasts remove devitalised fragments."
+            ],
+            [
+              "Callus compartments",
+              "Well-perfused periosteal areas form woven bone directly. Less stable, relatively hypoxic regions develop cartilage that later mineralises and is replaced by bone as vessels penetrate."
+            ],
+            [
+              "Stability",
+              "Relative stability allows secondary healing with a visible callus. Rigid fixation and close apposition can permit direct osteonal remodelling with little external callus. Mechanical circumstances therefore influence the appearance of union."
+            ],
+            [
+              "Failure patterns",
+              "A hypertrophic non-union shows abundant callus without a stable bridge, often from persistent motion. An atrophic non-union shows scant new bone and poor biological activity. Persistent motion can create a fibrous pseudarthrosis."
+            ]
           ]
         },
         {
@@ -847,6 +1445,24 @@
             "Neutrophilic pus raises marrow pressure and compromises perfusion. Subperiosteal abscess further strips blood supply. Dead detached bone with empty lacunae forms a sequestrum.",
             "Reactive new bone wraps around it as involucrum. A cloaca allows drainage into a sinus. Persistent pain, intermittent discharge and fibrosis suggest chronic disease.",
             "Complications include pathological fracture, septic arthritis, secondary amyloidosis and rarely squamous carcinoma in a longstanding sinus."
+          ],
+          "details": [
+            [
+              "Age distribution",
+              "Slow flow near growing metaphyses favours bacterial deposition. Vessels crossing the growth plate in infants permit epiphyseal and joint spread. Adult haematogenous disease often involves vertebral endplates."
+            ],
+            [
+              "Acute morphology",
+              "Congested marrow contains neutrophils surrounding necrotic trabeculae. Pus tracks along cortical channels and lifts periosteum, particularly in children. Acute fever, deep focal pain and restricted limb use may accompany these findings."
+            ],
+            [
+              "Persistence",
+              "An avascular sequestrum shelters residual infection. Chronic lesions show granulation tissue, plasma cells, lymphocytes and reactive woven bone around dead trabeculae. A draining tract may intermittently close and reopen."
+            ],
+            [
+              "Localised variant",
+              "A Brodie abscess is a circumscribed intraosseous cavity, often metaphyseal, with a rim of reactive sclerosis. Pain with few systemic signs can mimic a bone tumour."
+            ]
           ]
         },
         {
@@ -855,6 +1471,24 @@
             "Blood-borne infection from another focus seeds cancellous bone, especially vertebral bodies. Slow destruction produces pain with relatively little acute inflammation.",
             "Describe caseating granulomas with epithelioid macrophages, Langhans giant cells and lymphocytes. Adjacent vertebral and disc destruction may lead to collapse and angular kyphosis.",
             "A cold abscess may track along psoas. Epidural extension or collapse can compress the cord. Contrast this indolent pattern with neutrophil-rich pyogenic infection."
+          ],
+          "details": [
+            [
+              "Spinal sequence",
+              "Disease often begins near a vertebral endplate and extends beneath the anterior longitudinal ligament into adjacent bodies. Disc narrowing can occur later than in pyogenic spondylodiscitis. Thoracic and lumbar levels are common."
+            ],
+            [
+              "Deformity",
+              "Anterior vertebral destruction produces wedge collapse and a sharp posterior prominence called a gibbus. Granulation tissue, displaced bone and epidural collections can narrow the spinal canal and cause weakness or paraplegia."
+            ],
+            [
+              "Cold abscess",
+              "Liquefied necrotic material can dissect along fascial planes with little overlying heat or erythema. A lumbar focus may present as a groin swelling after tracking along the iliopsoas compartment."
+            ],
+            [
+              "Joint extension",
+              "Subchondral involvement can erode cartilage and seed adjacent synovium. Progressive pain, muscle wasting and restricted movement reflect chronic destruction. Granulomatous histology warrants correlation with organism-specific evidence."
+            ]
           ]
         },
         {
@@ -863,6 +1497,24 @@
             "Osteoporosis reduces the amount of normally mineralised bone. Oestrogen loss increases osteoclast activity through RANKL and ageing reduces bone formation. Steroids and immobility are secondary causes.",
             "Thinned cortices and lost trabecular connections predispose to vertebral compression, hip and distal radius fractures. Serum calcium and phosphate are usually normal in uncomplicated primary disease.",
             "Osteopetrosis results from failed osteoclastic resorption. Dense but brittle bones retain primary spongiosa. Marrow narrowing can cause anaemia and extramedullary haematopoiesis. Narrow foramina compress cranial nerves."
+          ],
+          "details": [
+            [
+              "Bone turnover",
+              "Osteoblast-lineage cells produce RANKL and its decoy receptor osteoprotegerin. Reduced oestrogen shifts their balance towards osteoclast formation. Loss of connected cancellous struts leaves vertebral bodies vulnerable to collapse."
+            ],
+            [
+              "Clinical consequences",
+              "Vertebral wedge fractures cause height loss and kyphosis. A low-trauma femoral neck fracture may be the first presentation. DXA estimates mineral density but cannot by itself determine whether osteoid has mineralised normally."
+            ],
+            [
+              "Osteopetrosis mechanism",
+              "Defective acidification of the osteoclast resorption compartment can prevent mineral dissolution. Failure to remodel the metaphysis produces flared ends and retained calcified cartilage within thick irregular trabeculae."
+            ],
+            [
+              "Radiological contrast",
+              "Osteoporosis increases radiolucency and thins cortices. Osteopetrosis produces generalised sclerosis and bone-within-bone appearances. Severe childhood forms can cause pancytopenia, hepatosplenomegaly, visual loss and recurrent fractures."
+            ]
           ]
         },
         {
@@ -871,6 +1523,24 @@
             "Low intake, low sunlight exposure or malabsorption reduces calcium and phosphate absorption. Secondary hyperparathyroidism increases renal phosphate loss, compromising mineralisation. Alkaline phosphatase commonly rises.",
             "In children, failure of provisional cartilage mineralisation widens and disorganises growth plates. Metaphyses cup and fray. Weight bearing bows legs. Add widened wrists, rachitic rosary and craniotabes.",
             "Adults have closed growth plates. Excess unmineralised osteoid produces osteomalacia with diffuse pain, weakness and insufficiency fractures. Contrast osteoporosis, where the remaining matrix mineralises normally."
+          ],
+          "details": [
+            [
+              "Vitamin metabolism",
+              "Liver hydroxylation produces 25-hydroxyvitamin D, the usual measure of body stores. Kidney activation produces calcitriol. Renal failure can impair activation even when substrate is available."
+            ],
+            [
+              "Growth plate microscopy",
+              "Hypertrophic chondrocytes persist in irregular clusters. Tongues of unmineralised cartilage extend into metaphysis amid broad osteoid seams. Loss of normal columnar organisation accounts for widening and irregular metaphyseal outlines."
+            ],
+            [
+              "Clinical anatomy",
+              "Costochondral enlargement creates a rachitic rosary. Diaphragmatic traction on softened lower ribs produces Harrison sulcus. Delayed fontanelle closure and frontal bossing may precede weight-bearing deformities."
+            ],
+            [
+              "Adult pattern",
+              "Osteomalacia can cause proximal muscle weakness and Looser zones, transverse bands of incomplete fracture with sclerotic margins. Calcium can remain near normal through compensatory PTH elevation despite low phosphate."
+            ]
           ]
         },
         {
@@ -879,6 +1549,24 @@
             "Primary disease often follows a parathyroid adenoma. Chronic kidney disease can drive secondary disease through phosphate retention and reduced calcitriol.",
             "Persistent PTH signalling stimulates RANKL expression in osteoblast-lineage cells, increasing osteoclast-mediated resorption. Look for subperiosteal resorption along phalanges and marrow fibrosis.",
             "Microfractures, haemorrhage, haemosiderin and giant-cell repair produce brown tumours. Correlate with calcium, phosphate, kidney function and PTH before labelling a giant-cell lesion neoplastic."
+          ],
+          "details": [
+            [
+              "Hormone actions",
+              "PTH promotes renal calcium retention, urinary phosphate loss and renal calcitriol synthesis when kidney function permits. Enhanced osteoclast recruitment is indirect because the principal skeletal receptors are on osteoblast-lineage cells."
+            ],
+            [
+              "Biochemical distinction",
+              "Primary hyperparathyroidism usually produces high calcium and low phosphate with inappropriately unsuppressed PTH. Advanced renal secondary disease often gives high phosphate and low or normal calcium. Longstanding stimulation can progress to autonomous tertiary disease."
+            ],
+            [
+              "Microscopy",
+              "Increased osteoclasts excavate irregular resorption bays. Fibrovascular tissue replaces marrow and surrounds residual trabeculae. Extensive resorption, cystic change and brown tumours constitute severe osteitis fibrosa cystica."
+            ],
+            [
+              "Distribution",
+              "Subperiosteal resorption is conspicuous on radial aspects of middle phalanges. Patchy skull demineralisation gives a salt-and-pepper appearance. Brown tumours may occur in jaw, ribs or long bones and mimic giant cell tumour."
+            ]
           ]
         },
         {
@@ -887,6 +1575,24 @@
             "Focal accelerated remodelling typically affects older adults in pelvis, skull, spine or long bones. Large multinucleated osteoclasts initiate the lytic phase.",
             "In the mixed phase exuberant osteoblasts deposit disorganised bone. The late sclerotic phase leaves thickened weak bone with a mosaic of lamellar packets and irregular cement lines.",
             "Pain, bowing, enlarged skull, hearing loss, secondary arthritis and fractures may occur. Alkaline phosphatase often rises with normal calcium. Rarely osteosarcoma develops."
+          ],
+          "details": [
+            [
+              "Cellular mechanism",
+              "Excess osteoclast activity initiates rapid coupled bone formation. Some familial cases carry SQSTM1 variants affecting osteoclast signalling. New bone accumulates in enlarged, architecturally disordered units."
+            ],
+            [
+              "Radiology",
+              "Advancing lysis in a long bone can form a blade-of-grass margin. Mixed lysis and sclerosis produce patchy cotton-wool skull densities. Coarse trabeculae and cortical thickening accompany bone expansion."
+            ],
+            [
+              "Microscopic hallmark",
+              "Thick irregular reversal lines separate packets of lamellar bone laid down in different directions. Vascular fibrous marrow between trabeculae is especially prominent during active remodelling."
+            ],
+            [
+              "Complications",
+              "Skull base enlargement may compress cranial nerves. Altered loading promotes hip or knee osteoarthritis. Extensive active disease rarely causes high-output cardiac failure. New focal destructive swelling raises concern for sarcomatous transformation."
+            ]
           ]
         }
       ],
@@ -978,6 +1684,24 @@
             "Mechanical stress, age and joint injury shift chondrocytes toward matrix breakdown. Loss of proteoglycans and type II collagen damage lead to fibrillation, fissures and cartilage loss.",
             "Exposed subchondral bone becomes polished (eburnation) and sclerotic. Cysts, marginal osteophytes and loose bodies develop. Synovitis is usually mild.",
             "Pain worsens with use and morning stiffness is brief. Knees, hips and distal finger joints are common sites. Contrast the symmetric inflammatory small-joint disease of rheumatoid arthritis."
+          ],
+          "details": [
+            [
+              "Early cartilage",
+              "Increased water, disrupted collagen and proteoglycan loss reduce resilience. Chondrocyte clusters reflect attempted repair. Vertical clefts extend from the roughened surface towards subchondral bone as matrix loss overtakes synthesis."
+            ],
+            [
+              "Advanced joint",
+              "Cartilage fragments may detach as loose joint mice. Synovial fluid and microfracture-related damage contribute to subchondral cysts. Marginal cartilage outgrowths ossify to form osteophytes."
+            ],
+            [
+              "Distribution",
+              "Bony swellings at distal interphalangeal joints are Heberden nodes. Proximal interphalangeal swellings are Bouchard nodes. The first carpometacarpal joint is another frequent hand site."
+            ],
+            [
+              "Radiographic correlation",
+              "Uneven joint-space narrowing reflects regional cartilage loss. Subchondral sclerosis and osteophytes favour osteoarthritis over the marginal erosions and periarticular osteopenia of rheumatoid arthritis."
+            ]
           ]
         },
         {
@@ -987,6 +1711,24 @@
             "TNF, IL-1 and IL-6 promote synovial hyperplasia, angiogenesis and lymphoplasmacytic infiltrates with lymphoid aggregates. Fibrin coats villous synovium.",
             "Pannus is proliferating inflamed synovium and granulation tissue extending over cartilage. Proteases digest cartilage and RANKL activates osteoclasts at joint margins. Fibrous then bony ankylosis may follow.",
             "Describe prolonged morning stiffness, symmetric MCP and PIP swelling and ulnar drift. A rheumatoid nodule has central fibrinoid necrosis surrounded by palisading histiocytes."
+          ],
+          "details": [
+            [
+              "Serology",
+              "Rheumatoid factor commonly consists of IgM against the Fc portion of IgG and also occurs in other conditions. Antibodies to cyclic citrullinated peptides have greater specificity. Seronegative rheumatoid disease is possible."
+            ],
+            [
+              "Gross sequence",
+              "Early boggy congested synovium forms thick villous projections. Pannus advances from the cartilage margin and erodes exposed bone at bare areas. Later destruction of tendons and ligaments destabilises the joint."
+            ],
+            [
+              "Deformities",
+              "Swan-neck deformity combines proximal interphalangeal hyperextension with distal flexion. Boutonnière deformity reverses that pattern. Atlantoaxial instability can compromise the cervical cord."
+            ],
+            [
+              "Systemic disease",
+              "Subcutaneous nodules favour pressure points such as the elbow. Additional manifestations include pleuritis, interstitial lung disease and vasculitis. Rheumatoid arthritis with neutropenia and splenomegaly suggests Felty syndrome."
+            ]
           ]
         },
         {
@@ -996,6 +1738,24 @@
             "Monosodium urate crystals in cooler joints activate the macrophage inflammasome and IL-1β release. Neutrophil influx causes sudden severe red painful monoarthritis, classically first metatarsophalangeal podagra.",
             "Fresh fluid shows needle-shaped strongly negatively birefringent crystals. Recurrent attacks can progress to chronic erosive arthritis. Tophi appear as chalky deposits in joints, bursae or pinnae.",
             "Draw central urate or needle-shaped clefts after routine processing, surrounded by macrophages, foreign-body giant cells and fibrosis. Add punched-out erosions and uric acid stones."
+          ],
+          "details": [
+            [
+              "Urate balance",
+              "Purine breakdown produces uric acid through xanthine oxidase. Reduced renal elimination is common. High cell turnover increases production and rare HGPRT deficiency reduces purine salvage. Hyperuricaemia alone does not establish clinical gout."
+            ],
+            [
+              "Stages",
+              "Asymptomatic hyperuricaemia may precede a first attack. Pain-free intercritical intervals can shorten as crystal burden increases. Longstanding deposits in synovium, tendons and periarticular tissue can deform joints."
+            ],
+            [
+              "Crystal comparison",
+              "With a red compensator, urate needles appear yellow when parallel to the slow axis and blue when perpendicular. Calcium pyrophosphate crystals are often rhomboid and weakly positively birefringent."
+            ],
+            [
+              "Chronic morphology",
+              "Erosions develop overhanging sclerotic margins beside tophi, with relative preservation of joint space early. Renal complications include uric acid calculi and acute uric acid nephropathy during massive purine breakdown."
+            ]
           ]
         },
         {
@@ -1004,6 +1764,24 @@
             "Acute bacterial infection, commonly blood-borne S. aureus, causes a hot painful restricted joint, often the knee. Purulent effusion contains abundant neutrophils. Enzymes rapidly destroy cartilage and may lead to ankylosis.",
             "Tuberculous arthritis spreads via blood or adjacent bone. A slowly progressive monoarthritis of hip or knee shows granulomatous synovitis with caseation, pannus, marginal erosions and gradual joint-space loss.",
             "Compare tempo, fluid cell pattern and tissue response. Microbiological assessment of fluid or tissue helps distinguish infection from crystal and autoimmune causes."
+          ],
+          "details": [
+            [
+              "Routes",
+              "A richly vascular synovium favours haematogenous seeding. Penetrating trauma, procedures and contiguous osteomyelitis provide additional routes. Pre-existing joint disease and immunosuppression increase susceptibility."
+            ],
+            [
+              "Pyogenic course",
+              "Oedematous congested synovium develops a fibrinopurulent surface. Neutrophil proteases damage cartilage, exposing subchondral bone. Extension into bone and systemic sepsis are important complications."
+            ],
+            [
+              "Tuberculous course",
+              "Hyperplastic synovium contains epithelioid granulomas and giant cells, sometimes with central caseation. Phemister triad comprises juxta-articular osteopenia, peripheral erosions and gradual narrowing of the joint space."
+            ],
+            [
+              "Fluid interpretation",
+              "A heavily neutrophilic effusion raises concern for bacterial infection but can also occur in gout. Demonstrating crystals does not exclude simultaneous infection. Chronic granulomatous disease may require synovial tissue assessment."
+            ]
           ]
         }
       ],
@@ -1073,6 +1851,24 @@
             "Group bone-forming osteoma and osteosarcoma, cartilage-forming osteochondroma, chondroma and chondrosarcoma, giant cell tumour and undifferentiated small round cell Ewing sarcoma. Add marrow neoplasms and secondary deposits separately.",
             "Osteoma is a slow, hard, circumscribed craniofacial mass of mature compact or cancellous bone. Multiple jaw lesions may accompany familial adenomatous polyposis.",
             "Osteochondroma is a metaphyseal outgrowth with a cartilage cap and continuity of cortex and marrow with the host. Hereditary multiple lesions involve EXT genes. New enlargement after maturity raises concern for chondrosarcoma."
+          ],
+          "details": [
+            [
+              "Age and compartment",
+              "In a young patient, a metaphyseal destructive lesion suggests conventional osteosarcoma, while a diaphyseal permeative lesion suggests Ewing sarcoma. After physeal closure, an eccentric lytic lesion extending to subarticular bone suggests giant cell tumour."
+            ],
+            [
+              "Bone-forming examples",
+              "Osteoid osteoma has a small vascular woven-bone nidus with surrounding sclerosis and nocturnal pain often relieved by NSAIDs. Osteoblastoma is larger and often affects posterior elements of vertebrae."
+            ],
+            [
+              "Cartilage cap",
+              "Osteochondroma often projects away from the adjacent joint. Hyaline cartilage undergoes endochondral ossification resembling a growth plate. Compression of adjacent nerves, fracture of a stalk and secondary peripheral chondrosarcoma are complications."
+            ],
+            [
+              "Secondary disease",
+              "In older adults consider metastatic carcinoma and plasma cell myeloma before assuming a primary sarcoma. Prostate cancer commonly produces osteoblastic deposits, renal cell carcinoma lytic deposits and breast cancer either pattern."
+            ]
           ]
         },
         {
@@ -1081,6 +1877,24 @@
             "Enchondroma is a lobulated medullary lesion of bland hyaline cartilage, often in small hand bones. It can cause a pathological fracture. Central cartilage tumours may carry IDH variants.",
             "Conventional chondrosarcoma often presents as a painful enlarging pelvic or proximal long-bone mass in older adults. Blue-grey lobules with calcification can breach cortex and extend into soft tissue.",
             "Atypical chondrocytes in lacunae permeate and entrap host trabeculae. Binucleation alone is insufficient for malignancy. Correlate growth pattern with imaging and symptoms."
+          ],
+          "details": [
+            [
+              "Benign distribution",
+              "Enchondromas may expand thin tubular bones of hands or feet. Multiple enchondromas suggest Ollier disease. Additional soft tissue vascular lesions suggest Maffucci syndrome. Both increase the risk of secondary chondrosarcoma."
+            ],
+            [
+              "Matrix",
+              "Lobules of hyaline cartilage mineralise in rings and arcs on imaging. Both benign and malignant cartilage lesions can show this appearance. Deep endosteal scalloping, cortical destruction and extraosseous extension favour aggressive growth."
+            ],
+            [
+              "Grading",
+              "Low-grade lesions may have deceptively bland nuclei. Increasing cellularity, myxoid matrix, nuclear enlargement, pleomorphism and mitoses support higher grade. Tumour cells occupy lacunae rather than producing malignant lace-like osteoid."
+            ],
+            [
+              "Behaviour",
+              "Local recurrence relates to site and completeness of excision. High-grade conventional chondrosarcoma can metastasise to lungs. An abrupt transition to a high-grade non-cartilaginous sarcoma defines dedifferentiation."
+            ]
           ]
         },
         {
@@ -1089,6 +1903,24 @@
             "Classically an adolescent with a painful metaphyseal lesion around the knee. Disruption of RB1 and TP53 pathways predisposes. Older patients may have previous irradiation or Paget disease.",
             "A gritty grey-white destructive mass fills marrow, breaks cortex and lifts periosteum. Add haemorrhage, necrosis and soft tissue extension. Imaging may show sunburst spicules and a Codman triangle.",
             "The defining feature is osteoid produced directly by malignant cells. It often forms a lace-like network around pleomorphic cells. Describe atypical mitoses and possible cartilage or fibrous areas. Blood-borne spread commonly targets lungs."
+          ],
+          "details": [
+            [
+              "Anatomical clue",
+              "The distal femur, proximal tibia and proximal humerus are typical sites of conventional high-grade osteosarcoma. Rapid skeletal growth and germline RB1 or TP53 alterations help explain important susceptibility patterns."
+            ],
+            [
+              "Periosteal response",
+              "Rapid cortical destruction lifts periosteum. Reactive bone at the margin produces a triangular shadow, while radiating spicules give a sunburst pattern. Other aggressive lesions can elicit similar reactions."
+            ],
+            [
+              "Matrix distinction",
+              "Irregular eosinophilic osteoid lies in direct continuity with atypical tumour cells. Reactive woven bone rimmed by bland osteoblasts near a fracture does not establish malignancy. Even a cartilage-rich sample needs assessment for malignant osteoid."
+            ],
+            [
+              "Extent",
+              "Map cortical breach, soft tissue extension and separate intramedullary skip lesions. Distant spread is predominantly haematogenous. In treated resection specimens, the proportion of tumour necrosis has prognostic value."
+            ]
           ]
         },
         {
@@ -1097,6 +1929,24 @@
             "Giant cell tumour typically involves the epiphysis of a skeletally mature long bone, often around the knee. An expansile lytic soap-bubble lesion has a red-brown haemorrhagic cut surface.",
             "Neoplastic stromal cells, often with an H3-3A (H3F3A) mutation, express RANKL. They recruit reactive osteoclast-like giant cells whose nuclei resemble the stromal cell nuclei. It is locally aggressive, can recur and rarely spreads to lung.",
             "Contrast an aneurysmal bone cyst with blood-filled spaces lacking endothelial lining and giant cells in septa. A simple bone cyst is a fluid cavity with thin fibrous lining. Fibrous dysplasia shows curving woven bone in fibrous stroma."
+          ],
+          "details": [
+            [
+              "Giant cell tumour",
+              "The lesion approaches the articular surface with a thin expanded cortical shell. Giant cells are distributed throughout the viable tumour among mononuclear stromal cells. Secondary haemorrhagic cystic change can obscure this pattern."
+            ],
+            [
+              "Aneurysmal bone cyst",
+              "An eccentric expansile metaphyseal lesion in a younger patient may show fluid–fluid levels. Fibrous septa contain giant cells and reactive woven bone. Markedly malignant stromal cells and tumour osteoid instead suggest telangiectatic osteosarcoma."
+            ],
+            [
+              "Simple bone cyst",
+              "Usually central in the proximal humerus or femur of a child. Fracture may displace a cortical fragment into the cavity, producing the fallen fragment sign. The cavity has a delicate fibrous membrane without epithelial lining."
+            ],
+            [
+              "Fibrous dysplasia",
+              "Mosaic activating GNAS variants cause replacement of normal marrow by fibrous tissue and irregular woven trabeculae with little osteoblastic rimming. A ground-glass matrix and proximal femoral shepherd’s crook deformity are useful clues."
+            ]
           ]
         },
         {
@@ -1105,6 +1955,24 @@
             "Often a child or adolescent with painful diaphyseal or pelvic swelling, sometimes fever. A translocation between chromosomes 11 and 22 usually creates an EWSR1–FLI1 fusion that alters transcription.",
             "A soft grey-white medullary mass destroys cortex, with necrosis, haemorrhage and soft tissue extension. Layered periosteal reaction gives an onion-skin appearance.",
             "Sheets of uniform small round blue cells have scant glycogen-rich cytoplasm. Membranous CD99 supports but cannot establish the diagnosis. Fusion testing helps confirm it."
+          ],
+          "details": [
+            [
+              "Radiology",
+              "A poorly defined permeative lesion with a long transition zone and relatively large soft tissue component reflects rapid medullary and cortical spread. Repeated periosteal elevation deposits parallel layers of new bone."
+            ],
+            [
+              "Microscopy",
+              "Round nuclei have fine chromatin and inconspicuous nucleoli. Cytoplasmic glycogen is PAS positive and diastase sensitive. Necrosis may separate viable tumour around vessels. Occasional Homer Wright rosettes indicate neural differentiation."
+            ],
+            [
+              "Differential",
+              "Fever and raised inflammatory markers can mimic osteomyelitis. Lymphoma, rhabdomyosarcoma and small cell osteosarcoma require lineage assessment. A compatible fusion is more informative than isolated CD99 expression or a nonspecific EWSR1 rearrangement."
+            ],
+            [
+              "Spread",
+              "Lung, other bones and marrow are major metastatic sites. Pelvic location, large volume and metastatic presentation generally worsen prognosis. Pathological fracture can follow extensive cortical destruction."
+            ]
           ]
         }
       ],
@@ -1175,6 +2043,24 @@
             "A common melanocytic naevus is symmetric and circumscribed with uniform nests at the junction, in dermis or both. Dermal cells ordinarily mature and shrink with depth.",
             "Melanoma risk rises with UV damage and inherited susceptibility. Look for asymmetry, irregular border, varied colour, increasing diameter and evolution. Small or amelanotic lesions also occur.",
             "Atypical melanocytes form irregular confluent nests and spread upward in epidermis. Vertical dermal growth lacks maturation and may show deep mitoses. Breslow thickness and ulceration help predict outcome. Spread can be lymphatic or haematogenous."
+          ],
+          "details": [
+            [
+              "Naevus types",
+              "Junctional naevi have nests along the epidermal–dermal junction. Compound naevi add a dermal component. Intradermal naevi are confined to dermis, with smaller less pigmented cells in deeper portions."
+            ],
+            [
+              "Growth patterns",
+              "Superficial spreading melanoma often has a conspicuous radial phase with upward pagetoid scatter. Nodular melanoma grows vertically early. Acral lentiginous melanoma affects palms, soles or nail units and is less closely tied to UV exposure."
+            ],
+            [
+              "Breslow measurement",
+              "Measure vertically in millimetres from the top of the granular layer, or from the ulcer base in an ulcerated lesion, to the deepest invasive melanoma cell. Report ulceration separately. Surface diameter cannot substitute for depth."
+            ],
+            [
+              "Biological progression",
+              "BRAF activation can occur in benign naevi as well as melanoma. Additional changes affecting cell-cycle control, such as CDKN2A loss, favour progression. Regional nodal status and distant metastases refine staging."
+            ]
           ]
         },
         {
@@ -1183,6 +2069,24 @@
             "UV injury predisposes to both. Basal cell carcinoma often involves Hedgehog pathway activation via PTCH1 loss. A pearly facial papule with telangiectasia may ulcerate with a rolled border.",
             "Basaloid nests show peripheral palisading and stromal retraction. Local destruction is common if neglected, metastasis rare.",
             "Squamous carcinoma often arises in actinically damaged skin or chronic wounds as an indurated scaly or ulcerated mass. Invasive atypical squamous nests show bridges and keratin pearls when differentiated. Regional nodal spread is possible."
+          ],
+          "details": [
+            [
+              "Basal cell gross pattern",
+              "A nodular lesion on sun-exposed facial skin may slowly develop a central crusted ulcer with a translucent raised rim, traditionally called a rodent ulcer. Infiltrative variants may resemble a scar and extend beyond visible margins."
+            ],
+            [
+              "Basal cell histology",
+              "Peripheral columnar nuclei line up along the outside of islands. Smaller central basaloid cells have scant cytoplasm. Clefts often separate tumour nests from mucinous stroma. Keratin pearls are unusual in the classic pattern."
+            ],
+            [
+              "Squamous precursors",
+              "Actinic keratosis shows atypia predominantly in lower epidermis with solar elastosis. Bowen disease shows full-thickness in situ atypia. Irregular nests crossing the basement membrane establish invasive carcinoma."
+            ],
+            [
+              "High-risk features",
+              "Deep invasion, poor differentiation, perineural invasion, immunosuppression and origin in a chronic scar increase concern for recurrence or nodal spread. Squamous carcinoma arising in a longstanding burn scar is a classic Marjolin ulcer."
+            ]
           ]
         },
         {
@@ -1191,6 +2095,24 @@
             "Psoriasis involves IL-23/Th17 and TNF signalling with rapid keratinocyte turnover. Well-defined extensor plaques have silvery scale and may show pinpoint bleeding after scale removal.",
             "Write regular elongated rete ridges, thin suprapapillary plates, dilated capillaries, reduced granular layer, parakeratosis and neutrophils in scale (Munro microabscesses).",
             "Lichen planus involves cytotoxic injury to basal keratinocytes. Pruritic purple polygonal flat papules show white Wickham striae. Look for saw-tooth rete, wedge-shaped hypergranulosis, apoptotic Civatte bodies and a band-like lymphocytic infiltrate."
+          ],
+          "details": [
+            [
+              "Psoriasis morphology",
+              "Accelerated maturation leaves retained nuclei in the stratum corneum, called parakeratosis. Neutrophils in the spinous layer form spongiform pustules of Kogoj. Dilated capillaries under thin suprapapillary plates explain the Auspitz sign."
+            ],
+            [
+              "Associated sites",
+              "Scalp and sacral involvement, nail pitting and separation of nail plate from nail bed support psoriasis. Joint inflammation can accompany skin disease. Both psoriasis and lichen planus can follow lines of trauma, the Koebner phenomenon."
+            ],
+            [
+              "Lichen planus morphology",
+              "Lymphocytes attack basal keratinocytes, producing interface vacuolation, apoptotic eosinophilic bodies and occasional small clefts called Max-Joseph spaces. Melanin released into dermis is taken up by macrophages, leaving post-inflammatory pigmentation."
+            ],
+            [
+              "Clinical comparison",
+              "Lichen planus favours flexor wrists and ankles. Oral disease can give a lacy white reticular pattern or painful erosions. Wedge-shaped granular layer thickening accounts for the fine white surface markings."
+            ]
           ]
         },
         {
@@ -1199,6 +2121,24 @@
             "IgG against desmoglein 3 with or without desmoglein 1 disrupts desmosomal adhesion. Painful oral erosions and fragile flaccid bullae are typical.",
             "Loss of keratinocyte cohesion (acantholysis) creates a suprabasal cleft. Basal cells remain attached to basement membrane as a row of tombstones.",
             "Direct immunofluorescence shows intercellular net-like IgG and often C3. Contrast the tense subepidermal blister of bullous pemphigoid."
+          ],
+          "details": [
+            [
+              "Distribution",
+              "In mucosal-dominant disease antibodies chiefly affect desmoglein 3. Desmoglein 1 compensates in much of skin. Antibodies against both proteins often produce combined skin and mucosal disease."
+            ],
+            [
+              "Blister anatomy",
+              "Desmosomes join neighbouring keratinocytes, whereas hemidesmosomes anchor basal cells to basement membrane. Preserved basal attachment beneath a suprabasal split explains the tombstone appearance. Rounded acantholytic cells float in the cavity."
+            ],
+            [
+              "Diagnostic contrast",
+              "Pemphigus foliaceus targets desmoglein 1 and causes superficial subcorneal cleavage with little mucosal disease. Bullous pemphigoid targets basement membrane proteins BP180 or BP230 and shows linear IgG or C3 with frequent eosinophils."
+            ],
+            [
+              "Consequences",
+              "Fragile roofs rupture to leave painful raw areas. Lateral pressure may detach superficial epidermis, called Nikolsky sign. Extensive erosions permit fluid loss and secondary infection. Oral disease can impair nutrition."
+            ]
           ]
         },
         {
@@ -1207,6 +2147,24 @@
             "Eczematous dermatitis may reflect atopy, irritation or type IV contact allergy. Acute itchy weeping lesions show epidermal intercellular oedema (spongiosis) and vesicles. Chronic scratching produces thickened skin with acanthosis.",
             "In cutaneous lupus, UV-related injury and autoimmunity cause photosensitive lesions. Discoid plaques show adherent scale, follicular plugging, pigment change and scarring.",
             "Microscopy shows interface injury with basal vacuolation, thickened basement membrane, dermal mucin and perivascular or periadnexal lymphocytes. Contrast this pattern with predominant epidermal spongiosis."
+          ],
+          "details": [
+            [
+              "Eczema mechanisms",
+              "Irritants directly damage the skin barrier. Allergic contact dermatitis follows sensitisation to a hapten and a delayed T-cell response on re-exposure. Atopic dermatitis combines impaired barrier function with type 2 inflammation."
+            ],
+            [
+              "Microscopic evolution",
+              "Acute spongiosis stretches intercellular bridges and may form intraepidermal vesicles with lymphocyte exocytosis. Chronic lesions show thickened epidermis, hyperkeratosis and accentuated skin markings called lichenification."
+            ],
+            [
+              "Lupus distribution",
+              "An acute malar eruption typically crosses the cheeks and nasal bridge while sparing nasolabial folds. Chronic discoid lesions on scalp and face may leave atrophy, dyspigmentation and permanent scarring alopecia."
+            ],
+            [
+              "Clinicopathological correlation",
+              "In discoid disease, inflammation clusters around follicles and small vessels. Granular immunoglobulin and complement at the dermoepidermal junction can support lupus but require interpretation alongside lesion distribution and systemic findings."
+            ]
           ]
         },
         {
@@ -1215,6 +2173,24 @@
             "Mycobacterium leprae affects cooler skin and peripheral nerves. Strong cellular immunity in tuberculoid disease limits organisms. Few well-demarcated anaesthetic plaques show epithelioid granulomas involving nerves and sparse bacilli.",
             "Weak specific cellular immunity in lepromatous disease permits widespread organisms. Symmetric papules, nodules and diffuse facial thickening accompany progressive neuropathy.",
             "A clear subepidermal grenz zone overlies sheets of foamy macrophages containing numerous acid-fast bacilli in clusters. Well-formed granulomas are absent at this pole. Sensory loss predisposes to ulcers and deformity."
+          ],
+          "details": [
+            [
+              "Immunological poles",
+              "A Th1 response with IFN-γ activates macrophages in tuberculoid disease. Lepromatous disease shows poor organism-specific cellular control despite abundant antibodies. Borderline forms combine features and can shift clinically."
+            ],
+            [
+              "Microscopic comparison",
+              "In tuberculoid plaques, epithelioid granulomas surround and destroy small cutaneous nerves. In lepromatous lesions, lipid-rich Virchow cells contain clumps of organisms called globi. Fite staining can highlight the markedly different bacillary loads."
+            ],
+            [
+              "Nerve injury",
+              "Schwann cell involvement and inflammatory damage interrupt sensation, sweating and motor function. Dry skin, unnoticed trauma and repeated pressure cause chronic ulcers. Ulnar nerve injury can cause clawing of fingers."
+            ],
+            [
+              "Reactions",
+              "Type 1 reversal reactions produce acute inflammation in existing lesions and nerves, particularly in borderline disease. Type 2 erythema nodosum leprosum produces tender nodules and systemic symptoms in multibacillary disease, often with a neutrophilic infiltrate."
+            ]
           ]
         }
       ],
@@ -1322,6 +2298,24 @@
             "Organise by lineage. Glial tumours include astrocytic, oligodendroglial and ependymal types. Add embryonal medulloblastoma, meningeal meningioma, nerve sheath tumours, lymphoma and metastases.",
             "Name the three WHO adult-type diffuse gliomas precisely. Astrocytoma, IDH-mutant. Oligodendroglioma, IDH-mutant and 1p/19q-codeleted. Glioblastoma, IDH-wildtype.",
             "Diffuse astrocytoma infiltrates brain beyond gross margins, with atypical elongated glial nuclei in fibrillary background. Molecular findings determine integrated type. A teaching photograph alone cannot assign a modern grade."
+          ],
+          "details": [
+            [
+              "Site and age",
+              "Adult supratentorial masses include diffuse gliomas and metastases. Childhood posterior fossa masses include pilocytic astrocytoma, medulloblastoma and ependymoma. A broad dural attachment suggests an extra-axial process such as meningioma."
+            ],
+            [
+              "Infiltration",
+              "Diffuse glioma cells can surround intact neurons, cluster around vessels and spread along white matter tracts. Entrapped normal brain within tumour explains why an apparently discrete imaging boundary may underestimate its extent."
+            ],
+            [
+              "Integrated diagnosis",
+              "In an IDH-mutant diffuse glioma, loss of nuclear ATRX and abnormal p53 staining support astrocytic lineage. Concurrent whole-arm 1p and 19q loss defines oligodendroglioma in the appropriate IDH-mutant context."
+            ],
+            [
+              "Grading distinction",
+              "IDH-mutant astrocytoma spans CNS WHO grades 2–4. Necrosis, microvascular proliferation or homozygous CDKN2A/B deletion can establish grade 4. The term glioblastoma is reserved for the appropriate IDH-wildtype adult-type tumour."
+            ]
           ]
         },
         {
@@ -1330,6 +2324,24 @@
             "Pilocytic astrocytoma is usually a circumscribed childhood cerebellar tumour, often cystic with a mural nodule and MAPK pathway activation. Bipolar hair-like cells form dense and loose microcystic areas with Rosenthal fibres and eosinophilic granular bodies.",
             "Glioblastoma typically involves adult cerebral hemispheres. A poorly defined variegated mass with haemorrhage and necrosis may cross the corpus callosum.",
             "Describe pleomorphic mitotically active glial cells, pseudopalisading around necrosis and microvascular proliferation. Link infiltration beyond visible margins to recurrence."
+          ],
+          "details": [
+            [
+              "Pilocytic microscopy",
+              "Rosenthal fibres are thick elongated eosinophilic inclusions within astrocytic processes. Eosinophilic granular bodies often lie in loose microcystic regions. Rosenthal fibres can also occur in chronic reactive gliosis."
+            ],
+            [
+              "Pilocytic behaviour",
+              "A KIAA1549–BRAF fusion is frequent in cerebellar cases. Optic pathway tumours can occur with NF1. A surgically accessible circumscribed lesion often has a favourable course after complete removal."
+            ],
+            [
+              "Glioblastoma microscopy",
+              "Rows of viable tumour cells around irregular zones of necrosis create pseudopalisades. Hypoxia-driven angiogenic signalling promotes glomeruloid tufts of proliferating microvessels. Extensive vasogenic oedema increases mass effect."
+            ],
+            [
+              "Clinical comparison",
+              "A cerebellar cyst with a mural nodule can produce gait ataxia in a child. In an older adult, a rapidly enlarging hemispheric lesion may cause seizures, focal deficits or personality change. Callosal extension can form a butterfly configuration."
+            ]
           ]
         },
         {
@@ -1338,6 +2350,24 @@
             "Oligodendroglioma commonly presents with adult seizures and a frontal infiltrative grey gelatinous mass with calcifications. Round nuclei with fixation-related clear halos and delicate branching vessels suggest it. Confirm IDH mutation and whole-arm 1p/19q codeletion.",
             "Ependymomas may fill the fourth ventricle in children or arise in the adult spinal cord. A soft ventricular mass can obstruct CSF flow.",
             "In perivascular pseudorosettes, tapering cell processes surround a vessel with a nuclear-free zone. True ependymal rosettes surround a central lumen. Site and molecular class refine diagnosis."
+          ],
+          "details": [
+            [
+              "Oligodendroglial architecture",
+              "Monotonous round nuclei and perinuclear halos create the fried-egg appearance. Thin branching capillaries create a chicken-wire pattern. Calcification can be striking. These appearances suggest a diagnosis that still requires molecular confirmation."
+            ],
+            [
+              "Oligodendroglial grade",
+              "CNS WHO grades 2 and 3 share the defining molecular alterations. Higher cellularity, marked mitotic activity, microvascular proliferation or necrosis support grade 3 in the appropriate setting."
+            ],
+            [
+              "Ependymal anatomy",
+              "A fourth ventricular tumour can extend through the foramina of Luschka and Magendie. Headache, vomiting and gait disturbance reflect obstructed flow and local compression. An intramedullary spinal tumour may cause progressive motor and sensory loss."
+            ],
+            [
+              "Ependymal differentiation",
+              "Tumour cells often show GFAP-positive processes and dot-like epithelial membrane antigen staining. A perivascular pseudorosette has a central vessel, unlike the neuropil centre of a Homer Wright rosette in medulloblastoma."
+            ]
           ]
         },
         {
@@ -1346,6 +2376,24 @@
             "A malignant embryonal cerebellar tumour of childhood, often midline but sometimes hemispheric. A soft friable grey mass can compress the fourth ventricle causing obstructive hydrocephalus and ataxia.",
             "Densely packed small blue cells show scant cytoplasm, hyperchromatic nuclei, numerous mitoses and apoptosis. Homer Wright rosettes surround central neuropil without a true lumen.",
             "CSF dissemination produces spinal drop metastases. Molecular groups include WNT-activated, SHH-activated and non-WNT/non-SHH disease."
+          ],
+          "details": [
+            [
+              "Clinical localisation",
+              "A vermian mass particularly affects truncal stability and gait. A hemispheric cerebellar lesion may cause ipsilateral limb incoordination. Morning headache, vomiting and papilloedema suggest raised intracranial pressure."
+            ],
+            [
+              "Histological variants",
+              "Classic tumours consist of crowded primitive cells. Desmoplastic/nodular lesions have reticulin-rich internodular tissue around pale nodules of differentiation. Large cell/anaplastic forms show striking atypia and numerous apoptotic bodies."
+            ],
+            [
+              "Molecular relevance",
+              "WNT-activated childhood disease often has a favourable outcome. SHH-activated tumours require consideration of TP53 status. Groups 3 and 4 belong to the non-WNT/non-SHH category and have distinct biological behaviour."
+            ],
+            [
+              "Spread pattern",
+              "Tumour cells enter ventricular or subarachnoid fluid and coat leptomeningeal surfaces. Deposits along spinal roots may produce back pain or weakness. This dissemination pattern explains the importance of assessing the entire neuraxis."
+            ]
           ]
         },
         {
@@ -1354,6 +2402,24 @@
             "Arachnoid cap cell differentiation gives a firm, well-defined dural mass, often at convexity or parasagittal sites. Compression, seizures and adjacent bone hyperostosis can occur.",
             "Meningothelial cells form syncytial sheets and whorls with indistinct borders and oval nuclei. Intranuclear pseudoinclusions and laminated psammoma bodies may be present.",
             "Most are slow growing. Increased mitoses, brain invasion and certain molecular alterations affect grade. Multiple lesions can occur with NF2-related schwannomatosis."
+          ],
+          "details": [
+            [
+              "Gross pattern",
+              "A rubbery tan lobulated mass has a broad dural base and pushes inward, creating a shallow depression in brain. The cut surface may show whorling or gritty calcification. Adjacent oedema can magnify symptoms."
+            ],
+            [
+              "Variants",
+              "Meningothelial lesions have indistinct cell borders. Fibrous lesions contain elongated cells in collagenous bundles. Transitional meningioma combines spindle-cell regions with prominent whorls, which may calcify into concentric psammoma bodies."
+            ],
+            [
+              "Diagnostic support",
+              "Epithelial membrane antigen and somatostatin receptor 2A are commonly expressed. NF2 loss disrupts merlin-mediated growth control in a subset. Dural attachment alone is insufficient because metastases may also involve dura."
+            ],
+            [
+              "Clinical course",
+              "Parasagittal growth can involve venous sinuses and skull base lesions compress cranial nerves. Incomplete removal and higher grade increase recurrence risk. Brain invasion requires tumour infiltration into parenchyma beyond a simple pushing interface."
+            ]
           ]
         },
         {
@@ -1362,6 +2428,24 @@
             "Schwannoma is typically encapsulated, eccentric and displaces the parent nerve. Vestibular lesions cause hearing loss. The tan cut surface may show cystic change and haemorrhage.",
             "Compact Antoni A spindle cells show palisading nuclei around acellular Verocay bodies. Loose Antoni B fields are myxoid with fewer cells. Schwann cells show strong diffuse S100 and SOX10.",
             "Neurofibroma is usually unencapsulated and incorporates axons. Wavy spindle cells, ropy collagen and mast cells form a mixed lesion. Plexiform growth in NF1 carries risk of malignant peripheral nerve sheath tumour."
+          ],
+          "details": [
+            [
+              "Verocay body",
+              "Draw two parallel rows of aligned spindle nuclei separated by a fibrillary zone of interdigitating cell processes. This organised structure lies in Antoni A areas. Antoni B tissue may contain dilated hyalinised vessels and degenerative cysts."
+            ],
+            [
+              "Nerve relationship",
+              "Neurofilament staining generally shows axons displaced to the margin of a schwannoma and interspersed throughout a neurofibroma. Incorporation of fascicles in neurofibroma can make separation from the nerve difficult."
+            ],
+            [
+              "Syndromes",
+              "Bilateral vestibular schwannomas strongly suggest NF2-related schwannomatosis. Multiple cutaneous neurofibromas, café-au-lait macules and axillary freckling suggest NF1. Plexiform neurofibroma expands multiple fascicles into a tortuous bag-of-worms mass."
+            ],
+            [
+              "Warning signs",
+              "New persistent pain, rapid enlargement or neurological loss in a pre-existing plexiform lesion raises concern for malignant transformation. Malignant peripheral nerve sheath tumours show infiltrative hypercellular fascicles, atypia, mitoses and often necrosis."
+            ]
           ]
         },
         {
@@ -1370,6 +2454,24 @@
             "Classify as single nerve, multiple discrete nerves or symmetric polyneuropathy. Diabetes, toxins and nutritional deficiency often cause distal axonal loss. Immune attack can cause segmental demyelination.",
             "Axonal injury produces distal Wallerian degeneration with macrophage clearance. Demyelination relatively preserves axons. Repeated remyelination can form onion bulbs.",
             "Localise clinically first. Nerve conduction amplitudes often fall with axon loss, while marked slowing or block suggests demyelination. EMG evaluates denervation. MRI localises structural disease, CSF assesses inflammation when safe, and selected biopsies establish tissue pathology."
+          ],
+          "details": [
+            [
+              "Patterns",
+              "Median nerve compression at the wrist causes a mononeuropathy. Vasculitis may injure separate nerves asymmetrically through ischaemia of vasa nervorum. Diabetic length-dependent neuropathy often begins with stocking sensory loss in both feet."
+            ],
+            [
+              "Wallerian sequence",
+              "Interruption of axonal continuity disconnects the distal segment from the soma. Axon and myelin fragment, macrophages clear debris and Schwann cells form longitudinal bands that guide regenerating sprouts if connective tissue channels remain aligned."
+            ],
+            [
+              "Demyelination",
+              "Segmental myelin loss impairs saltatory conduction. Remyelinated internodes are short with thin myelin. Repeated Schwann cell proliferation can form concentric onion bulbs in inherited or chronic inflammatory demyelinating neuropathies."
+            ],
+            [
+              "Clinical integration",
+              "Rapid ascending weakness with areflexia suggests Guillain–Barré syndrome. The common demyelinating form can show slowed conduction and CSF with high protein but few cells. CSF protein may still be normal early in the illness."
+            ]
           ]
         }
       ],
@@ -1438,6 +2540,24 @@
             "Pyogenic disease produces opaque pus over convexities and in sulci, with neutrophils filling the subarachnoid space. Turbid CSF typically has raised pressure, many neutrophils, high protein and low glucose. Vasculitis, infarction, ventriculitis and hearing loss may follow.",
             "Viral meningitis shows little gross exudate and a lymphocytic infiltrate. CSF is usually clear with lymphocytes, mildly increased protein and preserved glucose. Most viral cases resolve. Rare complications include persistent headache and neurological deficits.",
             "Tuberculous meningitis produces thick gelatinous basal exudate, granulomas and obliterative endarteritis. CSF typically shows raised pressure, lymphocytes, high protein and low glucose. Basal exudate can entrap cranial nerves, endarteritis can cause infarcts and subsequent scarring impairs CSF resorption, causing communicating hydrocephalus."
+          ],
+          "details": [
+            [
+              "Distribution",
+              "In pyogenic meningitis, inflamed opaque leptomeninges cover congested vessels and pus follows sulci. Neutrophils may extend around penetrating vessels. Tuberculous exudate preferentially fills basal cisterns around cranial nerves and major vessels."
+            ],
+            [
+              "CSF mechanism",
+              "Inflammation increases barrier permeability, raising protein. Impaired glucose transport and increased local consumption lower CSF glucose. A CSF-to-blood glucose ratio below about 0.4 supports bacterial disease but can also occur in tuberculous or fungal meningitis."
+            ],
+            [
+              "Cell pattern exceptions",
+              "Early viral disease can initially be neutrophilic, as can early tuberculous meningitis. Partially treated bacterial infection may lose the classic pattern. Clinical course and microbiological results must accompany biochemical interpretation."
+            ],
+            [
+              "Complication links",
+              "Inflamed vessel walls promote thrombosis and focal infarction. Ventricular extension causes ependymal inflammation. Healing by fibrosis can impair CSF drainage and produce persistent hydrocephalus even after acute symptoms subside."
+            ]
           ]
         },
         {
@@ -1446,6 +2566,24 @@
             "A tuberculoma is a space-occupying granuloma with a caseous centre, epithelioid macrophages, giant cells and outer fibrosis. Oedema may cause focal deficits or seizures.",
             "Encephalitis involves brain parenchyma. Viral injury shows perivascular lymphocytic cuffs, microglial nodules and neuronophagia. Herpes simplex classically causes haemorrhagic temporal lobe necrosis with nuclear inclusions.",
             "Contrast a bacterial brain abscess with central liquefactive necrosis, neutrophils, a vascular granulation tissue rim and later fibrous capsule with surrounding gliosis. Complications include mass effect and ventricular rupture."
+          ],
+          "details": [
+            [
+              "Tuberculoma morphology",
+              "A firm circumscribed mass may contain yellow-white friable necrosis. The viable rim contains epithelioid cells, lymphocytes and Langhans giant cells. Coalescence can produce a large lesion whose mass effect mimics a neoplasm."
+            ],
+            [
+              "Encephalitis microscopy",
+              "Activated microglia cluster into nodules or surround and remove injured neurons, called neuronophagia. Lymphocytes cuff small vessels. In herpes simplex disease, temporal and inferior frontal haemorrhagic injury may explain seizures and behavioural change."
+            ],
+            [
+              "Abscess evolution",
+              "Focal cerebritis gives way to liquefaction. A vascular rim surrounds pus and later matures into collagen with external reactive astrocytosis. Thin capsule on the ventricular side can predispose to rupture and ventriculitis."
+            ],
+            [
+              "Anatomical clues",
+              "Sinus or ear infection may extend into adjacent frontal, temporal or cerebellar tissue. Blood-borne seeding may produce multiple lesions near the grey–white junction. Ring enhancement alone cannot separate an abscess, granuloma and necrotic tumour."
+            ]
           ]
         },
         {
@@ -1454,6 +2592,24 @@
             "Excess CSF expands ventricles. Non-communicating hydrocephalus follows internal obstruction. Aqueduct stenosis enlarges both lateral ventricles and the third while sparing the fourth.",
             "Communicating hydrocephalus commonly follows impaired resorption after meningitis or subarachnoid haemorrhage. All ventricles may enlarge. Ex vacuo enlargement reflects tissue loss instead.",
             "Ventricular expansion stretches white matter, producing periventricular oedema and cortical thinning. Infants develop head enlargement. Older patients risk headache, papilloedema and herniation. Normal-pressure hydrocephalus can impair gait, cognition and continence."
+          ],
+          "details": [
+            [
+              "Flow diagram",
+              "Lateral ventricles drain through the foramina of Monro into the third ventricle. CSF crosses the cerebral aqueduct to the fourth ventricle, then exits through Magendie and Luschka into subarachnoid spaces. Arachnoid granulations return fluid to venous sinuses."
+            ],
+            [
+              "Level of block",
+              "Occlusion of one foramen of Monro enlarges one lateral ventricle. A fourth ventricular outlet block may expand all four ventricles despite being obstructive. Rarely excess production from a choroid plexus papilloma contributes."
+            ],
+            [
+              "Pressure effects",
+              "Transependymal fluid movement produces periventricular interstitial oedema. With open sutures the head circumference increases and the fontanelle may bulge. A rigid adult skull instead limits expansion and favours raised intracranial pressure."
+            ],
+            [
+              "Distinction",
+              "Ex vacuo ventricular enlargement usually accompanies widened cortical sulci because brain volume has fallen. In normal-pressure hydrocephalus ventricular expansion is disproportionate to atrophy and gait disturbance often dominates early."
+            ]
           ]
         }
       ],
@@ -1503,6 +2659,24 @@
             "Conjunctivitis causes superficial hyperaemia. Bacterial infection often gives neutrophilic mucopurulent discharge, viral infection watery discharge with follicles and allergy itching with eosinophils. Severe chronic inflammation can scar conjunctiva.",
             "Keratitis from infection, trauma or exposure injures corneal epithelium and stroma. Pain, photophobia and a cloudy infiltrate may progress to ulceration, perforation or an opaque scar.",
             "Uveitis affects iris, ciliary body or choroid and may be immune-mediated or infectious. Anterior chamber cells and protein flare accompany anterior disease. Posterior synechiae, cataract, secondary glaucoma and macular oedema threaten vision."
+          ],
+          "details": [
+            [
+              "Conjunctival patterns",
+              "Lymphoid follicles are rounded aggregates with a relatively avascular centre. Papillae contain central vessels and are conspicuous in allergic inflammation. Simple conjunctivitis usually preserves visual acuity once discharge clears."
+            ],
+            [
+              "Corneal injury",
+              "Epithelial loss exposes stroma to inflammatory breakdown. Neutrophils and enzymes can deepen an ulcer until only Descemet membrane remains. Healing by stromal collagen deposition leaves opacity that impairs vision most when central."
+            ],
+            [
+              "Uveal inflammation",
+              "Anterior uveitis can produce keratic precipitates on corneal endothelium. Inflammatory adhesions between iris and lens impede aqueous flow. Posterior inflammation may affect adjacent retina and cause vitreous haze or macular oedema."
+            ],
+            [
+              "Aetiological clues",
+              "Adenovirus commonly causes follicular conjunctivitis. Herpes simplex can produce a branching dendritic corneal ulcer. HLA-B27-associated disease commonly produces acute anterior uveitis. Granulomatous uveitis can accompany sarcoidosis or tuberculosis."
+            ]
           ]
         },
         {
@@ -1511,6 +2685,24 @@
             "Classify by site. Surface lesions include conjunctival papilloma and squamous carcinoma. Intraocular lesions include retinal retinoblastoma, uveal naevus or melanoma and choroidal metastasis. Orbital examples include rhabdomyosarcoma and lymphoma.",
             "Retinoblastoma typically presents in early childhood with leukocoria or strabismus. Loss of both RB1 alleles is usual. Heritable disease often produces bilateral multifocal tumours and predisposes to osteosarcoma.",
             "A white friable retinal mass shows calcification and necrosis. Small hyperchromatic cells form Flexner–Wintersteiner rosettes around a true lumen. Assess choroidal and optic nerve invasion as routes of spread."
+          ],
+          "details": [
+            [
+              "Two hits",
+              "RB1 at 13q14 encodes a brake on G1-to-S progression. A germline first hit puts many retinal precursors at risk of a second hit. Both alterations arising in a single somatic lineage more commonly produce unilateral unifocal disease."
+            ],
+            [
+              "Growth patterns",
+              "Endophytic growth projects into vitreous and may shed vitreous seeds. Exophytic growth beneath retina favours retinal detachment and subretinal seeding. Dystrophic calcification occurs in areas of tumour necrosis."
+            ],
+            [
+              "Differentiation",
+              "Flexner–Wintersteiner rosettes consist of polarised cells surrounding a clear lumen, reflecting photoreceptor differentiation. Homer Wright rosettes have central fibrillary material. Fleurettes indicate more advanced photoreceptor differentiation."
+            ],
+            [
+              "High-risk extension",
+              "Massive choroidal invasion provides access to blood vessels. Spread behind the lamina cribrosa along the optic nerve increases risk of central extension. Heritable disease also predisposes to a separate midline intracranial embryonal tumour."
+            ]
           ]
         },
         {
@@ -1519,6 +2711,24 @@
             "In adults a choroidal melanocytic tumour may cause visual disturbance or retinal detachment. A brown dome-shaped mass can become mushroom-shaped after breaking through Bruch membrane. Some tumours lack pigment.",
             "Spindle cells have elongated nuclei. Epithelioid cells are polygonal with prominent nucleoli and generally worse prognosis. Melanin varies. GNAQ or GNA11 pathway alterations are common.",
             "Haematogenous spread favours liver. Contrast this with the small blue cells and retinal rosettes of childhood retinoblastoma."
+          ],
+          "details": [
+            [
+              "Anatomy",
+              "The uvea consists of iris, ciliary body and choroid. Iris lesions may be visible as a growing pigmented nodule, whereas a posterior choroidal mass can remain concealed until it disturbs overlying retina."
+            ],
+            [
+              "Gross mechanism",
+              "Early growth beneath an intact Bruch membrane produces a dome. Rupture permits expansion through a narrow opening, creating a collar-button profile. Associated subretinal fluid may detach the retina and cause a visual field defect."
+            ],
+            [
+              "Prognostic features",
+              "Larger tumour size, ciliary body involvement, epithelioid morphology and extraocular extension increase concern. Monosomy 3 and loss of BAP1 are linked to greater metastatic risk."
+            ],
+            [
+              "Dissemination",
+              "Rich choroidal blood flow and the lack of conventional intraocular lymphatics favour haematogenous metastasis. Conventional cutaneous melanoma relies more often on BRAF or NRAS alterations and may first spread to regional nodes."
+            ]
           ]
         },
         {
@@ -1527,6 +2737,24 @@
             "Viral rhinitis produces mucosal oedema and watery secretions. Allergic rhinitis involves IgE, mast cells and eosinophils. Obstructed drainage predisposes to sinusitis with purulent exudate or chronic fibrosis. Orbital and intracranial spread are complications.",
             "Inflammatory nasal polyps are pale, smooth projections of oedematous stroma under respiratory epithelium with inflammatory cells, often eosinophils. Chronic rhinosinusitis commonly accompanies them.",
             "Rhinosporidiosis produces a friable strawberry-like bleeding polyp with white dots. Look for large thick-walled sporangia containing endospores in inflamed stroma. Contrast the epithelial growth of a papilloma."
+          ],
+          "details": [
+            [
+              "Allergic sequence",
+              "Allergen-induced IgE cross-linking releases histamine, causing sneezing, itching and watery discharge. A later eosinophil-rich reaction sustains congestion. Repeated inflammation can produce pale boggy mucosa."
+            ],
+            [
+              "Sinus complications",
+              "Obstruction traps secretions and impairs clearance. Chronic disease can thicken mucosa and remodel bone. Ethmoid sinus inflammation can extend across the thin medial orbital wall. An obstructed sinus may expand into a mucus-filled mucocele."
+            ],
+            [
+              "Polyp morphology",
+              "Typical inflammatory lesions have ciliated respiratory lining over loose, translucent, oedematous connective tissue with scattered glands and a mixed infiltrate. An antrochoanal polyp extends from maxillary sinus into the posterior nasal passage."
+            ],
+            [
+              "Rhinosporidiosis distinction",
+              "Rhinosporidium seeberi is an aquatic protist. Sporangia at different stages of maturity account for the punctate white gross appearance. Ruptured structures provoke mixed inflammation and foreign-body giant cells. Recurrent epistaxis is common."
+            ]
           ]
         },
         {
@@ -1535,6 +2763,24 @@
             "Viral pharyngitis produces red oedematous mucosa. Streptococcal tonsillopharyngitis can produce neutrophilic exudate in crypts. Chronic tonsillitis shows lymphoid hyperplasia and scarring.",
             "Local infection can cause peritonsillar abscess. Group A streptococcal pharyngitis may be followed by rheumatic fever or glomerulonephritis.",
             "Acute viral laryngitis causes vocal fold congestion and oedema with hoarseness. Chronic irritation from smoke or reflux can cause thickening and squamous metaplasia. Severe oedema can obstruct the airway."
+          ],
+          "details": [
+            [
+              "Tonsillar anatomy",
+              "Deep crypts retain debris and bring surface antigens into contact with lymphoid follicles. Acute follicular tonsillitis produces yellow-white spots at crypt openings. Repeated inflammation can leave dilated crypts, fibrosis and concretions called tonsilloliths."
+            ],
+            [
+              "Local spread",
+              "Suppuration between tonsillar capsule and adjacent pharyngeal muscle produces a peritonsillar abscess. Unilateral swelling, trismus and deviation of the uvula away from the lesion reflect the expanding collection."
+            ],
+            [
+              "Postinfectious mechanisms",
+              "Molecular mimicry contributes to rheumatic carditis after streptococcal pharyngitis. Immune deposits and complement activation drive poststreptococcal glomerulonephritis, with haematuria and oedema after a latent interval."
+            ],
+            [
+              "Laryngeal framework",
+              "Oedema alters the mass and vibration of vocal folds. Persistent irritation may cause epithelial hyperplasia, keratosis and chronic inflammatory infiltrates. A persistent focal ulcerated or irregular lesion warrants distinction from squamous dysplasia or carcinoma."
+            ]
           ]
         },
         {
@@ -1543,6 +2789,24 @@
             "Eustachian tube dysfunction after respiratory infection leads to middle ear fluid and sometimes bacterial suppuration. Chronic disease produces granulation tissue, perforation and conductive hearing loss. Mastoiditis and meningitis are possible.",
             "Cholesteatoma is a keratin-filled lesion lined by keratinising squamous epithelium, often from a retraction pocket. Pearly debris and inflammation erode ossicles and adjacent bone despite benign epithelium.",
             "Distinguish external canal invasive squamous carcinoma from middle ear paraganglioma, a vascular mass of nested neuroendocrine cells (zellballen) that can cause pulsatile tinnitus."
+          ],
+          "details": [
+            [
+              "Effusion versus suppuration",
+              "Negative middle ear pressure after impaired ventilation promotes a serous or mucoid effusion. Acute bacterial inflammation adds neutrophils and purulent fluid behind a tense bulging tympanic membrane. Pressure may cause perforation."
+            ],
+            [
+              "Cholesteatoma components",
+              "A sac of keratinising stratified squamous epithelium forms the matrix. Its lumen fills with laminated anucleate keratin flakes. The surrounding perimatrix contains inflamed granulation tissue. The lesion lacks the neoplastic proliferation implied by its name."
+            ],
+            [
+              "Bone erosion",
+              "Chronic inflammatory mediators activate osteoclasts. Ossicular erosion worsens conductive loss. Extension can produce a labyrinthine fistula, facial nerve palsy or intracranial infection. Persistent foul discharge may accompany relatively little pain."
+            ],
+            [
+              "Ear mass distinction",
+              "External auditory canal carcinoma may cause pain, bleeding and destructive infiltration by atypical squamous nests. A tympanic paraganglioma forms a red retrotympanic mass with vascular septa surrounding chief cells and peripheral sustentacular cells."
+            ]
           ]
         },
         {
@@ -1551,6 +2815,24 @@
             "Squamous papilloma forms branching fibrovascular cores covered by stratified squamous epithelium. Recurrent laryngeal papillomatosis is associated with low-risk HPV 6 and 11 and may obstruct the airway.",
             "Voice overuse produces small bilateral opposing nodules near the junction of anterior and middle thirds of true cords. Squamous hyperplasia covers oedematous then fibrotic or hyalinised stroma. Hoarseness is typical.",
             "A vocal polyp is more often unilateral, larger and sometimes pedunculated. Loose oedematous or myxoid stroma contains dilated vessels and possible haemorrhage."
+          ],
+          "details": [
+            [
+              "Nodule mechanism",
+              "Repeated collision at the point of maximal vibration injures superficial lamina propria. Early oedema and vascular leakage progress to basement membrane thickening, collagen deposition and stromal hyalinisation. Bilateral lesions can prevent complete glottic closure."
+            ],
+            [
+              "Polyp mechanism",
+              "A discrete episode of phonotrauma may rupture a small vessel in the superficial lamina propria. Organisation of haemorrhage and fibrin produces a gelatinous or red vascular projection. Squamous lining can be relatively bland despite the striking gross appearance."
+            ],
+            [
+              "Papilloma microscopy",
+              "Delicate branching fronds contrast with the smooth surface of a nodule or polyp. Upper squamous layers may show koilocytes with perinuclear clearing and irregular nuclei. Multiple recurrent lesions can narrow the airway in children."
+            ],
+            [
+              "Diagnostic boundary",
+              "Reactive squamous thickening generally retains orderly maturation and an intact epithelial–stromal interface. Loss of polarity, suprabasal atypical mitoses and destructive stromal invasion raise concern for carcinoma rather than voice-related injury."
+            ]
           ]
         },
         {
@@ -1559,6 +2841,24 @@
             "Inverted sinonasal papilloma grows down into stroma as connected epithelial ribbons with intact basement membrane. It can recur or harbour carcinoma. Nasal and maxillary sinus squamous carcinomas invade bone. Olfactory neuroblastoma forms small cell lobules high in the nasal vault.",
             "Juvenile nasopharyngeal angiofibroma is a vascular fibrous mass in adolescent males with epistaxis. Nasopharyngeal carcinoma often arises in the lateral recess and may present with cervical nodes or unilateral middle ear effusion.",
             "Describe an infiltrating or ulcerated mass. EBV-associated non-keratinising carcinoma shows syncytial nests of large epithelial cells with prominent nucleoli in dense lymphoplasmacytic stroma. A keratinising variant also occurs."
+          ],
+          "details": [
+            [
+              "Nasal cavity",
+              "Inverted papilloma typically arises on the lateral nasal wall. Broad endophytic epithelial bands may contain mucous cells and microcysts. True invasive carcinoma shows irregular destructive nests with atypia and a stromal response."
+            ],
+            [
+              "Paranasal sinuses",
+              "Maxillary carcinoma may present late with cheek swelling, loose upper teeth or orbital symptoms as walls are breached. Intestinal-type sinonasal adenocarcinoma has an occupational association with prolonged hardwood dust exposure."
+            ],
+            [
+              "Nasopharyngeal spread",
+              "Growth near the fossa of Rosenmüller can block the auditory tube. Rich lymphatic drainage explains early cervical nodal disease. Superior extension through the skull base may produce cranial nerve palsies."
+            ],
+            [
+              "Diagnostic distinction",
+              "A dense lymphoid background may obscure malignant cells in non-keratinising carcinoma. Cytokeratins highlight epithelial nests and EBER in situ hybridisation can demonstrate EBV in tumour nuclei. Angiofibroma instead shows irregular vascular channels within fibrous stroma."
+            ]
           ]
         },
         {
@@ -1567,6 +2867,24 @@
             "Tobacco and alcohol favour dysplasia and invasive carcinoma. Classify as glottic, supraglottic or subglottic. Glottic disease produces early hoarseness and has relatively sparse lymphatics. Supraglottic disease spreads to nodes earlier.",
             "Grossly a rough plaque can become an exophytic fungating mass or an infiltrative ulcer extending into cartilage.",
             "Microscopy shows atypical squamous cells breaching basement membrane in irregular nests with stromal desmoplasia, intercellular bridges and keratin pearls in differentiated areas. Local airway obstruction and cervical nodal metastases are important consequences."
+          ],
+          "details": [
+            [
+              "Site and symptoms",
+              "True cord lesions disturb vibration early. Supraglottic disease involving epiglottis or false cords may cause dysphagia, referred ear pain or a neck mass. Uncommon subglottic lesions can first produce progressive airway obstruction."
+            ],
+            [
+              "Precursor changes",
+              "Leukoplakia describes a white patch. Histology may range from simple hyperkeratosis to dysplasia or carcinoma in situ. Full-thickness atypia with an intact basement membrane is preinvasive. Tissue architecture distinguishes it from infiltration."
+            ],
+            [
+              "Differentiation",
+              "Well-differentiated nests contain concentric keratin pearls and individual dyskeratotic cells. Poorly differentiated lesions can form solid sheets with marked pleomorphism, brisk mitoses and little visible keratinisation."
+            ],
+            [
+              "Extent",
+              "Tumour spread into paraglottic space or muscles may fix a vocal cord. Cartilage penetration allows extension into neck soft tissue. Site, cord mobility, local extension and nodal status are central to staging."
+            ]
           ]
         }
       ],
@@ -1619,6 +2937,24 @@
             "ATP depletion causes ion pump failure, cytotoxic oedema and glutamate-mediated calcium influx. The severely ischaemic core dies first. Collateral flow may temporarily sustain the penumbra.",
             "A swollen softened infarct may become haemorrhagic after reperfusion. Red shrunken neurons appear within roughly a day, followed by neutrophils and then lipid-laden macrophages. Liquefaction leaves a cystic cavity with marginal gliosis.",
             "Relate the site to contralateral weakness or dominant hemisphere aphasia. Early swelling may cause herniation. Residual deficits and late seizures can follow."
+          ],
+          "details": [
+            [
+              "Vascular territory",
+              "Middle cerebral artery injury often affects face and arm more than leg. Anterior cerebral artery infarction preferentially weakens the contralateral leg. Posterior cerebral artery infarction can cause a contralateral homonymous visual field defect."
+            ],
+            [
+              "Excitotoxicity",
+              "Membrane depolarisation releases glutamate. Excess calcium entry activates proteases and phospholipases and injures mitochondria. Cytotoxic swelling comes first, followed by vasogenic oedema as the blood–brain barrier fails."
+            ],
+            [
+              "Approximate chronology",
+              "Red neurons with pyknotic nuclei appear around 12–24 hours. Neutrophils predominate during the next few days. Foamy macrophages remove lipid-rich debris over subsequent days to weeks, while marginal astrocytes become reactive."
+            ],
+            [
+              "Small-vessel disease",
+              "Lipohyalinosis of penetrating arterioles produces small deep cavitations in basal ganglia, internal capsule, thalamus or pons. A strategic internal capsule lacune can cause pure motor stroke without aphasia or cortical sensory deficits."
+            ]
           ]
         },
         {
@@ -1627,6 +2963,24 @@
             "Intracerebral haemorrhage forms a destructive parenchymal clot. Chronic hypertension damages penetrating vessels in basal ganglia, thalamus, pons and cerebellum. Cerebral amyloid angiopathy favours lobar bleeds in older adults.",
             "Subarachnoid haemorrhage spreads through CSF spaces and basal cisterns, often after rupture of a saccular aneurysm. Either type can extend into ventricles and impair CSF flow.",
             "For a broader intracranial haemorrhage question, add traumatic epidural bleeding from a meningeal artery and subdural bleeding from bridging veins. Describe the lens-shaped and crescentic collections separately from spontaneous stroke."
+          ],
+          "details": [
+            [
+              "Deep haemorrhage",
+              "Sustained hypertension causes wall thickening, lipohyalinosis and focal weakening of penetrating arterioles. Small Charcot–Bouchard microaneurysms may rupture. A putaminal clot extending into internal capsule causes contralateral weakness."
+            ],
+            [
+              "Lobar haemorrhage",
+              "Cerebral amyloid angiopathy deposits amyloid-β in cortical and leptomeningeal vessel walls. Smooth muscle loss and fragility predispose to recurrent lobar bleeding. Congo red reveals apple-green birefringence under polarised light."
+            ],
+            [
+              "Haematoma evolution",
+              "Fresh clot dissects and compresses adjacent tissue. Macrophages digest erythrocytes and accumulate haemosiderin. A chronic lesion may leave a slit-like rust-stained cavity bounded by reactive astrocytes."
+            ],
+            [
+              "Compartment clues",
+              "An epidural collection lies between skull and dura and usually respects suture lines. A subdural collection spreads along the hemisphere but is limited by dural reflections. Subarachnoid blood instead outlines sulci and cisterns."
+            ]
           ]
         },
         {
@@ -1635,6 +2989,24 @@
             "A saccular outpouching usually arises at a cerebral arterial branch point around the circle of Willis, commonly near the anterior communicating artery. Smoking, hypertension and inherited susceptibility including polycystic kidney disease increase risk.",
             "The sac typically lacks a normal muscular media and internal elastic lamina. A thin fibrous wall is vulnerable to rupture under arterial pressure.",
             "Rupture produces subarachnoid haemorrhage with sudden maximal headache, meningism or collapse. Major complications are rebleeding, delayed ischaemia from vasospasm and hydrocephalus from impaired CSF resorption."
+          ],
+          "details": [
+            [
+              "Typical sites",
+              "Anterior communicating artery junction, middle cerebral artery bifurcation and internal carotid–posterior communicating artery junction are classic sites. A posterior communicating artery region aneurysm can compress the third nerve, producing ptosis and pupillary dilatation."
+            ],
+            [
+              "Gross and microscopic drawing",
+              "Label the parent artery, branch point, narrow neck and rounded dome. The attenuated wall consists mainly of intima and adventitial collagen. Rupture often occurs at the thin dome and fills basal cisterns with blood."
+            ],
+            [
+              "Clinical chronology",
+              "A small leak may precede major rupture as a sentinel headache. A large bleed abruptly raises intracranial pressure and can transiently arrest cerebral perfusion. Blood irritating the meninges produces neck stiffness and photophobia."
+            ],
+            [
+              "Delayed consequences",
+              "Rebleeding is an early danger. Over subsequent days arterial narrowing and microvascular dysfunction can produce delayed cerebral ischaemia. Later organisation of subarachnoid blood can scar arachnoid granulations, causing communicating hydrocephalus."
+            ]
           ]
         }
       ],
@@ -1656,6 +3028,24 @@
             "Clinical autopsy correlates history with external, internal and microscopic findings to clarify cause of death, complications and missed disease. Medicolegal autopsy addresses legal questions including manner of death.",
             "Incisional biopsy samples a lesion. Excisional biopsy removes it. A resection report documents site, size, type, grade, local invasion, margins and regional nodes where applicable.",
             "Gross examination guides representative histology. Frozen section can answer an urgent intraoperative question but has sampling and freezing artefacts. Permanent sections provide finer detail."
+          ],
+          "details": [
+            [
+              "Death certification",
+              "Separate the immediate cause from the disease that initiated the fatal sequence. For example, fatal haemopericardium can follow ventricular rupture after myocardial infarction due to coronary atherosclerosis. Record significant unrelated contributors separately."
+            ],
+            [
+              "Sampling distinction",
+              "A small biopsy can establish tumour type but may omit the deepest invasive front. A resection allows assessment of relationships to adjacent structures, true margins and lymph nodes. Orientation and accurate site information are essential to interpretation."
+            ],
+            [
+              "Margin interpretation",
+              "Tumour at an inked surgical margin raises concern for residual disease. A negative margin refers to examined tissue. Tumour type and anatomical site influence the significance of measured clearance. Fragmentation and thermal injury can limit interpretation."
+            ],
+            [
+              "Intraoperative limitations",
+              "Frozen section can assess a selected margin or establish whether representative abnormal tissue is present. Subtle nuclear detail, fatty tissue and lesions requiring extensive sampling can be difficult. Deferral to permanent sections can prevent a misleading final classification."
+            ]
           ]
         },
         {
@@ -1664,6 +3054,24 @@
             "Haematoxylin highlights nuclei blue-purple and eosin stains cytoplasm and matrix pink. PAS highlights glycogen and basement membranes, Congo red reveals apple-green birefringence of amyloid under polarised light and Prussian blue shows iron.",
             "Immunohistochemistry uses labelled antibody detection to localise proteins in tissue. Cytokeratins support epithelial differentiation and CD45 supports haematolymphoid origin. Interpret panels with controls and morphology.",
             "Electron microscopy resolves ultrastructure such as podocyte foot process effacement or glomerular deposits. It samples a small area and requires specialised facilities."
+          ],
+          "details": [
+            [
+              "Stain selection",
+              "PAS-positive material disappearing after diastase supports glycogen. Alcian blue highlights acidic mucins. Masson trichrome distinguishes collagen deposition from surrounding muscle and is useful in assessing fibrosis. A stain must answer a morphological question."
+            ],
+            [
+              "Lineage panels",
+              "In an undifferentiated mass, epithelial markers, CD45 and melanocytic markers such as SOX10 can narrow the differential. Overlap between lineages means a single positive marker rarely determines the primary site."
+            ],
+            [
+              "Staining pattern",
+              "A nuclear oestrogen receptor signal and membranous HER2 signal have different interpretations in breast carcinoma. Expected cellular localisation, proportion, intensity and appropriate positive and negative controls help distinguish true expression from artefact."
+            ],
+            [
+              "Renal example",
+              "Light microscopy identifies the pattern of injury, immunofluorescence identifies deposited immunoglobulins and complement, and electron microscopy locates deposits relative to the glomerular basement membrane. Subepithelial deposits and isolated foot process effacement indicate different processes."
+            ]
           ]
         },
         {
@@ -1672,6 +3080,24 @@
             "Exfoliative cytology evaluates shed or brushed cells, as in cervical screening or urine. Assess nuclear enlargement, contour, chromatin and background.",
             "Fine-needle aspiration cytology (FNAC) samples cells from masses such as thyroid nodules or enlarged lymph nodes. It is rapid and minimally invasive but may miss focal disease.",
             "Neither reliably preserves the full tissue architecture. Distinguishing follicular thyroid adenoma from carcinoma requires assessment of capsular or vascular invasion in tissue."
+          ],
+          "details": [
+            [
+              "Adequacy",
+              "A sample containing only blood or necrotic debris may be nondiagnostic even when malignant cells are absent. Cystic change and tumour heterogeneity can produce false reassurance. Clinical, imaging and cytological findings should agree."
+            ],
+            [
+              "Malignant features",
+              "Look for loss of cohesion, irregular nuclear membranes, coarse chromatin, prominent nucleoli and atypical mitoses in an appropriate background. Inflammation and repair can enlarge nuclei and produce nucleoli, making a combination of features more useful than size alone."
+            ],
+            [
+              "Examples",
+              "Cervical squamous lesions may show increased nuclear-to-cytoplasmic ratio and irregular hyperchromatic nuclei. Papillary thyroid carcinoma often shows powdery chromatin, nuclear grooves, intranuclear pseudoinclusions and papillary groups."
+            ],
+            [
+              "Architecture",
+              "A core biopsy preserves relationships between cells and stroma, helping demonstrate invasion or lymph node architecture. Cytology cell blocks can support ancillary immunostains, but architectural questions may still require tissue biopsy."
+            ]
           ]
         },
         {
@@ -1680,6 +3106,24 @@
             "Karyotyping displays chromosome number and large structural changes in dividing cells. It can demonstrate trisomy 21 but misses small sequence changes.",
             "Polymerase chain reaction amplifies a selected nucleic acid target for a defined question, e.g. a known mutation. A negative targeted result cannot exclude unrelated variants.",
             "In situ hybridisation localises complementary nucleic acid sequences within cells. Fluorescent probes (FISH) can show HER2 amplification or gene rearrangements while retaining cellular context."
+          ],
+          "details": [
+            [
+              "Scale of detection",
+              "Karyotyping surveys the genome for visible aneuploidy and major structural rearrangements including balanced translocations. A chromosomal microarray detects smaller gains or losses but may miss a balanced rearrangement that changes no copy number."
+            ],
+            [
+              "Clinical example",
+              "In suspected trisomy 21, a karyotype distinguishes an extra free chromosome from a Robertsonian translocation. Detecting extra chromosome 21 material alone may leave the structural mechanism and family recurrence implications unresolved."
+            ],
+            [
+              "FISH patterns",
+              "A fusion probe can show juxtaposition of two gene regions. A break-apart probe shows separation around one locus and may leave the partner unidentified. Amplification testing assesses extra gene copies in individual nuclei."
+            ],
+            [
+              "Interpretive limits",
+              "PCR-based tests can detect defined sequence variants or fusion transcripts with high sensitivity. A positive result needs clinical context, while low tumour content, poor nucleic acid quality or a variant outside the target can explain a negative result."
+            ]
           ]
         }
       ]

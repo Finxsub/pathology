@@ -88,3 +88,20 @@ for topic in path:
         history,feature,question=prompt.splitlines()
         assert history and feature and question.endswith('?') and answer
 print(f'{extra_locations} additional locations, {sum(len(t["cases"]) for t in path)} three-part diagnosis cases')
+
+visuals,figures=read('visuals'),read('figures')
+assert set(visuals)=={f"{c['id']}/{i+1}" for c in chapters for i in range(len(c['notes']))}
+for c in chapters:
+    for n in c['notes']:
+        assert len(n['details'])>=4 and all(label and body for label,body in n['details'])
+used=set()
+for key,v in visuals.items():
+    used.update(v['images'])
+    assert len(v['flow'])>=3 and len(v['table'])>=3
+    assert all(len(row)==len(v['table'][0]) for row in v['table']),key
+assert used-{m['id'] for m in extra}==set(figures)
+for f in figures.values():
+    assert f['licenseUrl'] and f['attribution'] and f['sourceUrl'] and f['label']
+    assert hashlib.sha256((site/f['src']).read_bytes()).hexdigest()==f['sha256']
+    with Image.open(site/f['src']) as im: im.load()
+print(len(visuals),'illustrated answer plans,',len(figures),'new verified figure files')

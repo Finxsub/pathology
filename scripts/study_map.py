@@ -22,10 +22,10 @@ def node(key,label,src,group,typ='document'):
     g.add_node(key,label=label,file_type=typ,source_file=src,source_location='',
                community=cid,community_name=group)
 
-def connect(a,b,relation):
+def connect(a,b,relation,source=None):
     assert a in g and b in g,(a,b)
     g.add_edge(a,b,relation=relation,confidence='EXTRACTED',confidence_score=1,
-               source_file=g.nodes[b]['source_file'],weight=1)
+               source_file=source or g.nodes[b]['source_file'],weight=1)
 
 def load(name):
     return json.loads(Path('site/data',name+'.json').read_text())
@@ -34,6 +34,7 @@ catalog=json.loads(Path('sources/catalog.json').read_text())
 media=load('media')
 extras=load('extra')
 pins=load('pins')
+regions=load('regions')
 courses=load('pathology')+[
     dict(id='m'+str(n),title=title,group=group,pages=[n])
     for n,title,group,*_ in load('microbiology')]
@@ -68,10 +69,20 @@ for ref,points in pins.items():
         node(key,f'{name} · {key}','site/data/'+('extra' if ref.startswith('x') else 'pins')+'.json',
              g.nodes[ref]['community_name'])
         connect(ref,key,'landmark')
+        # The viewer counts the original pin as example 1. Additional
+        # examples are indexed by the zero-based position of that pin.
+        for n,(x,y,r) in enumerate(regions.get(ref,{}).get(str(k-1),[]),2):
+            example=f'{key}:example:{n}'
+            node(example,f'{name} · {ref} · example {n} ({x}%, {y}%)',
+                 'site/data/regions.json',g.nodes[ref]['community_name'])
+            connect(key,example,'additional_region')
 
 # Keep historical papers, forecasts and mock questions distinct even when
 # their wording overlaps. Join practical slides only by the supplied IDs.
 theory=load('theory')
+visuals=load('visuals')
+for identifier,figure in load('figures').items():
+    node('figure:'+identifier,figure['label'],'site/'+figure['src'],'Theory figures','image')
 source='site/data/theory.json'
 node('theory','Pathology theory',source,'Pathology theory')
 connect('site_app_load','theory','loads')
@@ -92,6 +103,16 @@ for chapter in theory['chapters']:
         ref=f'{key}:note:{i}'
         node(ref,note['title'],source,section)
         connect(key,ref,'answer_outline')
+        visual_id=f"{chapter['id']}/{i}"
+        visual=visuals[visual_id]
+        for kind in ('flow','table'):
+            if visual.get(kind):
+                aid=f'{kind}:{visual_id}'
+                node(aid,f"{kind.title()} · {note['title']}",'site/data/visuals.json',section)
+                connect(ref,aid,kind)
+        for image in visual['images']:
+            target=image if image.startswith('x') else 'figure:'+image
+            connect(ref,target,'illustrated_by','site/data/visuals.json')
     for q in chapter['questions']:
         paper=f"{q['kind']} · {q['paper']}"
         if paper not in g:

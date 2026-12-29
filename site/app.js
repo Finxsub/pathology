@@ -47,7 +47,7 @@ const pairKey = a => a.map(t=>t.id).sort().join(',');
 const practice = (arr,mode='spotter') => 'spotter/'+mode+'/'+arr.map(t=>t.id).join(',');
 const aliases={p14:'SCC',p21:'BCC rodent ulcer',p11:'BPH',p20:'GCT osteoclastoma',p23:'GBM glioblastoma multiforme',p17:'fibroid',p25:'neurilemmoma',p26:'RB',m26:'TSI',m27:'AST'};
 async function load() {
-  const keys=['icons','pathology','microbiology','pins','media','extra','regions','theory'];
+  const keys=['icons','pathology','microbiology','pins','media','extra','regions','figures','visuals','theory'];
   const data=await Promise.all(keys.map(async key=>{
     if(window.bundle) return window.bundle.data[key];
     const r=await fetch('data/'+key+'.json');
@@ -55,7 +55,9 @@ async function load() {
     return r.json();
   }));
   const [symbols,path,micro,pins,media,extra,regions]=data;
-  theory=data.at(-1);
+  const [figures,visuals,book]=data.slice(7);
+  theory={...book,figures,visuals};
+  for(const m of extra)theory.figures[m.id]=m;
   document.documentElement.style.setProperty('--strength',(personal.opacity||62)/100);
   icons=symbols;
   const lab=micro.map(([n,title,group,clue,detail,differential])=>({
