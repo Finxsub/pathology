@@ -3,8 +3,8 @@
   'use strict';
   const modes = {
     spotter: ['scan-eye', 'Image spotter', 'Identify an unlabeled slide'],
-    locate: ['crosshair', 'Find a feature', 'Tap the correct landmark'],
-    cases: ['book-open-text', 'Diagnosis cases', 'Read a vignette and diagnose'],
+    locate: ['crosshair', 'Find a feature', 'Mark a feature on the specimen'],
+    cases: ['book-open-text', 'Diagnosis cases', 'Recall a diagnosis or show choices'],
     viva: ['messages-square', 'Viva cards', 'Recall, reveal and self-assess']
   };
   const esc = x => String(x ?? '').replace(/[&<>"']/g, c =>
@@ -22,7 +22,6 @@
     clearInterval(timer);
     run = null;
     if (root?.onclick === click) root.onclick = null;
-    root?.querySelector('.q-view')?.close();
   }
   function open(selected, mode='spotter') {
     stop();
@@ -110,6 +109,31 @@
     return cards.slice(0,cfg.size);
   }
   function distractors(topic) {
+    if (cfg.mode === 'cases') {
+      // A narrow slide set should not give away the answer by limiting the alternatives.
+      const alternatives = {
+        p3:['Coagulative necrosis','Liquefactive necrosis','Fat necrosis'],
+        p4:['Haemosiderin','Lipofuscin','Bilirubin'],
+        p5:['Cystic degeneration','Red degeneration','Dystrophic calcification'],
+        p6:['Periappendicitis','Meckel diverticulitis','Crohn disease'],
+        p8:['Acute cholecystitis','Gallbladder adenocarcinoma','Biliary dyskinesia'],
+        p10:['Acute suppurative inflammation','Fibrinous inflammation','Granulation tissue'],
+        p11:['Prostatic adenocarcinoma','Chronic prostatitis','Prostatic abscess'],
+        p13:['Irritation fibroma','Squamous cell carcinoma','Pyogenic granuloma'],
+        p14:['Squamous carcinoma in situ','Basal cell carcinoma','Squamous cell papilloma'],
+        p15:['Epidermoid cyst','Neurofibroma','Angiolipoma'],
+        p17:['Adenomyosis','Leiomyosarcoma','Endometrial polyp'],
+        p19:['Schwannoma','Traumatic neuroma','Lipoma'],
+        p20:['Chondroblastoma','Aneurysmal bone cyst','Osteosarcoma'],
+        p21:['Squamous cell carcinoma','Melanoma','Sebaceous carcinoma'],
+        p22:['Oligodendroglioma','Glioblastoma','Ependymoma'],
+        p23:['Oligodendroglioma','Astrocytoma, IDH-mutant','Primary CNS lymphoma'],
+        p24:['Schwannoma','Solitary fibrous tumour','Dural metastasis'],
+        p25:['Neurofibroma','Perineurioma','Malignant peripheral nerve sheath tumour'],
+        p26:['Medulloepithelioma','Uveal melanoma','Choroidal haemangioma']
+      };
+      if (alternatives[topic.id]) return study.shuffle([topic,...alternatives[topic.id].map(title=>({title}))]);
+    }
     // A field may show both a tissue change and its underlying lesion.
     const overlap = {p5:'p17', p17:'p5', p3:'p10', p10:'p3'};
     const allowed = t => eligible(t) && t.subject === topic.subject &&
@@ -124,11 +148,63 @@
     run = {cards, index:0, missed:[]};
     next();
   }
+  function answerOptions() {
+    return run.choices.map((t,i) => btn('pick:'+i,`<b>${'ABCD'[i]}</b>${esc(t.title)}<span></span>`,
+      'q-option','aria-pressed="false"')).join('');
+  }
+  const checkButton = () => btn('check','Check answer '+arrow(),'btn primary','disabled');
+  function showChoices() {
+    run.recall = false;
+    root.querySelector('.q-options').innerHTML = answerOptions();
+    root.querySelector('.q-foot').innerHTML = checkButton();
+    root.querySelector('.q-option').focus();
+  }
+  function casePrompt(text) {
+    const [history,finding,question] = text.split('\n');
+    return `<div class="q-case">
+      <p>${esc(history)}</p>
+      <p class="q-finding">${esc(finding)}</p>
+      <h1>${esc(question)}</h1></div>`;
+  }
+  function regions(img,i) {
+    const [x,y] = img.pins[i];
+    return [[x,y,img.radii?.[i]||4],...(img.regions?.[i]||[])];
+  }
+  function ringStyle(img,[x,y,r]) {
+    return `left:${x}%;top:${y}%;width:${2*r*Math.min(1,img.height/img.width)}%`;
+  }
+  function markLocation(x,y) {
+    if (!run || run.revealed) return;
+    choose(-1);
+    run.point = [x,y];
+    const img = run.cards[run.index].entry.img;
+    root.querySelector('.q-locate .canvas').insertAdjacentHTML('beforeend',
+      `<i class="q-ring q-picked" style="${ringStyle(img,[x,y,2])}"></i>`);
+  }
+  function hit(entry) {
+    if (!run.point) return run.chosen===entry.index;
+    const {img,index}=entry;
+    const [x,y]=run.point;
+    // Both axes use percentages of the full image, but radii use its shorter side.
+    return regions(img,index).some(([cx,cy,r]) =>
+      Math.hypot((cx-x)*img.width,(cy-y)*img.height) <= r*Math.min(img.width,img.height));
+  }
+  function expand() {
+    const locate = cfg.mode==='locate';
+    const {entry} = run.cards[run.index];
+    const src = study.mediaUrl(locate ? entry.img.src : entry.src);
+    const select = locate && !run.revealed;
+    openViewer({src, title:select ? entry.pin[2] : 'Unlabelled specimen',
+      caption:select ? 'Tap to select · Pinch to zoom · Drag to pan' : '',
+      onPick:select ? markLocation : undefined});
+  }
   function next() {
     const card = run.cards[run.index];
     run.chosen = -1;
     run.revealed = false;
     run.graded = false;
+    run.point = null;
+    run.recall = cfg.mode === 'cases';
     const locate=cfg.mode === 'locate';
     run.choices = cfg.mode === 'viva' || locate ? [] : distractors(card.topic);
     const num = run.index + 1;
@@ -137,17 +213,14 @@
     const src = image ? esc(study.mediaUrl(card.entry.src)) : '';
     const field=locate?card.entry.img:null;
     const visual = locate ? `
-      <div class="photo q-locate"><div class="canvas" style="--ratio:${field.width/field.height}">
+      <div class="q-field"><div class="photo q-locate"><div class="canvas" style="--ratio:${field.width/field.height}">
         <img src="${esc(study.mediaUrl(field.src))}" alt="Specimen with numbered landmarks">
-        ${field.pins.map((_,i)=>btn('pick:'+i, i+1, 'pin', `aria-pressed="false" aria-label="Point ${i+1}" style="left:${field.pins[i][0]}%;top:${field.pins[i][1]}%"`)).join('')}
-      </div></div>` : image ? `
+        ${field.pins.map((_,i)=>btn('pick:'+i, `<span>${i+1}</span>`, 'pin q-ring', `aria-pressed="false" aria-label="Point ${i+1}" style="${ringStyle(field,regions(field,i)[0])}"`)).join('')}
+      </div></div>
+      ${btn('expand',icon('maximize',17)+' Enlarge specimen','btn')}</div>` : image ? `
       <button type="button" data-q="expand" class="q-image" aria-label="Enlarge specimen">
-        <img alt="Unlabeled specimen" src="${src}"><span>${icon('maximize',18)}</span></button>
-      <dialog class="q-view" aria-label="Full specimen"><div>
-        <img alt="Enlarged specimen" src="${src}">
-        ${btn('close',icon('x',21),'q-dismiss','aria-label="Close enlarged view"')}
-      </div></dialog>` : '';
-    const prompt = locate ? 'Which point marks '+esc(card.entry.pin[2])+'?' : image ? 'What do you see in this field?' : esc(card.entry[0]);
+        <img alt="Unlabeled specimen" src="${src}"><span>${icon('maximize',18)}</span></button>` : '';
+    const prompt = locate ? 'Find '+esc(card.entry.pin[2]) : image ? 'What do you see in this field?' : esc(card.entry[0]);
     const prefix = cfg.mode === 'viva' ? `<span class="q-kicker">${esc(card.topic.title)}</span>` : '';
     render(`<div class="q-line">${btn('setup',icon('x',18)+' End session','q-exit')}
       <span>${modes[cfg.mode][1]}</span>
@@ -155,12 +228,13 @@
       ${num} <span>/ ${len}</span></span></div>
       <div class="q-track"><div style="width:${num/len*100}%"></div></div>
       <div class="q-stage">${visual}<div class="q-answers">
-      ${prefix}<h1>${prompt}</h1>${locate?`<div class="q-wrap">${field.pins.map((_,i)=>btn("pick:"+i,"Point "+(i+1),"q-chip", 'aria-pressed="false"')).join('')}</div>`:''}<div class="q-options">
-      ${run.choices.map((t,i) => btn('pick:'+i,`<b>${'ABCD'[i]}</b>${esc(t.title)}<span></span>`,
-        'q-option','aria-pressed="false"')).join('')}</div>
+      ${prefix}${run.recall ? casePrompt(card.entry[0]) : `<h1>${prompt}</h1>`}
+      ${locate?`<p class="q-hint">Tap the feature or choose a numbered point. Enlarge to pinch, zoom and pan.</p>
+        <div class="q-wrap">${field.pins.map((_,i)=>btn("pick:"+i,"Point "+(i+1),"q-chip", 'aria-pressed="false"')).join('')}</div>`:''}
+      <div class="q-options">${run.recall ? '' : answerOptions()}</div>
       <div class="q-feedback" aria-live="polite"></div><div class="q-foot">
-        ${cfg.mode === 'viva' ? btn('check','Reveal answer '+icon('eye'),'btn primary') :
-          btn('check','Check answer '+arrow(),'btn primary','disabled')}
+        ${run.recall ? btn('choices','Show choices','btn') : ''}
+        ${run.recall || cfg.mode === 'viva' ? btn('check','Reveal answer '+icon('eye'),'btn primary') : checkButton()}
       </div></div></div>`, image || locate ? 'q-play' : 'q-play q-narrow');
     if (cfg.seconds) {
       const deadline = Date.now() + cfg.seconds * 1000;
@@ -177,7 +251,11 @@
   function choose(i) {
     if (run.revealed) return;
     run.chosen = i;
-    if(cfg.mode==='locate') root.querySelectorAll('[data-q^="pick:"]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.q==='pick:'+i));
+    if(cfg.mode==='locate') {
+      root.querySelector('.q-picked')?.remove();
+      run.point=null;
+      root.querySelectorAll('[data-q^="pick:"]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.q==='pick:'+i));
+    }
     root.querySelectorAll('.q-option').forEach((b,n) => {
       b.setAttribute('aria-pressed', String(i === n));
       b.lastElementChild.innerHTML = i === n ? icon('circle-dot',18) : '';
@@ -198,17 +276,22 @@
     if (run.revealed) return;
     run.revealed = true;
     clearInterval(timer);
-    root.querySelector('.q-view')?.close();
+    document.querySelector('#modal.zoom[open]')?.close();
     const {topic,entry} = run.cards[run.index];
     const viva = cfg.mode === 'viva';
-    const selfGrade = viva && !expired;
+    const selfGrade = (viva || run.recall) && !expired;
     const locate=cfg.mode==='locate';
-    const right = !expired && (locate ? run.chosen===entry.index : run.choices[run.chosen] === topic);
-    if(locate)root.querySelectorAll('[data-q^="pick:"]').forEach(el=>{
-      el.disabled=true;
-      el.classList.toggle('q-correct', el.dataset.q==='pick:'+entry.index);
-      el.classList.toggle('q-wrong', !right && el.dataset.q==='pick:'+run.chosen);
-    });
+    const right = !expired && (locate ? hit(entry) : run.choices[run.chosen] === topic);
+    if(locate){
+      root.querySelectorAll('[data-q^="pick:"]').forEach(el=>{
+        el.disabled=true;
+        el.classList.toggle('q-correct', el.dataset.q==='pick:'+entry.index);
+        el.classList.toggle('q-wrong', run.chosen!==entry.index && el.dataset.q==='pick:'+run.chosen);
+      });
+      root.querySelector('.q-picked')?.classList.add(right ? 'q-correct':'q-wrong');
+      root.querySelector('.q-locate .canvas').insertAdjacentHTML('beforeend',
+        regions(entry.img,entry.index).slice(1).map(p=>`<i class="q-ring q-correct" style="${ringStyle(entry.img,p)}"></i>`).join(''));
+    }
     if (!selfGrade) record(right);
     root.querySelectorAll('.q-option').forEach((b,n) => {
       b.disabled = true;
@@ -219,14 +302,15 @@
     });
     const msg = selfGrade ? 'Model answer' : expired ? 'Time up' : right ? 'Correct' : 'Review';
     const reason = locate ? 'Point '+(entry.index+1)+' · '+entry.pin[2]+'. '+entry.pin[3]+
-      (!right&&run.chosen>=0?' You selected '+entry.img.pins[run.chosen][2]+'.':'') : cfg.mode === 'spotter'
+      (entry.img.regions?.[entry.index]?.length?' Green rings show all accepted examples.':'')+
+      (run.chosen>=0&&run.chosen!==entry.index?' You selected '+entry.img.pins[run.chosen][2]+'.':'') : cfg.mode === 'spotter'
       ? [entry.context, entry.pins?.[0]?.[3] || topic.clues.join(' · ')].filter(Boolean).join(' — ')
       : entry[1];
     const feedback = root.querySelector('.q-feedback');
     feedback.innerHTML = `<div class="q-explain ${selfGrade || right ? '' : 'q-review'}" tabindex="-1">
       <strong>${msg}${viva ? '' : ' · '+esc(topic.title)}</strong>
       <p>${esc(reason)}</p>
-      ${!right && !viva && topic.differential ? `<p>${esc(topic.differential)}</p>` : ''}
+      ${!right && !viva && !run.recall && topic.differential ? `<p>${esc(topic.differential)}</p>` : ''}
       <a href="#slide/${esc(topic.id)}">Study slide ${icon('arrow-right',15)}</a>
       </div>`;
     root.querySelector('.q-foot').innerHTML = selfGrade ?
@@ -247,6 +331,10 @@
       ${wrong ? btn('repeat','Retry missed ('+wrong+') '+arrow(),'btn primary') : ''}</div>`, 'q-setup q-narrow');
   }
   function click(e) {
+    if (e.target.matches('.q-locate img')) {
+      const box=e.target.getBoundingClientRect();
+      return markLocation(100*(e.clientX-box.left)/box.width,100*(e.clientY-box.top)/box.height);
+    }
     const b = e.target.closest('[data-q]');
     if (!b || b.disabled) return;
     const [act,key,v] = b.dataset.q.split(':');
@@ -258,6 +346,7 @@
       case 'start': return start(deck());
       case 'setup': return setup();
       case 'pick': return choose(Number(key));
+      case 'choices': return showChoices();
       case 'check': return reveal();
       case 'know':
       case 'miss':
@@ -266,8 +355,7 @@
       case 'next': break;
       case 'restart': return start(study.shuffle(run.cards));
       case 'repeat': return start(study.shuffle(run.missed));
-      case 'expand': return root.querySelector('.q-view').showModal();
-      case 'close': return root.querySelector('.q-view').close();
+      case 'expand': return expand();
       default: return;
     }
     if (++run.index < run.cards.length) next();

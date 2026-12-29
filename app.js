@@ -47,15 +47,18 @@ const pairKey = a => a.map(t=>t.id).sort().join(',');
 const practice = (arr,mode='spotter') => 'spotter/'+mode+'/'+arr.map(t=>t.id).join(',');
 const aliases={p14:'SCC',p21:'BCC rodent ulcer',p11:'BPH',p20:'GCT osteoclastoma',p23:'GBM glioblastoma multiforme',p17:'fibroid',p25:'neurilemmoma',p26:'RB',m26:'TSI',m27:'AST'};
 async function load() {
-  const keys=['icons','pathology','microbiology','pins','media','extra','theory'];
+  const keys=['icons','pathology','microbiology','pins','media','extra','regions','figures','visuals','theory'];
   const data=await Promise.all(keys.map(async key=>{
     if(window.bundle) return window.bundle.data[key];
     const r=await fetch('data/'+key+'.json');
     if(!r.ok) throw Error(key);
     return r.json();
   }));
-  const [symbols,path,micro,pins,media,extra]=data;
-  theory=data.at(-1);
+  const [symbols,path,micro,pins,media,extra,regions]=data;
+  const [figures,visuals,book]=data.slice(7);
+  theory={...book,figures,visuals};
+  for(const m of extra)theory.figures[m.id]=m;
+  document.documentElement.style.setProperty('--strength',(personal.opacity||62)/100);
   icons=symbols;
   const lab=micro.map(([n,title,group,clue,detail,differential])=>({
     id:'m'+n,title,group,kind:'Microbiology',pages:[n],clues:[clue,detail],differential,micro:[clue,detail],gross:[],cases:[],viva:[]
@@ -70,6 +73,7 @@ async function load() {
     t.images=Object.entries(media).filter(([,m])=>keys.includes(m.page)).map(([id,m])=>({
       id,...m,pins:pins[id]||[],type:!isPath?'lab':m.page===t.id?'micro':'gross'
     })).concat(extra.filter(m=>m.topic===t.id).map(m=>({...m,external:true})));
+    for(const m of t.images)m.regions=regions[m.id]||{};
     t.query=[t.title,t.group,t.kind,t.subject,aliases[t.id]||'',...t.clues,...t.micro,...t.gross,t.differential,...t.images.flatMap(m=>m.pins.map(p=>p[2]))].join(' ').toLowerCase();
   }
   window.study={topics,icon,saveResult,stats:personal.stats,shuffle,mediaUrl};
@@ -93,7 +97,7 @@ function side(){
     return `<button class="folder" data-act="subject:${key}" aria-expanded="${open}">${key}${icon(open?'chevron-down':'chevron-right',16)}</button>`+
       (open?['',...items].map((v,j)=>`<button data-act="group:${j}" class="sub ${v===filter?'selected':''}">${icon(['layout-grid','layers-2','circle-dot','brain','microscope','target','dna'][j],17)}${v||'All topics'}</button>`).join(''):'');
   }).join('')}
-  ${window.bundle?'':'<a class="sub notes" href="notes.html#2" target="_blank">'+icon('pencil-line',17)+'College notes</a>'}
+  <a class="sub notes" href="#notes/2">${icon('pencil-line',17)}College notes</a>
   </aside>`;
 }
 function card(t) {
@@ -170,13 +174,13 @@ function typeName(m){
   if(m.type==='lab')return 'Practical';
   return m.type==='gross'?'Gross':'Microscopy';
 }
-function photo(m,slot,zoom=false) {
-  const pins=labels?m.pins.map(([x,y,label],i)=>`<button class="pin" style="left:${x}%;top:${y}%" data-act="pin:${slot}:${i}" aria-label="${escapeHtml(label)}" aria-pressed="false">${i+1}</button>`).join(''):'';
-  return `<div class="canvas" style="--ratio:${m.width/m.height}"><img src="${mediaUrl(m.src)}" width="${m.width}" height="${m.height}" alt="${escapeHtml(current[slot].title+' · '+typeName(m))}">${pins}</div>`;
+function photo(m,slot) {
+  const pins=labels?landmarks(m,slot):'';
+  return `<div class="canvas" style="--ratio:${m.width/m.height}"><img data-act="zoom:${slot}" src="${mediaUrl(m.src)}" width="${m.width}" height="${m.height}" alt="${escapeHtml(current[slot].title+' · '+typeName(m))}">${pins}</div>`;
 }
-function pinInfo(m,slot){
-  if(!labels||!m.pins.length)return '';
-  return `<div class="pin-info"><div class="pin-names">${m.pins.map((p,i)=>`<button data-act="pin:${slot}:${i}" aria-pressed="false"><b>${i+1}</b>${escapeHtml(p[2])}</button>`).join('')}</div><p class="explain" aria-live="polite" hidden></p></div>`;
+function pinInfo(m,slot,force=false){
+  if((!force&&!labels)||!m.pins.length)return '';
+  return `<div class="pin-info"><div class="pin-names">${m.pins.map((p,i)=>`<button data-act="pin:${slot}:${i}" aria-pressed="false"><b style="--ink:var(--mark${i%4})">${i+1}</b>${escapeHtml(p[2])}${m.regions[i]?.length?' ×'+(m.regions[i].length+1):''}</button>`).join('')}</div><p class="explain" aria-live="polite" hidden></p></div>`;
 }
 function pageControls(slot){
   const t=current[slot], n=indices[slot], m=t.images[n];
@@ -225,7 +229,7 @@ function renderStudy(){
     <div class="text-panels">${current.map(t=>studySection(t,!!b)).join('')}</div></div>`;
 }
 function showPin(slot,i){
-  const wrap=(modal.open?modal:app).querySelector('[data-slot="'+slot+'"]');
+  const wrap=app.querySelector('[data-slot="'+slot+'"]');
   if(!wrap)return;
   const m=current[slot].images[indices[slot]], p=m.pins[i];
   const line=wrap.querySelector('.explain');
@@ -234,22 +238,6 @@ function showPin(slot,i){
   line.hidden=selected;
   line.dataset.pin=selected?'':i;
   line.innerHTML='<strong>'+escapeHtml(p[2])+'.</strong> '+escapeHtml(p[3]);
-}
-function zoom(slot){
-  const t=current[slot], m=t.images[indices[slot]];
-  showDialog(`<div data-slot="${slot}" class="large">
-  <div class="dialogbar"><strong>${t.title}</strong>${small('scale:-1','zoom-out','Zoom out')}<span id="scale">100%</span>${small('scale:1','zoom-in','Zoom in')}${small('close','x','Close')}</div>
-  <div class="zoom-port"><div class="zoom-area">${photo(m,slot,true)}</div></div>
-  <div class="zoom-under">${pageControls(slot)}${pinInfo(m,slot)}</div></div>`,'zoom');
-}
-function scale(step){
-  const area=$('.zoom-area'), port=$('.zoom-port'),before=area.clientWidth;
-  const factor=Math.max(1,Math.min(5,before/port.clientWidth+step*.5));
-  const x=(port.scrollLeft+port.clientWidth/2)/area.clientWidth,y=(port.scrollTop+port.clientHeight/2)/area.clientHeight;
-  area.style.width=area.style.height=factor*100+'%';
-  port.scrollLeft=x*area.clientWidth-port.clientWidth/2;
-  port.scrollTop=y*area.clientHeight-port.clientHeight/2;
-  $('#scale').textContent=Math.round(factor*100)+'%';
 }
 function tab(key){
   activeTab=key;
@@ -283,7 +271,14 @@ function route(){
   navbar();
   app.className='wrap route-'+view;
   window.scrollTo(0,0);
-  if(view==='theory')renderTheory(arg,ids);
+  if(view==='notes'){
+    subject='Pathology';filter='';view='atlas';
+    app.className='wrap route-atlas';navbar();atlas();
+    openNotes(Math.max(1,Math.min(28,parseInt(arg,10)||1)));
+    modal.addEventListener('close',()=>{
+      if(location.hash.startsWith('#notes/'))history.replaceState(null,'','#atlas');
+    },{once:true});
+  }else if(view==='theory')renderTheory(arg,ids);
   else if(view==='compare'){
     const a=current[0]||find('p14'),b=current[1];
     current=[a,b&&b.subject===a.subject?b:related(a)];
@@ -321,21 +316,16 @@ document.addEventListener('click',e=>{
     case 'subject':selectSubject(arg);break;
     case 'group':filter=groups[subject][+arg-1]||'';atlas();break;
     case 'zoom':zoom(+arg);break;
-    case 'scale':scale(+arg);break;
     case 'labels':labels=!labels;renderStudy();break;
     case 'tab':tab(arg);break;
     case 'pin':showPin(+arg,+n);break;
     case 'step':stepPhoto(+arg,+n);break;
     case 'swap':location.hash='compare/'+current[1].id+','+current[0].id;break;
-    case 'notes':
-      showDialog(`<div class="dialogbar"><strong>College notes</strong>${small('close','x','Close')}</div><div class="original"><img src="${mediaUrl('media/pages/'+arg+'.webp')}" alt="Original annotated college practical"></div>`,'note-dialog');break;
+    case 'notes':openNotes(+arg.slice(1));break;
   }
 });
 document.addEventListener('keydown',e=>{
   if(e.key==='/'&&!modal.open&&!['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName)){e.preventDefault();search();}
-  if(modal.open&&modal.classList.contains('zoom')&&['ArrowLeft','ArrowRight'].includes(e.key)){
-    e.preventDefault();stepPhoto(+modal.firstChild.dataset.slot,e.key==='ArrowLeft'?-1:1);
-  }
 });
 window.addEventListener('hashchange',route);
 load().catch(e=>{console.error(e);app.innerHTML='<p class="empty">Could not open the study set. Check your connection and reload.</p>';});

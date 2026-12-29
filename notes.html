@@ -1,30 +1,9 @@
-<!DOCTYPE html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pathscope · Practical notes</title><style>
-@font-face{font-family:Inter;src:url(fonts/inter.woff2)}
-body{background:#101113;color:white;max-width:1180px;margin:0 auto;padding:20px;font:15px Inter,sans-serif}
-header,nav,a,button{display:flex;align-items:center;gap:12px}
-header,nav{justify-content:space-between;flex-wrap:wrap}
-a,button{color:#93eed0;text-decoration:none;background:none;border:0;font:inherit;cursor:pointer;padding:10px 0}
-article img{width:100%;display:block;margin:1rem auto}
-button:disabled{opacity:.35}span{color:#a9abb2}
-@media(max-width:600px){article img{min-width:750px}article{overflow:auto}}
-</style>
-<header><a href="./"><img src="logo.svg" width="36" alt="">Pathscope</a> M1 · Pathology</header>
-<article><img id="photo" alt="Annotated pathology lecture page"></article>
-<nav><button id="prev">← Previous</button><span id="count"></span><button id="next">Next →</button></nav>
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pathscope · Practical notes</title>
+<a href="./#notes/1">Open the annotated pages in Pathscope</a>
 <script>
-let n = Math.min(28,Math.max(1,parseInt(location.hash.slice(1))||1))
-function showPage(change){
- n=Math.max(1,Math.min(28,n+change))
- document.querySelector('#photo').src='media/pages/p'+n+'.webp'
- document.querySelector('#count').textContent=n+' / 28'
- document.querySelector('#prev').disabled=n===1
- document.querySelector('#next').disabled=n===28
- history.replaceState(null,'','#'+n)
-}
-document.querySelector('#prev').onclick=()=>showPage(-1)
-document.querySelector('#next').onclick=()=>showPage(1)
-document.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key))showPage(e.key==='ArrowLeft'?-1:1)}
-showPage(0)
+const page = Math.max(1,Math.min(28,parseInt(location.hash.slice(1),10)||1));
+location.replace('./#notes/'+page);
 </script></html>
