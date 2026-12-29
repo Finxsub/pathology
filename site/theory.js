@@ -16,6 +16,14 @@ function theoryResults(words) {
   }).join('');
 }
 
+function topicLinks(q){
+  return '<div class="question-links">'+q.targets.map(key=>{
+    const [id,i]=key.split('/');
+    const note=theory.chapters.find(c=>c.id===id).notes[i-1];
+    return `<a href="#theory/${key}">${escapeHtml(note.title.split(' • ')[0])} →</a>`;
+  }).join('')+'</div>';
+}
+
 function renderTheory(id,part){
   const {chapters,mocks}=theory;
   const chapter=chapters.find(c=>c.id===id);
@@ -33,7 +41,7 @@ function renderTheory(id,part){
       filters(choices,'mock/'+(index+1))+`<section class="t-paper">
       <h2>Set ${index+1} · 20 marks</h2><p>Generated practice. Write two 4-mark answers and four 3-mark short notes before checking the chapters.</p>
       ${mocks[index].map(q=>`<article><small>Q${q.number} · ${q.marks} marks</small><p>${escapeHtml(q.prompt)}</p>
-        <a href="#theory/${q.chapter}">Review notes →</a></article>`).join('')}</section>`+footer;
+        ${topicLinks(q)}</article>`).join('')}</section>`+footer;
     return;
   }
   if(!chapter){
@@ -58,7 +66,8 @@ function renderTheory(id,part){
   app.classList.toggle('immersive',readingMode);
   const index=c.notes[Number(part)-1]?Number(part)-1:0;
   const note=c.notes[index];
-  const visual=theory.visuals[c.id+'/'+(index+1)];
+  const key=c.id+'/'+(index+1);
+  const visual=theory.visuals[key],references=theory.references[key];
   const routeFor=i=>'#theory/'+c.id+'/'+(i+1);
   const pager=(i,side)=>c.notes[i]?
     `<a class="tiny" href="${routeFor(i)}" aria-label="${side==='left'?'Previous':'Next'} topic">${icon('chevron-'+side)}</a>`:'';
@@ -101,7 +110,7 @@ function renderTheory(id,part){
           </div>
         </div>
       </div>
-      ${visual.images.length?`<section class="illustrations">${visual.images.map((id,i)=>figureMarkup(id,c.id+'/'+(index+1),i)).join('')}</section>`:''}
+      ${references.length?`<section class="illustrations">${references.map((id,i)=>figureMarkup(id,key,i)).join('')}</section>`:''}
       <h2>In depth</h2>
       <section class="deeper">${note.details.map(([label,body])=>
         `<div><h3>${escapeHtml(label)}</h3><p>${escapeHtml(body)}</p></div>`).join('')}</section>
@@ -112,7 +121,7 @@ function renderTheory(id,part){
       <label class="t-done"><input type="checkbox" ${reviewed(c)?'checked':''}> Mark chapter reviewed</label>
       <a href="${nextLink}">Next · ${escapeHtml(nextTitle)}${icon('arrow-right')}</a>
     </div>`+footer;
-  bindDraft(c.id+"/"+(index+1));
+  bindDraft(key);
   $('.t-done input').onchange=e=>{
     const done=new Set(personal.reviewed);
     if(e.target.checked)done.add(c.id);
@@ -150,7 +159,7 @@ function figureMarkup(id,key,i){
   const credit=m.attribution?`<details><summary>Image credit ${icon('chevron-down',14)}</summary>
     <p>${escapeHtml(m.attribution)} ${external(m.sourceUrl,'Original')} · ${external(m.licenseUrl,m.license)} · ${external(m.original,'File')}</p></details>`:
     external(mediaUrl('media/extra/credits.html')+'#'+id,'Image credit');
-  const context=key==='meningitis/2'?'Comparison from lung tissue · ':key==='eye-ent/3'?'Compare with the retinal tumour · ':'';
+  const context=key==='eye-ent/3'?'Compare with the retinal tumour · ':'';
   return `<figure><button data-figure="${id}" aria-label="Enlarge ${escapeHtml(label)}">
     <img src="${mediaUrl(m.src)}" alt="${escapeHtml(label)}" loading="lazy">${icon('maximize',16)}</button>
     <figcaption><b>Fig. ${i+1}</b> ${context}${escapeHtml(label)}</figcaption>${credit}</figure>`;
@@ -162,14 +171,15 @@ function questionDrawer(c,practice){
     const rows=c.questions.filter(q=>q.kind===kind);
     return rows.length?`<h3>${kind} · ${rows.length}</h3>`+rows.map(q=>
       `<article><small>${kind==='Internal'?'Batch ':''}${q.paper} · Q${q.number} · ${q.marks} marks</small>
-      <p>${escapeHtml(q.prompt)}</p><small>${q.id} · PDF p. ${q.page}</small></article>`).join(''):'';
+      <p>${escapeHtml(q.prompt)}</p><small>${q.id} · PDF p. ${q.page}</small>${topicLinks(q)}</article>`).join(''):'';
   }).join('');
   const exercises=`${f?`<article><small>Generated forecast · ${f.id} · ${f.marks}</small><p>${escapeHtml(f.prompt)}</p>
-      <details><summary>Reveal answer plan ${icon('chevron-down')}</summary><p>${escapeHtml(f.outline)}</p></details></article>`:''}
+      ${topicLinks(f)}</article>`:''}
     <h3>Mock papers · 20 marks each</h3>${theory.mocks.map((_,i)=>link('theory/mock/'+(i+1),'pencil-line','Set '+(i+1))).join('')}
     ${c.slides.some(id=>find(id).graded)?'<h3>Practical revision</h3>'+link('spotter/cases/'+c.slides.join(','),'target','Diagnosis cases'):''}`;
   showDialog(`<div class="dialogbar"><strong>${practice?'Practice':'Past questions'}</strong>${small('close','x','Close')}</div>
     <div class="drawer-pages"><h2>${escapeHtml(c.title)}</h2>${practice?exercises:past}</div>`,'question-drawer');
+  for(const a of modal.querySelectorAll('.question-links a'))a.onclick=()=>modal.close();
   let start;
   modal.ontouchstart=e=>{start=e.touches[0];};
   modal.ontouchend=e=>{

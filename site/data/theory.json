@@ -14,7 +14,11 @@
           "number": "12",
           "marks": "4",
           "topic": "Shock",
-          "prompt": "Define shock and explain the pathogenesis of septic shock. (1+3)"
+          "prompt": "Define shock and explain the pathogenesis of septic shock. (1+3)",
+          "targets": [
+            "shock/1",
+            "shock/2"
+          ]
         },
         {
           "kind": "Board",
@@ -24,7 +28,11 @@
           "number": "12",
           "marks": "4",
           "topic": "Shock",
-          "prompt": "Define shock and explain the pathogenesis of septic shock. (1+3)"
+          "prompt": "Define shock and explain the pathogenesis of septic shock. (1+3)",
+          "targets": [
+            "shock/1",
+            "shock/2"
+          ]
         },
         {
           "kind": "Board",
@@ -34,7 +42,10 @@
           "number": "11",
           "marks": "4",
           "topic": "Embolism",
-          "prompt": "Describe the pathophysiology of fat embolism."
+          "prompt": "Describe the pathophysiology of fat embolism.",
+          "targets": [
+            "shock/5"
+          ]
         },
         {
           "kind": "Board",
@@ -44,7 +55,10 @@
           "number": "14",
           "marks": "4",
           "topic": "Infarction",
-          "prompt": "Define infarct and describe the morphology of different types of infarcts. (1+3)"
+          "prompt": "Define infarct and describe the morphology of different types of infarcts. (1+3)",
+          "targets": [
+            "shock/6"
+          ]
         },
         {
           "kind": "Board",
@@ -54,7 +68,10 @@
           "number": "13",
           "marks": "4",
           "topic": "Embolism",
-          "prompt": "Define embolus and describe the types of emboli. (1+3)"
+          "prompt": "Define embolus and describe the types of emboli. (1+3)",
+          "targets": [
+            "shock/5"
+          ]
         },
         {
           "kind": "Internal",
@@ -64,7 +81,10 @@
           "number": "9",
           "marks": "2",
           "topic": "Thrombosis",
-          "prompt": "Describe the morphology and fate of a thrombus."
+          "prompt": "Describe the morphology and fate of a thrombus.",
+          "targets": [
+            "shock/4"
+          ]
         },
         {
           "kind": "Internal",
@@ -74,7 +94,10 @@
           "number": "9",
           "marks": "3",
           "topic": "Shock",
-          "prompt": "Describe the pathophysiology of septic shock."
+          "prompt": "Describe the pathophysiology of septic shock.",
+          "targets": [
+            "shock/2"
+          ]
         }
       ],
       "notes": [
@@ -244,7 +267,11 @@
         "id": "D01",
         "marks": "1+3 = 4 marks",
         "prompt": "Define shock and explain the pathogenesis of septic shock.",
-        "outline": "Trace inflammatory activation, vasodilatation, capillary leak, endothelial dysfunction, microthrombi and impaired tissue perfusion."
+        "outline": "Trace inflammatory activation, vasodilatation, capillary leak, endothelial dysfunction, microthrombi and impaired tissue perfusion.",
+        "targets": [
+          "shock/1",
+          "shock/2"
+        ]
       }
     },
     {
@@ -261,7 +288,10 @@
           "number": "13",
           "marks": "4",
           "topic": "Immunopathology",
-          "prompt": "Explain the pathogenesis of autoimmune disease with examples."
+          "prompt": "Explain the pathogenesis of autoimmune disease with examples.",
+          "targets": [
+            "immunity/4"
+          ]
         },
         {
           "kind": "Board",
@@ -271,7 +301,10 @@
           "number": "13",
           "marks": "4",
           "topic": "Immunopathology",
-          "prompt": "Describe the pathogenesis of AIDS, including disease stages."
+          "prompt": "Describe the pathogenesis of AIDS, including disease stages.",
+          "targets": [
+            "immunity/5"
+          ]
         },
         {
           "kind": "Board",
@@ -281,7 +314,10 @@
           "number": "13",
           "marks": "4",
           "topic": "Autoimmunity",
-          "prompt": "Briefly explain the mechanism of autoimmunity."
+          "prompt": "Briefly explain the mechanism of autoimmunity.",
+          "targets": [
+            "immunity/4"
+          ]
         },
         {
           "kind": "Board",
@@ -291,7 +327,10 @@
           "number": "16a",
           "marks": "3",
           "topic": "Immunopathology",
-          "prompt": "Short note on the major histocompatibility complex."
+          "prompt": "Short note on the major histocompatibility complex.",
+          "targets": [
+            "immunity/1"
+          ]
         },
         {
           "kind": "Internal",
@@ -301,7 +340,10 @@
           "number": "7",
           "marks": "3",
           "topic": "Autoimmunity",
-          "prompt": "Define tolerance and discuss risk factors for autoimmune disease (1+2)."
+          "prompt": "Define tolerance and discuss risk factors for autoimmune disease (1+2).",
+          "targets": [
+            "immunity/4"
+          ]
         },
         {
           "kind": "Internal",
@@ -311,7 +353,10 @@
           "number": "8",
           "marks": "3",
           "topic": "Autoimmunity",
-          "prompt": "Classify autoimmune diseases and describe the aetiopathogenesis of systemic lupus erythematosus (1+2)."
+          "prompt": "Classify autoimmune diseases and describe the aetiopathogenesis of systemic lupus erythematosus (1+2).",
+          "targets": [
+            "immunity/4"
+          ]
         },
         {
           "kind": "Internal",
@@ -321,7 +366,10 @@
           "number": "10",
           "marks": "2",
           "topic": "Complement",
-          "prompt": "Short note on complement."
+          "prompt": "Short note on complement.",
+          "targets": [
+            "immunity/2"
+          ]
         },
         {
           "kind": "Internal",
@@ -331,7 +379,10 @@
           "number": "12",
           "marks": "3",
           "topic": "Autoimmunity",
-          "prompt": "Describe the aetiopathogenesis of systemic lupus erythematosus."
+          "prompt": "Describe the aetiopathogenesis of systemic lupus erythematosus.",
+          "targets": [
+            "immunity/4"
+          ]
         }
       ],
       "notes": [
@@ -476,7 +527,10 @@
         "id": "D03",
         "marks": "1+3 = 4 marks",
         "prompt": "Define autoimmunity. Explain loss of self-tolerance using systemic lupus erythematosus as an example.",
-        "outline": "Distinguish central and peripheral tolerance. Connect susceptibility and triggers to autoantibodies, complexes and injury."
+        "outline": "Distinguish central and peripheral tolerance. Connect susceptibility and triggers to autoantibodies, complexes and injury.",
+        "targets": [
+          "immunity/4"
+        ]
       }
     },
     {
@@ -496,7 +550,10 @@
           "number": "14a",
           "marks": "3",
           "topic": "Neoplasia",
-          "prompt": "Short note on p53."
+          "prompt": "Short note on p53.",
+          "targets": [
+            "neoplasia/4"
+          ]
         },
         {
           "kind": "Board",
@@ -506,7 +563,10 @@
           "number": "14b",
           "marks": "3",
           "topic": "Neoplasia",
-          "prompt": "Short note on paraneoplastic syndrome."
+          "prompt": "Short note on paraneoplastic syndrome.",
+          "targets": [
+            "neoplasia/5"
+          ]
         },
         {
           "kind": "Board",
@@ -516,7 +576,10 @@
           "number": "13a",
           "marks": "3",
           "topic": "Neoplasia",
-          "prompt": "Short note on paraneoplastic syndrome."
+          "prompt": "Short note on paraneoplastic syndrome.",
+          "targets": [
+            "neoplasia/5"
+          ]
         },
         {
           "kind": "Board",
@@ -526,7 +589,10 @@
           "number": "14",
           "marks": "4",
           "topic": "Neoplasia",
-          "prompt": "Define tumour suppressor gene. List tumour suppressor genes and associated tumours. (1+3)"
+          "prompt": "Define tumour suppressor gene. List tumour suppressor genes and associated tumours. (1+3)",
+          "targets": [
+            "neoplasia/4"
+          ]
         },
         {
           "kind": "Board",
@@ -536,7 +602,10 @@
           "number": "15b",
           "marks": "3",
           "topic": "Neoplasia",
-          "prompt": "Short note on tumour suppressor genes."
+          "prompt": "Short note on tumour suppressor genes.",
+          "targets": [
+            "neoplasia/4"
+          ]
         },
         {
           "kind": "Internal",
@@ -546,7 +615,10 @@
           "number": "7",
           "marks": "2",
           "topic": "Neoplasia",
-          "prompt": "Define neoplasm and give two features distinguishing benign and malignant tumours (1+1)."
+          "prompt": "Define neoplasm and give two features distinguishing benign and malignant tumours (1+1).",
+          "targets": [
+            "neoplasia/1"
+          ]
         }
       ],
       "notes": [
@@ -688,7 +760,10 @@
         "id": "D05",
         "marks": "3 marks",
         "prompt": "Explain the role of p53 in the response to DNA damage and the consequence of its loss.",
-        "outline": "Show the two possible responses to damage, cell-cycle arrest for repair and apoptosis. Explain clonal survival after loss."
+        "outline": "Show the two possible responses to damage, cell-cycle arrest for repair and apoptosis. Explain clonal survival after loss.",
+        "targets": [
+          "neoplasia/4"
+        ]
       }
     },
     {
@@ -711,7 +786,10 @@
           "number": "12",
           "marks": "4",
           "topic": "Cellular adaptation",
-          "prompt": "Define atrophy and discuss its causes. (1+3)"
+          "prompt": "Define atrophy and discuss its causes. (1+3)",
+          "targets": [
+            "injury/6"
+          ]
         },
         {
           "kind": "Board",
@@ -721,7 +799,10 @@
           "number": "14a",
           "marks": "3",
           "topic": "Calcification",
-          "prompt": "Short note on dystrophic calcification."
+          "prompt": "Short note on dystrophic calcification.",
+          "targets": [
+            "injury/5"
+          ]
         },
         {
           "kind": "Board",
@@ -731,7 +812,10 @@
           "number": "14c",
           "marks": "3",
           "topic": "Cellular adaptation",
-          "prompt": "Short note on atrophy."
+          "prompt": "Short note on atrophy.",
+          "targets": [
+            "injury/6"
+          ]
         },
         {
           "kind": "Board",
@@ -741,7 +825,10 @@
           "number": "15a",
           "marks": "3",
           "topic": "Cellular adaptation",
-          "prompt": "Short note on hyperplasia."
+          "prompt": "Short note on hyperplasia.",
+          "targets": [
+            "injury/6"
+          ]
         },
         {
           "kind": "Internal",
@@ -751,7 +838,11 @@
           "number": "6",
           "marks": "2",
           "topic": "Cellular adaptation and neoplasia",
-          "prompt": "Define cellular adaptation and describe carcinoma in situ in the epidermis (1+1)."
+          "prompt": "Define cellular adaptation and describe carcinoma in situ in the epidermis (1+1).",
+          "targets": [
+            "injury/6",
+            "neoplasia/2"
+          ]
         }
       ],
       "notes": [
@@ -935,7 +1026,10 @@
           "number": "13b",
           "marks": "3",
           "topic": "Inflammation",
-          "prompt": "Short note on granulomatous inflammation."
+          "prompt": "Short note on granulomatous inflammation.",
+          "targets": [
+            "inflammation/4"
+          ]
         },
         {
           "kind": "Board",
@@ -945,7 +1039,10 @@
           "number": "13",
           "marks": "3",
           "topic": "Inflammation",
-          "prompt": "Describe vascular reactions in acute inflammation."
+          "prompt": "Describe vascular reactions in acute inflammation.",
+          "targets": [
+            "inflammation/1"
+          ]
         },
         {
           "kind": "Internal",
@@ -955,7 +1052,11 @@
           "number": "8",
           "marks": "3",
           "topic": "Acute inflammation",
-          "prompt": "Define inflammation and describe the cellular events in acute inflammation (1+2)."
+          "prompt": "Define inflammation and describe the cellular events in acute inflammation (1+2).",
+          "targets": [
+            "inflammation/1",
+            "inflammation/2"
+          ]
         }
       ],
       "notes": [
@@ -1108,7 +1209,10 @@
           "number": "11",
           "marks": "3",
           "topic": "Genetic diseases",
-          "prompt": "Classify genetic diseases with examples."
+          "prompt": "Classify genetic diseases with examples.",
+          "targets": [
+            "genetics/1"
+          ]
         }
       ],
       "notes": [
@@ -1164,7 +1268,10 @@
           "number": "14c",
           "marks": "3",
           "topic": "Soft tissue tumours",
-          "prompt": "Short note on rhabdomyosarcoma."
+          "prompt": "Short note on rhabdomyosarcoma.",
+          "targets": [
+            "muscle/2"
+          ]
         },
         {
           "kind": "Board",
@@ -1174,7 +1281,10 @@
           "number": "14c",
           "marks": "3",
           "topic": "Muscular dystrophy",
-          "prompt": "Short note on Becker muscular dystrophy."
+          "prompt": "Short note on Becker muscular dystrophy.",
+          "targets": [
+            "muscle/4"
+          ]
         },
         {
           "kind": "Board",
@@ -1184,7 +1294,10 @@
           "number": "14d",
           "marks": "3",
           "topic": "Soft tissue tumours",
-          "prompt": "Short note on rhabdomyosarcoma."
+          "prompt": "Short note on rhabdomyosarcoma.",
+          "targets": [
+            "muscle/2"
+          ]
         },
         {
           "kind": "Board",
@@ -1194,7 +1307,10 @@
           "number": "17",
           "marks": "4",
           "topic": "Soft tissue tumours",
-          "prompt": "Classify soft tissue tumours."
+          "prompt": "Classify soft tissue tumours.",
+          "targets": [
+            "muscle/1"
+          ]
         },
         {
           "kind": "Board",
@@ -1204,7 +1320,10 @@
           "number": "15d",
           "marks": "3",
           "topic": "Muscular dystrophy",
-          "prompt": "Short note on muscular dystrophy."
+          "prompt": "Short note on muscular dystrophy.",
+          "targets": [
+            "muscle/4"
+          ]
         },
         {
           "kind": "Internal",
@@ -1214,7 +1333,10 @@
           "number": "11",
           "marks": "2",
           "topic": "Muscular dystrophy",
-          "prompt": "Short note on Duchenne muscular dystrophy."
+          "prompt": "Short note on Duchenne muscular dystrophy.",
+          "targets": [
+            "muscle/4"
+          ]
         }
       ],
       "notes": [
@@ -1331,7 +1453,10 @@
         "id": "D08",
         "marks": "3 marks",
         "prompt": "Write a short note on rhabdomyosarcoma, including sites and microscopic features.",
-        "outline": "State skeletal muscle differentiation, common sites, cell morphology and the significance of rhabdomyoblasts."
+        "outline": "State skeletal muscle differentiation, common sites, cell morphology and the significance of rhabdomyoblasts.",
+        "targets": [
+          "muscle/2"
+        ]
       }
     },
     {
@@ -1348,7 +1473,10 @@
           "number": "14c",
           "marks": "3",
           "topic": "Metabolic bone disease",
-          "prompt": "Short note on Paget disease of bone."
+          "prompt": "Short note on Paget disease of bone.",
+          "targets": [
+            "bone/7"
+          ]
         },
         {
           "kind": "Board",
@@ -1358,7 +1486,10 @@
           "number": "14b",
           "marks": "3",
           "topic": "Metabolic bone disease",
-          "prompt": "Short note on osteoporosis."
+          "prompt": "Short note on osteoporosis.",
+          "targets": [
+            "bone/4"
+          ]
         },
         {
           "kind": "Board",
@@ -1368,7 +1499,10 @@
           "number": "16b",
           "marks": "3",
           "topic": "Osteomyelitis",
-          "prompt": "Short note on tuberculous osteomyelitis."
+          "prompt": "Short note on tuberculous osteomyelitis.",
+          "targets": [
+            "bone/3"
+          ]
         },
         {
           "kind": "Internal",
@@ -1378,7 +1512,10 @@
           "number": "6",
           "marks": "2.5",
           "topic": "Rickets",
-          "prompt": "Describe the aetiopathogenesis of rickets."
+          "prompt": "Describe the aetiopathogenesis of rickets.",
+          "targets": [
+            "bone/5"
+          ]
         },
         {
           "kind": "Internal",
@@ -1388,7 +1525,10 @@
           "number": "7",
           "marks": "3.5",
           "topic": "Osteomyelitis",
-          "prompt": "Describe the aetiopathogenesis and clinical features of chronic osteomyelitis."
+          "prompt": "Describe the aetiopathogenesis and clinical features of chronic osteomyelitis.",
+          "targets": [
+            "bone/2"
+          ]
         },
         {
           "kind": "Internal",
@@ -1398,7 +1538,10 @@
           "number": "8",
           "marks": "3",
           "topic": "Rickets",
-          "prompt": "Describe the aetiopathogenesis and clinical findings of rickets (2+1)."
+          "prompt": "Describe the aetiopathogenesis and clinical findings of rickets (2+1).",
+          "targets": [
+            "bone/5"
+          ]
         },
         {
           "kind": "Internal",
@@ -1408,7 +1551,10 @@
           "number": "13",
           "marks": "3",
           "topic": "Osteomyelitis",
-          "prompt": "Describe the pathology of tuberculous osteomyelitis."
+          "prompt": "Describe the pathology of tuberculous osteomyelitis.",
+          "targets": [
+            "bone/3"
+          ]
         }
       ],
       "notes": [
@@ -1614,7 +1760,10 @@
           "number": "12",
           "marks": "4",
           "topic": "Arthritis",
-          "prompt": "Describe the morphology of rheumatoid arthritis."
+          "prompt": "Describe the morphology of rheumatoid arthritis.",
+          "targets": [
+            "arthritis/2"
+          ]
         },
         {
           "kind": "Board",
@@ -1624,7 +1773,10 @@
           "number": "13",
           "marks": "4",
           "topic": "Gout",
-          "prompt": "Explain pathogenesis and describe the clinical presentations of gout. (2+2)"
+          "prompt": "Explain pathogenesis and describe the clinical presentations of gout. (2+2)",
+          "targets": [
+            "arthritis/3"
+          ]
         },
         {
           "kind": "Board",
@@ -1634,7 +1786,10 @@
           "number": "13d",
           "marks": "3",
           "topic": "Gout",
-          "prompt": "Short note on tophus."
+          "prompt": "Short note on tophus.",
+          "targets": [
+            "arthritis/3"
+          ]
         },
         {
           "kind": "Board",
@@ -1644,7 +1799,10 @@
           "number": "16",
           "marks": "4",
           "topic": "Gout",
-          "prompt": "Describe the morphological features of gout."
+          "prompt": "Describe the morphological features of gout.",
+          "targets": [
+            "arthritis/3"
+          ]
         },
         {
           "kind": "Internal",
@@ -1654,7 +1812,10 @@
           "number": "8a",
           "marks": "2",
           "topic": "Gout",
-          "prompt": "Short note on the morphology of gout."
+          "prompt": "Short note on the morphology of gout.",
+          "targets": [
+            "arthritis/3"
+          ]
         },
         {
           "kind": "Internal",
@@ -1664,7 +1825,10 @@
           "number": "10",
           "marks": "3",
           "topic": "Gout",
-          "prompt": "Classify gout and describe its morphological features (1+2)."
+          "prompt": "Classify gout and describe its morphological features (1+2).",
+          "targets": [
+            "arthritis/3"
+          ]
         },
         {
           "kind": "Internal",
@@ -1674,7 +1838,10 @@
           "number": "10",
           "marks": "6",
           "topic": "Rheumatoid arthritis",
-          "prompt": "Explain the aetiopathogenesis and morphology of rheumatoid arthritis."
+          "prompt": "Explain the aetiopathogenesis and morphology of rheumatoid arthritis.",
+          "targets": [
+            "arthritis/2"
+          ]
         }
       ],
       "notes": [
@@ -1792,7 +1959,10 @@
         "id": "D04",
         "marks": "3 marks",
         "prompt": "Describe the pathogenesis and morphology of a gouty tophus.",
-        "outline": "Identify the deposit, describe the surrounding cellular reaction and relate persistent deposits to joint damage."
+        "outline": "Identify the deposit, describe the surrounding cellular reaction and relate persistent deposits to joint damage.",
+        "targets": [
+          "arthritis/3"
+        ]
       }
     },
     {
@@ -1811,7 +1981,10 @@
           "number": "14a",
           "marks": "3",
           "topic": "Bone tumours",
-          "prompt": "Short note on giant cell tumour of bone."
+          "prompt": "Short note on giant cell tumour of bone.",
+          "targets": [
+            "tumours/4"
+          ]
         },
         {
           "kind": "Board",
@@ -1821,7 +1994,11 @@
           "number": "12",
           "marks": "4",
           "topic": "Bone tumours",
-          "prompt": "List malignant bone tumours and describe the morphology of Ewing sarcoma."
+          "prompt": "List malignant bone tumours and describe the morphology of Ewing sarcoma.",
+          "targets": [
+            "tumours/1",
+            "tumours/5"
+          ]
         },
         {
           "kind": "Board",
@@ -1831,7 +2008,11 @@
           "number": "14",
           "marks": "4",
           "topic": "Bone tumours",
-          "prompt": "Classify bone tumours. Describe the gross and microscopic features of osteosarcoma. (2+2)"
+          "prompt": "Classify bone tumours. Describe the gross and microscopic features of osteosarcoma. (2+2)",
+          "targets": [
+            "tumours/1",
+            "tumours/3"
+          ]
         },
         {
           "kind": "Internal",
@@ -1841,7 +2022,11 @@
           "number": "14",
           "marks": "5",
           "topic": "Bone tumours",
-          "prompt": "Classify bone tumours and briefly describe the aetiopathogenesis of osteosarcoma (2+3)."
+          "prompt": "Classify bone tumours and briefly describe the aetiopathogenesis of osteosarcoma (2+3).",
+          "targets": [
+            "tumours/1",
+            "tumours/3"
+          ]
         }
       ],
       "notes": [
@@ -1983,7 +2168,11 @@
         "id": "D06",
         "marks": "2+2 = 4 marks",
         "prompt": "Classify bone tumours. Describe the gross and microscopic features of osteosarcoma.",
-        "outline": "Use matrix of origin. Give typical location, destructive growth and malignant osteoid as the defining feature."
+        "outline": "Use matrix of origin. Give typical location, destructive growth and malignant osteoid as the defining feature.",
+        "targets": [
+          "tumours/1",
+          "tumours/3"
+        ]
       }
     },
     {
@@ -2003,7 +2192,10 @@
           "number": "14d",
           "marks": "3",
           "topic": "Melanoma",
-          "prompt": "Short note on melanoma."
+          "prompt": "Short note on melanoma.",
+          "targets": [
+            "skin/1"
+          ]
         },
         {
           "kind": "Board",
@@ -2013,7 +2205,10 @@
           "number": "15",
           "marks": "4",
           "topic": "Leprosy",
-          "prompt": "Describe the pathogenesis and morphology of lepromatous leprosy. (1+3)"
+          "prompt": "Describe the pathogenesis and morphology of lepromatous leprosy. (1+3)",
+          "targets": [
+            "skin/6"
+          ]
         },
         {
           "kind": "Internal",
@@ -2023,7 +2218,10 @@
           "number": "8b",
           "marks": "2",
           "topic": "Skin disorders",
-          "prompt": "Short note on pemphigus vulgaris."
+          "prompt": "Short note on pemphigus vulgaris.",
+          "targets": [
+            "skin/4"
+          ]
         },
         {
           "kind": "Internal",
@@ -2033,7 +2231,10 @@
           "number": "9",
           "marks": "2",
           "topic": "Skin disorders",
-          "prompt": "Explain the pathophysiology of psoriasis."
+          "prompt": "Explain the pathophysiology of psoriasis.",
+          "targets": [
+            "skin/3"
+          ]
         }
       ],
       "notes": [
@@ -2218,7 +2419,11 @@
           "number": "13",
           "marks": "4",
           "topic": "Nervous system tumours",
-          "prompt": "Classify CNS tumours and describe the morphology of schwannoma. (2+2)"
+          "prompt": "Classify CNS tumours and describe the morphology of schwannoma. (2+2)",
+          "targets": [
+            "cns/1",
+            "cns/6"
+          ]
         },
         {
           "kind": "Board",
@@ -2228,7 +2433,10 @@
           "number": "13c",
           "marks": "3",
           "topic": "CNS tumours",
-          "prompt": "Short note on medulloblastoma."
+          "prompt": "Short note on medulloblastoma.",
+          "targets": [
+            "cns/4"
+          ]
         },
         {
           "kind": "Board",
@@ -2238,7 +2446,10 @@
           "number": "15",
           "marks": "4",
           "topic": "CNS tumours",
-          "prompt": "Describe the morphology of medulloblastoma."
+          "prompt": "Describe the morphology of medulloblastoma.",
+          "targets": [
+            "cns/4"
+          ]
         },
         {
           "kind": "Board",
@@ -2248,7 +2459,10 @@
           "number": "16c",
           "marks": "3",
           "topic": "CNS tumours",
-          "prompt": "Short note on pilocytic astrocytoma."
+          "prompt": "Short note on pilocytic astrocytoma.",
+          "targets": [
+            "cns/2"
+          ]
         },
         {
           "kind": "Board",
@@ -2258,7 +2472,10 @@
           "number": "15c",
           "marks": "3",
           "topic": "Nerve sheath tumours",
-          "prompt": "Short note on schwannoma."
+          "prompt": "Short note on schwannoma.",
+          "targets": [
+            "cns/6"
+          ]
         },
         {
           "kind": "Internal",
@@ -2268,7 +2485,10 @@
           "number": "9",
           "marks": "2.5",
           "topic": "CNS tumours",
-          "prompt": "Give gross and microscopic features of pilocytic astrocytoma."
+          "prompt": "Give gross and microscopic features of pilocytic astrocytoma.",
+          "targets": [
+            "cns/2"
+          ]
         },
         {
           "kind": "Internal",
@@ -2278,7 +2498,10 @@
           "number": "10",
           "marks": "2",
           "topic": "CNS tumours",
-          "prompt": "Short note on meningothelial meningioma."
+          "prompt": "Short note on meningothelial meningioma.",
+          "targets": [
+            "cns/5"
+          ]
         },
         {
           "kind": "Internal",
@@ -2288,7 +2511,11 @@
           "number": "5",
           "marks": "4",
           "topic": "CNS tumours",
-          "prompt": "List adult-type diffuse gliomas under the WHO classification and describe glioblastoma morphology (2+2)."
+          "prompt": "List adult-type diffuse gliomas under the WHO classification and describe glioblastoma morphology (2+2).",
+          "targets": [
+            "cns/1",
+            "cns/2"
+          ]
         }
       ],
       "notes": [
@@ -2482,7 +2709,11 @@
         "id": "D02",
         "marks": "2+2 = 4 marks",
         "prompt": "Classify major tumours of the nervous system and describe the gross and microscopic features of schwannoma.",
-        "outline": "State tissue of origin. Describe encapsulation, Antoni A and B areas, palisading and Verocay bodies."
+        "outline": "State tissue of origin. Describe encapsulation, Antoni A and B areas, palisading and Verocay bodies.",
+        "targets": [
+          "cns/1",
+          "cns/6"
+        ]
       }
     },
     {
@@ -2499,7 +2730,10 @@
           "number": "14d",
           "marks": "3",
           "topic": "Meningitis",
-          "prompt": "Short note on CSF findings in tuberculous meningitis."
+          "prompt": "Short note on CSF findings in tuberculous meningitis.",
+          "targets": [
+            "meningitis/1"
+          ]
         },
         {
           "kind": "Board",
@@ -2509,7 +2743,10 @@
           "number": "14b",
           "marks": "3",
           "topic": "Meningitis",
-          "prompt": "Short note on pyogenic meningitis."
+          "prompt": "Short note on pyogenic meningitis.",
+          "targets": [
+            "meningitis/1"
+          ]
         },
         {
           "kind": "Internal",
@@ -2519,7 +2756,10 @@
           "number": "7",
           "marks": "3",
           "topic": "Meningitis",
-          "prompt": "Give the gross features, microscopy and complications of tuberculous meningitis."
+          "prompt": "Give the gross features, microscopy and complications of tuberculous meningitis.",
+          "targets": [
+            "meningitis/1"
+          ]
         },
         {
           "kind": "Internal",
@@ -2529,7 +2769,10 @@
           "number": "6",
           "marks": "3",
           "topic": "Meningitis",
-          "prompt": "Describe CNS findings in tuberculous meningitis."
+          "prompt": "Describe CNS findings in tuberculous meningitis.",
+          "targets": [
+            "meningitis/1"
+          ]
         }
       ],
       "notes": [
@@ -2620,7 +2863,10 @@
         "id": "D07",
         "marks": "3 marks",
         "prompt": "Compare pyogenic and tuberculous meningitis by exudate distribution and CSF findings.",
-        "outline": "Use paired columns for distribution, predominant cell, glucose and protein. Include a relevant complication."
+        "outline": "Use paired columns for distribution, predominant cell, glucose and protein. Include a relevant complication.",
+        "targets": [
+          "meningitis/1"
+        ]
       }
     },
     {
@@ -2639,7 +2885,10 @@
           "number": "14d",
           "marks": "3",
           "topic": "Ocular tumours",
-          "prompt": "Short note on retinoblastoma."
+          "prompt": "Short note on retinoblastoma.",
+          "targets": [
+            "eye-ent/2"
+          ]
         },
         {
           "kind": "Board",
@@ -2649,7 +2898,10 @@
           "number": "14a",
           "marks": "3",
           "topic": "Larynx",
-          "prompt": "Short note on vocal cord nodule."
+          "prompt": "Short note on vocal cord nodule.",
+          "targets": [
+            "eye-ent/7"
+          ]
         }
       ],
       "notes": [
@@ -2906,7 +3158,10 @@
           "number": "14b",
           "marks": "3",
           "topic": "Cerebrovascular disease",
-          "prompt": "Short note on berry aneurysm."
+          "prompt": "Short note on berry aneurysm.",
+          "targets": [
+            "stroke/3"
+          ]
         },
         {
           "kind": "Internal",
@@ -2916,7 +3171,10 @@
           "number": "8",
           "marks": "2.5",
           "topic": "Stroke",
-          "prompt": "Describe the types of haemorrhagic stroke."
+          "prompt": "Describe the types of haemorrhagic stroke.",
+          "targets": [
+            "stroke/2"
+          ]
         },
         {
           "kind": "Internal",
@@ -2926,7 +3184,10 @@
           "number": "7",
           "marks": "3",
           "topic": "Stroke",
-          "prompt": "Explain the aetiopathogenesis of focal cerebral ischaemia."
+          "prompt": "Explain the aetiopathogenesis of focal cerebral ischaemia.",
+          "targets": [
+            "stroke/1"
+          ]
         }
       ],
       "notes": [
@@ -3135,37 +3396,57 @@
         "number": "12",
         "chapter": "shock",
         "prompt": "Define shock. Explain how severe infection leads to circulatory failure and organ dysfunction.",
-        "marks": "1+3"
+        "marks": "1+3",
+        "targets": [
+          "shock/1",
+          "shock/2"
+        ]
       },
       {
         "number": "13",
         "chapter": "tumours",
         "prompt": "Classify bone tumours by matrix of origin. Describe the morphology of osteosarcoma.",
-        "marks": "2+2"
+        "marks": "2+2",
+        "targets": [
+          "tumours/1",
+          "tumours/3"
+        ]
       },
       {
         "number": "14a",
         "chapter": "cns",
         "prompt": "Microscopic features of schwannoma.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "cns/6"
+        ]
       },
       {
         "number": "14b",
         "chapter": "neoplasia",
         "prompt": "Role of p53 in tumour suppression.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "neoplasia/4"
+        ]
       },
       {
         "number": "14c",
         "chapter": "arthritis",
         "prompt": "Morphology of a gouty tophus.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "arthritis/3"
+        ]
       },
       {
         "number": "14d",
         "chapter": "meningitis",
         "prompt": "CSF findings in tuberculous meningitis.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "meningitis/1"
+        ]
       }
     ],
     [
@@ -3173,37 +3454,56 @@
         "number": "12",
         "chapter": "immunity",
         "prompt": "Define self-tolerance. Explain the mechanisms by which loss of tolerance causes autoimmune disease.",
-        "marks": "1+3"
+        "marks": "1+3",
+        "targets": [
+          "immunity/4"
+        ]
       },
       {
         "number": "13",
         "chapter": "cns",
         "prompt": "Classify major CNS tumours by origin. Describe the morphology of medulloblastoma.",
-        "marks": "2+2"
+        "marks": "2+2",
+        "targets": [
+          "cns/1",
+          "cns/4"
+        ]
       },
       {
         "number": "14a",
         "chapter": "injury",
         "prompt": "Causes and mechanisms of cellular atrophy.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "injury/6"
+        ]
       },
       {
         "number": "14b",
         "chapter": "muscle",
         "prompt": "Rhabdomyosarcoma and its microscopic appearance.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "muscle/2"
+        ]
       },
       {
         "number": "14c",
         "chapter": "bone",
         "prompt": "Pathogenesis and skeletal changes of rickets.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "bone/5"
+        ]
       },
       {
         "number": "14d",
         "chapter": "stroke",
         "prompt": "Berry aneurysm and its principal complication.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "stroke/3"
+        ]
       }
     ],
     [
@@ -3211,37 +3511,55 @@
         "number": "12",
         "chapter": "arthritis",
         "prompt": "Explain the immunopathogenesis of rheumatoid arthritis. Describe the effects of pannus on a joint.",
-        "marks": "2+2"
+        "marks": "2+2",
+        "targets": [
+          "arthritis/2"
+        ]
       },
       {
         "number": "13",
         "chapter": "neoplasia",
         "prompt": "Define a tumour suppressor gene. Give three examples with their associated tumours.",
-        "marks": "1+3"
+        "marks": "1+3",
+        "targets": [
+          "neoplasia/4"
+        ]
       },
       {
         "number": "14a",
         "chapter": "inflammation",
         "prompt": "Cellular events of acute inflammation.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "inflammation/2"
+        ]
       },
       {
         "number": "14b",
         "chapter": "cns",
         "prompt": "Gross and microscopic features of glioblastoma.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "cns/2"
+        ]
       },
       {
         "number": "14c",
         "chapter": "bone",
         "prompt": "Tuberculous osteomyelitis.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "bone/3"
+        ]
       },
       {
         "number": "14d",
         "chapter": "meningitis",
         "prompt": "Gross appearance and complications of pyogenic meningitis.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "meningitis/1"
+        ]
       }
     ],
     [
@@ -3249,37 +3567,55 @@
         "number": "12",
         "chapter": "bone",
         "prompt": "Explain the pathogenesis of chronic osteomyelitis. Describe sequestrum and involucrum.",
-        "marks": "2+2"
+        "marks": "2+2",
+        "targets": [
+          "bone/2"
+        ]
       },
       {
         "number": "13",
         "chapter": "shock",
         "prompt": "Define embolism. Explain how a long-bone fracture can give rise to fat embolism syndrome.",
-        "marks": "1+3"
+        "marks": "1+3",
+        "targets": [
+          "shock/5"
+        ]
       },
       {
         "number": "14a",
         "chapter": "immunity",
         "prompt": "Mechanisms of CD4 cell depletion in HIV infection.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "immunity/5"
+        ]
       },
       {
         "number": "14b",
         "chapter": "tumours",
         "prompt": "Morphology of a giant cell tumour of bone.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "tumours/4"
+        ]
       },
       {
         "number": "14c",
         "chapter": "muscle",
         "prompt": "Duchenne and Becker muscular dystrophies.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "muscle/4"
+        ]
       },
       {
         "number": "14d",
         "chapter": "eye-ent",
         "prompt": "Histological features of retinoblastoma.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "eye-ent/2"
+        ]
       }
     ],
     [
@@ -3287,37 +3623,55 @@
         "number": "12",
         "chapter": "injury",
         "prompt": "Define pathological calcification. Compare dystrophic and metastatic calcification with examples.",
-        "marks": "1+3"
+        "marks": "1+3",
+        "targets": [
+          "injury/5"
+        ]
       },
       {
         "number": "13",
         "chapter": "arthritis",
         "prompt": "Describe the pathogenesis of gout and contrast acute gouty arthritis with chronic tophaceous disease.",
-        "marks": "2+2"
+        "marks": "2+2",
+        "targets": [
+          "arthritis/3"
+        ]
       },
       {
         "number": "14a",
         "chapter": "shock",
         "prompt": "Morphology and possible fates of a thrombus.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "shock/4"
+        ]
       },
       {
         "number": "14b",
         "chapter": "skin",
         "prompt": "Gross and microscopic features of melanoma.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "skin/1"
+        ]
       },
       {
         "number": "14c",
         "chapter": "cns",
         "prompt": "Pilocytic astrocytoma.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "cns/2"
+        ]
       },
       {
         "number": "14d",
         "chapter": "neoplasia",
         "prompt": "Paraneoplastic syndromes with examples.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "neoplasia/5"
+        ]
       }
     ],
     [
@@ -3325,37 +3679,56 @@
         "number": "12",
         "chapter": "inflammation",
         "prompt": "Describe vascular changes and leukocyte recruitment during acute inflammation.",
-        "marks": "2+2"
+        "marks": "2+2",
+        "targets": [
+          "inflammation/1",
+          "inflammation/2"
+        ]
       },
       {
         "number": "13",
         "chapter": "immunity",
         "prompt": "Explain how breakdown of tolerance and immune complex deposition contribute to systemic lupus erythematosus.",
-        "marks": "2+2"
+        "marks": "2+2",
+        "targets": [
+          "immunity/4"
+        ]
       },
       {
         "number": "14a",
         "chapter": "tumours",
         "prompt": "Morphology of Ewing sarcoma.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "tumours/5"
+        ]
       },
       {
         "number": "14b",
         "chapter": "bone",
         "prompt": "Pathological changes in Paget disease of bone.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "bone/7"
+        ]
       },
       {
         "number": "14c",
         "chapter": "muscle",
         "prompt": "Classification of soft tissue tumours with examples.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "muscle/1"
+        ]
       },
       {
         "number": "14d",
         "chapter": "stroke",
         "prompt": "Major types of intracranial haemorrhage.",
-        "marks": "3"
+        "marks": "3",
+        "targets": [
+          "stroke/2"
+        ]
       }
     ]
   ]

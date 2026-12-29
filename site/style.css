@@ -433,3 +433,5 @@ body:has(.immersive) #header{display:none}
   .draft-grid{grid-template-columns:minmax(0,1fr);gap:10px;padding:0 12px 14px}
   .draft summary{padding:14px}
 }
+.question-links{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;margin-top:8px;color:var(--mint)}
+.question-links a{padding:6px 0}

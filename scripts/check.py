@@ -99,9 +99,21 @@ for key,v in visuals.items():
     used.update(v['images'])
     assert len(v['flow'])>=3 and len(v['table'])>=3
     assert all(len(row)==len(v['table'][0]) for row in v['table']),key
+references=read('reference-images')
+assert references.keys()==visuals.keys()
+gross={m['id'] for m in extra if m['type']=='gross'}
+for key,images in references.items():
+    assert len(set(images))==len(images) and set(images)<=figures.keys()|gross,key
+    used.update(images)
+print(sum(bool(images) for images in references.values()),'topics with reference images')
 assert used-{m['id'] for m in extra}==set(figures)
 for f in figures.values():
     assert f['licenseUrl'] and f['attribution'] and f['sourceUrl'] and f['label']
     assert hashlib.sha256((site/f['src']).read_bytes()).hexdigest()==f['sha256']
     with Image.open(site/f['src']) as im: im.load()
 print(len(visuals),'illustrated answer plans,',len(figures),'new verified figure files')
+
+linked=questions+[c['forecast'] for c in chapters if 'forecast' in c]+[q for m in theory['mocks'] for q in m]
+for q in linked:
+    assert q['targets'] and set(q['targets']) <= visuals.keys(),q
+print(len(linked),'past, forecast and mock questions linked to topics')
