@@ -86,6 +86,7 @@ function renderTheory(id,part){
       <div class="chapter-name">${escapeHtml(c.title)}</div>
       <h1>${escapeHtml(title)}</h1>
       ${subtitle?`<p class="read-sub">${escapeHtml(subtitle)}</p>`:''}
+      ${draftSheet()}
       <ol class="pathway" aria-label="Concept sequence">${visual.flow.map(step=>`<li>${escapeHtml(step)}</li>`).join('')}</ol>
       <div class="answer-grid">
         <section class="core">
@@ -111,6 +112,7 @@ function renderTheory(id,part){
       <label class="t-done"><input type="checkbox" ${reviewed(c)?'checked':''}> Mark chapter reviewed</label>
       <a href="${nextLink}">Next · ${escapeHtml(nextTitle)}${icon('arrow-right')}</a>
     </div>`+footer;
+  bindDraft(c.id+"/"+(index+1));
   $('.t-done input').onchange=e=>{
     const done=new Set(personal.reviewed);
     if(e.target.checked)done.add(c.id);
@@ -175,4 +177,82 @@ function questionDrawer(c,practice){
     if(start&&end.clientX-start.clientX>80&&Math.abs(end.clientY-start.clientY)<45)modal.close();
   };
   modal.addEventListener('close',()=>{modal.ontouchstart=modal.ontouchend=null;},{once:true});
+}
+
+// Drafts stay on this device. User-entered text is never parsed as HTML.
+function formatDraft(text){
+  const lines=text.split('\n').map(s=>s.trim()).filter(Boolean);
+  const cells=line=>line.split('|').map(s=>s.trim());
+  const items=xs=>xs.map(x=>'<li>'+escapeHtml(x)+'</li>').join('');
+  let out='';
+  for(let i=0;i<lines.length;i++){
+    const line=lines[i];
+    if(line.startsWith('# ')){
+      out+='<h3>'+escapeHtml(line.slice(2))+'</h3>';
+    }else if(/^[-•] /.test(line)){
+      const points=[line.slice(2)];
+      while(/^[-•] /.test(lines[i+1]||''))points.push(lines[++i].slice(2));
+      out+='<ul>'+items(points)+'</ul>';
+    }else if(line.includes('|')){
+      const head=cells(line),rows=[];
+      while(lines[i+1]?.includes('|'))rows.push(cells(lines[++i]));
+      out+='<div class="table-wrap" tabindex="0"><table><thead><tr>'+
+        head.map(s=>'<th scope="col">'+escapeHtml(s)+'</th>').join('')+'</tr></thead><tbody>'+
+        rows.map(row=>'<tr>'+row.map((s,j)=>j?'<td>'+escapeHtml(s)+'</td>':'<th scope="row">'+escapeHtml(s)+'</th>').join('')+'</tr>').join('')+
+        '</tbody></table></div>';
+    }else if(/→|->/.test(line)){
+      out+='<ol class="pathway">'+items(line.split(/→|->/).map(s=>s.trim()))+'</ol>';
+    }else out+='<p>'+escapeHtml(line)+'</p>';
+  }
+  return out;
+}
+
+function draftSheet(){
+  return `<details class="draft">
+    <summary>${icon('pencil-line')}Write your answer ${icon('chevron-down')}</summary>
+    <div class="draft-grid">
+      <div>
+        <div class="draft-tools">
+          <button data-insert="# ">Heading</button><button data-insert="- ">• Bullet</button>
+          <button data-insert=" → ">→ Flow</button><button data-insert=" | ">Table column</button>
+        </div>
+        <textarea aria-label="Your answer" rows="8" placeholder="Write from memory, then check your copy of Robbins. Include the edition and page."></textarea>
+        <small class="draft-status"></small>
+      </div>
+      <div><div class="draft-title">Answer preview</div><div class="draft-preview"></div></div>
+    </div>
+  </details>`;
+}
+
+function bindDraft(key){
+  const draft=$('.draft'),field=draft.querySelector('textarea');
+  const storageKey='pathscope.answer.'+key;
+  let available=true;
+  try{field.value=localStorage.getItem(storageKey)||'';}catch{available=false;}
+  function refresh(){
+    const text=field.value.trim();
+    $('.draft-preview').innerHTML=formatDraft(text)||
+      '<p>Use arrows between steps to draw a flowchart. Separate columns with | and put each row on a new line.</p>';
+    const count=text?text.split(/\s+/).filter(s=>/[\p{L}\d]/u.test(s)).length:0;
+    $('.draft-status').textContent=count+(count===1?' word':' words')+' · '+
+      (available?'Saved in this browser only':'Storage unavailable. Copy your work before leaving.');
+  }
+  field.oninput=()=>{
+    try{
+      if(field.value)localStorage.setItem(storageKey,field.value);
+      else localStorage.removeItem(storageKey);
+      available=true;
+    }catch{available=false;}
+    refresh();
+  };
+  for(const b of draft.querySelectorAll('button'))b.onclick=()=>{
+    const token=b.dataset.insert;
+    const pos=field.selectionStart;
+    const startLine=!token.startsWith(' ')&&pos&&field.value[pos-1]!=='\n';
+    field.setRangeText((startLine?'\n':'')+token,pos,pos,'end');
+    field.focus();
+    field.oninput();
+  };
+  if(field.value)draft.open=true;
+  refresh();
 }

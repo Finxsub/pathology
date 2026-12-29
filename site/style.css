@@ -410,3 +410,26 @@ body:has(.immersive) #header{display:none}
   .read-slides .btn{text-align:left;padding:9px 12px}
   .history-bars i{max-width:54px}
 }
+
+/* Local answer writing and live preview */
+.draft{margin:22px 0;border:1px solid #34544b;background:#16221f;border-radius:14px;padding:0}
+.draft summary{padding:16px 20px;color:var(--mint);font-size:16px;justify-content:start;gap:10px}
+.draft summary svg:last-child{margin-left:auto}
+.draft[open] summary svg:first-child{transform:none}
+.draft-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding:0 20px 18px}
+.draft-tools{display:flex;gap:5px;flex-wrap:wrap}
+.draft-tools button{background:#233832;border:1px solid #355349;font-size:13px;padding:7px 10px;border-radius:6px}
+.draft textarea{display:block;width:100%;margin:10px 0 4px;padding:14px;background:var(--bg);color:inherit;resize:vertical;border:1px solid #39554c;border-radius:8px;font:16px/1.6 inter,sans-serif}
+.draft textarea:focus{outline:2px solid var(--mint)}
+.draft-title{font-size:14px;color:var(--mint);font-weight:600;padding:6px 0}
+.draft-preview{font-size:16px}
+.draft-preview>*{margin:8px 0}
+.draft-preview ul{padding-left:22px}
+.draft-preview li::marker{color:var(--mint)}
+.draft-preview .pathway{display:grid;gap:18px;margin:14px 0}
+.draft-preview .pathway li{padding:10px 14px}
+.draft-preview .pathway li+li:after{content:'↓';font-size:16px;right:50%;bottom:100%;line-height:20px}
+@media(max-width:850px){
+  .draft-grid{grid-template-columns:minmax(0,1fr);gap:10px;padding:0 12px 14px}
+  .draft summary{padding:14px}
+}
