@@ -1,0 +1,654 @@
+{
+  "shock/1": {
+    "question": "How would you classify shock by mechanism and explain its progression to organ failure?",
+    "parts": [
+      "What defines shock, and how does it affect cellular metabolism?",
+      "How do volume loss, pump failure and obstruction differ? Give an example of each.",
+      "What distinguishes distributive shock, and how can compensation fail?"
+    ]
+  },
+  "shock/2": {
+    "question": "How can infection progress to septic shock and multiorgan injury?",
+    "parts": [
+      "What distinguishes septic shock from shock in general?",
+      "How does the innate immune response alter vascular tone?",
+      "How do capillary permeability and coagulation affect tissue perfusion?",
+      "How does cellular injury arise, and which two organs illustrate it?"
+    ]
+  },
+  "shock/3": {
+    "question": "How do different disturbances of fluid balance produce oedema, and why does its site matter?",
+    "parts": [
+      "How do heart failure and nephrotic syndrome produce oedema by different routes?",
+      "What roles do inflammation, lymphatic obstruction and sodium retention play?",
+      "How do localised and generalised oedema differ, and which sites pose particular risks?"
+    ]
+  },
+  "shock/4": {
+    "question": "How would you explain the formation, appearance and fate of a thrombus?",
+    "parts": [
+      "What is a thrombus, and which factors make up Virchow’s triad?",
+      "How do arterial and venous thrombi differ, and what are lines of Zahn?",
+      "What can happen to a thrombus, and how does the site affect the outcome?"
+    ]
+  },
+  "shock/5": {
+    "question": "How does the source of an embolus influence its destination and clinical effects, particularly after a long-bone fracture?",
+    "parts": [
+      "What is an embolus? Trace a venous and a left ventricular embolus.",
+      "In which settings do gas and amniotic fluid emboli occur?",
+      "How can marrow fat cause both obstruction and endothelial injury?",
+      "When and how does fat embolism syndrome become clinically apparent?"
+    ]
+  },
+  "shock/6": {
+    "question": "What determines whether vascular occlusion causes infarction and whether the lesion is red or white?",
+    "parts": [
+      "How does ischaemia differ from infarction, and what modifies the risk of infarction?",
+      "Which vascular settings favour each type, and how do they look grossly?",
+      "How would you draw a typical infarct and explain its evolution in different organs?"
+    ]
+  },
+  "immunity/1": {
+    "question": "How do innate immune cells and antigen presentation shape an adaptive immune response?",
+    "parts": [
+      "How do macrophages and natural killer cells differ in function and cytokine production?",
+      "How do MHC classes I and II differ in distribution, peptide source and responding T cells?",
+      "Which helper T-cell subsets coordinate the response, and what can B cells become?"
+    ]
+  },
+  "immunity/2": {
+    "question": "How do the three complement pathways converge, and what do deficiency patterns reveal about their functions?",
+    "parts": [
+      "What initiates each pathway, and where do they converge?",
+      "Which components mediate opsonisation, inflammation and cell lysis?",
+      "How do early classical and terminal component deficiencies differ clinically?"
+    ]
+  },
+  "immunity/3": {
+    "question": "How do the four types of hypersensitivity differ in target, effector mechanism and clinical presentation?",
+    "parts": [
+      "What initiates a type I reaction, and which mediators produce its immediate effects?",
+      "How can type II reactions alter cell survival or receptor function?",
+      "What triggers inflammation in type III reactions, and where is this seen?",
+      "How do T cells cause injury in type IV reactions? Give examples."
+    ]
+  },
+  "immunity/4": {
+    "question": "How does failure of self-tolerance lead to autoimmunity and tissue injury in systemic lupus erythematosus (SLE)?",
+    "parts": [
+      "How do central and peripheral tolerance normally operate?",
+      "What factors favour autoimmunity, and how are autoimmune diseases classified by distribution?",
+      "How are nuclear antigens exposed and autoreactive cells sustained in SLE?",
+      "How do immune complexes and antibodies against blood cells cause different manifestations?"
+    ]
+  },
+  "immunity/5": {
+    "question": "How would you classify immunodeficiencies and explain the progression of untreated HIV infection to AIDS?",
+    "parts": [
+      "How do primary and secondary defects differ? Give examples.",
+      "How does HIV enter cells, persist and deplete CD4 cells?",
+      "What happens during acute infection and clinical latency?",
+      "How is AIDS recognised in adults, and which conditions illustrate advanced disease?"
+    ]
+  },
+  "neoplasia/1": {
+    "question": "How reliably do tumour names and microscopic features predict biological behaviour?",
+    "parts": [
+      "What defines a neoplasm, and how are malignant epithelial and mesenchymal tumours named?",
+      "Which names can mislead, and how do the growth patterns of benign and malignant tumours differ?",
+      "How would you recognise anaplasia and distinguish grade from stage?"
+    ]
+  },
+  "neoplasia/2": {
+    "question": "How does a dysplastic epithelial lesion progress to invasive and metastatic disease?",
+    "parts": [
+      "What distinguishes dysplasia from carcinoma in situ, and which boundary is crucial?",
+      "Which steps allow tumour cells to invade, travel and establish a distant colony?",
+      "What are the major routes of dissemination? Give a tumour and destination for each."
+    ]
+  },
+  "neoplasia/3": {
+    "question": "How do environmental exposures, infections and genetic alterations contribute to carcinogenesis?",
+    "parts": [
+      "What modifies cancer risk, and how do tobacco and radiation damage DNA?",
+      "How do high-risk HPV and chronic hepatitis promote neoplasia by different mechanisms?",
+      "How do changes in growth control, apoptosis and DNA repair favour tumour development?"
+    ]
+  },
+  "neoplasia/4": {
+    "question": "How do the two-hit model and the response to DNA damage explain tumour suppression?",
+    "parts": [
+      "What is a tumour suppressor, and how does heritable retinoblastoma illustrate two hits?",
+      "What do RB, APC and VHL normally regulate?",
+      "How does p53 respond to injury, and what are the consequences of TP53 loss?"
+    ]
+  },
+  "neoplasia/5": {
+    "question": "How would you recognise a paraneoplastic syndrome and relate it to its tumour of origin?",
+    "parts": [
+      "Which other effects of a tumour must be excluded by definition?",
+      "Which lung tumours and mediators account for hypercalcaemia, Cushing syndrome or hyponatraemia?",
+      "What explains Lambert–Eaton syndrome, and when might it appear?"
+    ]
+  },
+  "injury/1": {
+    "question": "How does ischaemic injury progress from reversible cellular changes to irreversible damage?",
+    "parts": [
+      "What can injure cells, and how does loss of ATP disrupt cell function?",
+      "Which structural changes suggest that recovery remains possible?",
+      "What marks irreversibility, and how do calcium and reactive oxygen species amplify damage?"
+    ]
+  },
+  "injury/2": {
+    "question": "How would you recognise necrosis and classify its patterns in different tissues?",
+    "parts": [
+      "What happens to the cell membrane, cytoplasm and nucleus during necrosis?",
+      "How do coagulative, liquefactive and caseous necrosis differ in appearance and setting?",
+      "How would you identify fat and fibrinoid necrosis and distinguish dry from wet gangrene?"
+    ]
+  },
+  "injury/3": {
+    "question": "How do the intrinsic and extrinsic pathways of apoptosis reach a common endpoint?",
+    "parts": [
+      "When does apoptosis occur, and how would you recognise it morphologically?",
+      "How is the mitochondrial pathway regulated, and which caspase initiates it?",
+      "How does death receptor signalling begin, and where do the two pathways converge?"
+    ]
+  },
+  "injury/4": {
+    "question": "How would you identify and explain intracellular accumulations of lipids, proteins and pigments?",
+    "parts": [
+      "What causes hepatic steatosis, how does it appear and where are foam cells found?",
+      "How do protein droplets and Russell bodies arise, and what does hyaline describe?",
+      "Which features help distinguish endogenous pigments from inhaled carbon?"
+    ]
+  },
+  "injury/5": {
+    "question": "How would you distinguish dystrophic from metastatic calcification in a tissue specimen?",
+    "parts": [
+      "What does calcium deposition look like grossly and microscopically?",
+      "Which tissues favour dystrophic calcification, and what is the usual blood calcium level?",
+      "Which metabolic abnormalities and organ sites suggest metastatic calcification?"
+    ]
+  },
+  "injury/6": {
+    "question": "How do cells adapt to sustained stress, and what functional costs can follow?",
+    "parts": [
+      "What defines adaptation, and how does a cell undergo atrophy?",
+      "Which stimuli cause atrophy, and how do physiological and pathological examples differ?",
+      "How would you distinguish hypertrophy from hyperplasia using organ examples?",
+      "How does metaplasia arise, and what trade-offs occur in the airway?"
+    ]
+  },
+  "inflammation/1": {
+    "question": "How do the vascular events and mediators of acute inflammation explain its clinical signs?",
+    "parts": [
+      "What is the purpose of inflammation, and what can trigger it?",
+      "How do changes in vessel calibre, permeability and flow produce local signs?",
+      "What links stasis to leukocyte behaviour, and which mediators contribute to pain and fever?"
+    ]
+  },
+  "inflammation/2": {
+    "question": "How does a circulating leukocyte reach an inflammatory focus and destroy a microbe?",
+    "parts": [
+      "Which molecules control rolling and firm adhesion after margination?",
+      "How do leukocytes cross the vessel wall and find the focus, and which cells arrive first?",
+      "How do recognition, engulfment and killing occur, and how can host tissue be injured?"
+    ]
+  },
+  "inflammation/3": {
+    "question": "How do the morphological patterns of acute inflammation relate to its possible outcomes and chronic injury?",
+    "parts": [
+      "How would you distinguish serous, fibrinous, suppurative and ulcerative lesions?",
+      "What are the outcomes of acute inflammation, and which stimuli sustain chronic disease?",
+      "Which cells, tissue changes and mediators characterise chronic inflammation?"
+    ]
+  },
+  "inflammation/4": {
+    "question": "How would you draw and interpret a tuberculous granuloma while accounting for other granulomatous lesions?",
+    "parts": [
+      "What defines a granuloma, and how are its macrophages activated?",
+      "Which structures would you label from centre to periphery, and what are the limits of morphology?",
+      "How do sarcoid and foreign-body granulomas differ from this pattern and from granulation tissue?"
+    ]
+  },
+  "inflammation/5": {
+    "question": "How does the extent of tissue loss influence wound healing and the final scar?",
+    "parts": [
+      "What favours regeneration over scarring, and which phases follow injury?",
+      "How do primary and secondary intention differ in granulation tissue, contraction and scar size?",
+      "Which factors control remodelling, what can delay repair and which complications may follow?"
+    ]
+  },
+  "genetics/1": {
+    "question": "How would you classify genetic disorders using inheritance patterns and the type of genetic change?",
+    "parts": [
+      "Which pedigree patterns characterise Mendelian disease, and what is an example of each?",
+      "How do numerical and structural chromosomal changes differ, and why can a balanced rearrangement matter?",
+      "How do multifactorial disease, mitochondrial inheritance and repeat expansion differ?"
+    ]
+  },
+  "muscle/1": {
+    "question": "How would you classify soft tissue tumours by differentiation and distinguish benign from malignant examples?",
+    "parts": [
+      "Which gross and cellular findings help separate lipoma from liposarcoma?",
+      "How do fibroma and fibrosarcoma differ in spindle cell arrangement and atypia?",
+      "How would you classify muscle tumours and assess a smooth muscle lesion for malignancy?",
+      "Which benign and malignant examples illustrate vascular and nerve sheath differentiation?"
+    ]
+  },
+  "muscle/2": {
+    "question": "How would you recognise rhabdomyosarcoma and distinguish its embryonal and alveolar patterns?",
+    "parts": [
+      "What line of differentiation, age group and sites suggest this tumour?",
+      "How does the mass appear, and what identifies a rhabdomyoblast?",
+      "Which architectural, molecular and immunohistochemical findings refine the diagnosis?"
+    ]
+  },
+  "muscle/3": {
+    "question": "How would you distinguish reactive-looking, benign and aggressive spindle cell lesions of soft tissue?",
+    "parts": [
+      "Why might nodular fasciitis be mistaken for sarcoma, and which findings support the diagnosis?",
+      "What features favour a dermatofibroma?",
+      "How does dermatofibrosarcoma protuberans infiltrate fat, and when is a pleomorphic sarcoma called undifferentiated?"
+    ]
+  },
+  "muscle/4": {
+    "question": "How does the molecular defect in Duchenne and Becker muscular dystrophies relate to their different clinical courses?",
+    "parts": [
+      "How are these disorders inherited, and how does dystrophin dysfunction injure muscle fibres?",
+      "How do residual dystrophin, age at onset and clinical progression differ?",
+      "What changes occur in muscle biopsy and serum enzymes, and which complications affect survival?"
+    ]
+  },
+  "bone/1": {
+    "question": "How does a fracture heal, and what can prevent restoration of normal bone?",
+    "parts": [
+      "What initiates repair at the fracture site, and which cells arrive early?",
+      "How does soft callus become hard callus and then mature bone?",
+      "What delays union, and how would you distinguish malunion from non-union?"
+    ]
+  },
+  "bone/2": {
+    "question": "How does acute pyogenic osteomyelitis produce bone necrosis and persistent draining disease?",
+    "parts": [
+      "How do bacteria reach bone, and which site is vulnerable in children?",
+      "What sequence of events produces a sequestrum?",
+      "How do an involucrum, cloaca and draining sinus develop?",
+      "Which local and systemic complications can follow longstanding infection?"
+    ]
+  },
+  "bone/3": {
+    "question": "How does tuberculous osteomyelitis affect the spine in Pott disease?",
+    "parts": [
+      "How does infection reach the vertebrae, and how does it present?",
+      "Which tissue changes underlie vertebral collapse and angular deformity?",
+      "Where can a cold abscess extend, how can the cord be injured and what distinguishes pyogenic disease?"
+    ]
+  },
+  "bone/4": {
+    "question": "How do osteoporosis and osteopetrosis differ in bone turnover, architecture and consequences?",
+    "parts": [
+      "What drives bone loss in primary and secondary osteoporosis?",
+      "Which structural changes, fracture sites and serum findings support osteoporosis?",
+      "How does osteopetrosis affect bone strength, marrow space and cranial nerves?"
+    ]
+  },
+  "bone/5": {
+    "question": "Why does vitamin D deficiency have different skeletal effects in children and adults?",
+    "parts": [
+      "What causes deficiency, and how does it affect mineral balance and laboratory findings?",
+      "How do changes at the growth plate explain the deformities of rickets?",
+      "What happens after growth plate closure, and how does osteomalacia differ from osteoporosis?"
+    ]
+  },
+  "bone/6": {
+    "question": "How does sustained parathyroid hormone excess produce osteitis fibrosa cystica?",
+    "parts": [
+      "How do the causes of primary and secondary hyperparathyroidism differ?",
+      "How does excess hormone drive resorption, and where would you look for it?",
+      "How do brown tumours form, and which laboratory results help interpret a giant-cell lesion?"
+    ]
+  },
+  "bone/7": {
+    "question": "How do the phases of Paget disease explain its characteristic bone architecture and complications?",
+    "parts": [
+      "Who is typically affected, which bones are involved and what initiates the lytic phase?",
+      "How does the mixed phase progress to the late mosaic pattern?",
+      "Which symptoms, biochemical findings and complications might follow?"
+    ]
+  },
+  "arthritis/1": {
+    "question": "How does progressive cartilage injury in osteoarthritis remodel the entire joint?",
+    "parts": [
+      "Which stresses and matrix changes initiate cartilage degeneration?",
+      "What changes follow exposure of subchondral bone?",
+      "How do the pattern of pain, stiffness and joint distribution compare with rheumatoid arthritis?"
+    ]
+  },
+  "arthritis/2": {
+    "question": "How does the immune response in rheumatoid arthritis lead to irreversible joint destruction?",
+    "parts": [
+      "Which risk factors, immune cells and antibodies are implicated?",
+      "How do cytokines alter the synovium and its surface?",
+      "What is pannus, and how does it damage cartilage and bone?",
+      "Which joint findings and nodule architecture support the diagnosis?"
+    ]
+  },
+  "arthritis/3": {
+    "question": "How does altered urate balance lead to acute gout and chronic tophaceous disease?",
+    "parts": [
+      "How do primary and secondary causes of hyperuricaemia differ?",
+      "What initiates an acute attack, and how does it typically present?",
+      "Which synovial fluid findings support gout, and where might chronic deposits appear?",
+      "How would you draw a tophus and describe associated bone and urinary tract complications?"
+    ]
+  },
+  "arthritis/4": {
+    "question": "How would you distinguish acute pyogenic arthritis from tuberculous arthritis in a patient with monoarthritis?",
+    "parts": [
+      "How does pyogenic infection reach and rapidly damage a joint?",
+      "What is the clinical course and tissue response in tuberculous arthritis?",
+      "Which fluid and tissue findings help distinguish infection from other causes of arthritis?"
+    ]
+  },
+  "tumours/1": {
+    "question": "How would you classify bone tumours and distinguish an osteoma from an osteochondroma?",
+    "parts": [
+      "Which groups are defined by matrix, and which lesions need separate categories?",
+      "What are the typical site, composition and syndromic associations of osteoma?",
+      "How is an osteochondroma related to the host bone, and what change warrants concern?"
+    ]
+  },
+  "tumours/2": {
+    "question": "How would you assess whether a central cartilage tumour is an enchondroma or a chondrosarcoma?",
+    "parts": [
+      "What are the typical distribution, appearance and presentation of enchondroma?",
+      "Which clinical and gross features favour conventional chondrosarcoma?",
+      "Which growth pattern supports malignancy, and how much weight should binucleation carry?"
+    ]
+  },
+  "tumours/3": {
+    "question": "How would you integrate age, imaging and tissue findings to diagnose osteosarcoma?",
+    "parts": [
+      "Which age groups, sites and predisposing conditions raise suspicion?",
+      "How does the gross extent of the tumour relate to its radiographic signs?",
+      "Which matrix feature establishes the diagnosis, and where does the tumour typically spread?"
+    ]
+  },
+  "tumours/4": {
+    "question": "How would you distinguish giant cell tumour of bone from cystic lesions and fibrous dysplasia?",
+    "parts": [
+      "Which age, location, radiographic pattern and cut surface suggest giant cell tumour?",
+      "Which cells are neoplastic, how are giant cells recruited and how does the lesion behave?",
+      "How do aneurysmal bone cyst, simple bone cyst and fibrous dysplasia differ structurally?"
+    ]
+  },
+  "tumours/5": {
+    "question": "How would you establish a diagnosis of Ewing sarcoma in a young patient with a painful bone lesion?",
+    "parts": [
+      "Which clinical features and recurrent genetic alteration suggest Ewing sarcoma?",
+      "How does tumour growth relate to the periosteal reaction on imaging?",
+      "Which microscopic and immunohistochemical findings support the diagnosis, and what helps confirm it?"
+    ]
+  },
+  "skin/1": {
+    "question": "How would you distinguish a common melanocytic naevus from melanoma and assess prognosis?",
+    "parts": [
+      "How are benign nests distributed, and how do they change with depth?",
+      "Which risk factors and visible changes warrant suspicion of melanoma?",
+      "Which growth patterns suggest malignancy, and which features predict outcome and spread?"
+    ]
+  },
+  "skin/2": {
+    "question": "How do basal cell and cutaneous squamous cell carcinomas differ in origin, appearance and behaviour?",
+    "parts": [
+      "Which exposures, pathway alterations and surface features suggest basal cell carcinoma?",
+      "How does basal cell carcinoma appear microscopically, and how does it behave?",
+      "Which settings, gross features, histology and pattern of spread favour squamous carcinoma?"
+    ]
+  },
+  "skin/3": {
+    "question": "How would you distinguish psoriasis from lichen planus clinically and on biopsy?",
+    "parts": [
+      "What drives epidermal turnover in psoriasis, and how do the plaques appear?",
+      "Which changes in epidermis, capillaries and scale identify psoriasis?",
+      "How does the target of injury in lichen planus relate to its papules and microscopic pattern?"
+    ]
+  },
+  "skin/4": {
+    "question": "How does the target of the immune response explain blister formation in pemphigus vulgaris?",
+    "parts": [
+      "Which adhesion proteins are targeted, and what kind of lesions result?",
+      "At what level does the epidermis split, and which cells remain attached?",
+      "What pattern appears on direct immunofluorescence, and how does bullous pemphigoid differ?"
+    ]
+  },
+  "skin/5": {
+    "question": "How would you distinguish eczematous dermatitis from cutaneous lupus using the history and biopsy?",
+    "parts": [
+      "What triggers eczema, and how do acute and chronic lesions differ?",
+      "Which triggers and plaque features favour discoid lupus?",
+      "Which epidermal and dermal changes distinguish lupus from eczema?"
+    ]
+  },
+  "skin/6": {
+    "question": "How does host immunity explain the contrasting skin and nerve findings at the two poles of leprosy?",
+    "parts": [
+      "How do immune response, lesion distribution and bacillary load relate in tuberculoid disease?",
+      "How does the immune response in lepromatous disease affect lesion distribution and neuropathy?",
+      "Which biopsy features identify the lepromatous pole, and what can follow sensory loss?"
+    ]
+  },
+  "cns/1": {
+    "question": "How would you classify nervous system tumours and assign an integrated diagnosis to an adult diffuse glioma?",
+    "parts": [
+      "Which tumour groups would you include in a classification by lineage?",
+      "Which molecular features distinguish the three adult-type diffuse gliomas?",
+      "How does diffuse astrocytoma infiltrate brain, and what cannot be concluded from a single image?"
+    ]
+  },
+  "cns/2": {
+    "question": "How would you distinguish pilocytic astrocytoma from glioblastoma and explain their different growth patterns?",
+    "parts": [
+      "Which clinical, gross and microscopic features suggest pilocytic astrocytoma?",
+      "Where does glioblastoma usually arise, and how does its cut surface differ?",
+      "Which cellular and vascular features favour glioblastoma, and what explains recurrence?"
+    ]
+  },
+  "cns/3": {
+    "question": "How do location, architecture and molecular findings distinguish oligodendroglioma from ependymoma?",
+    "parts": [
+      "Which features suggest oligodendroglioma, and what molecular findings confirm it?",
+      "Where do ependymomas arise at different ages, and how can a ventricular lesion cause symptoms?",
+      "How would you draw a perivascular pseudorosette beside a true ependymal rosette?"
+    ]
+  },
+  "cns/4": {
+    "question": "How would you recognise medulloblastoma and account for its local effects and dissemination?",
+    "parts": [
+      "Which age, location and gross appearance suggest the diagnosis, and what can compression cause?",
+      "How do the tumour cells appear, and what occupies the centre of a Homer Wright rosette?",
+      "How can the tumour reach the spine, and which molecular groups are recognised?"
+    ]
+  },
+  "cns/5": {
+    "question": "How would you diagnose a meningothelial meningioma and assess its likely behaviour?",
+    "parts": [
+      "What are its origin, typical attachments, gross appearance and local effects?",
+      "Which architectural and nuclear features help identify the meningothelial pattern?",
+      "Which features affect grade, and what association should be considered with multiple tumours?"
+    ]
+  },
+  "cns/6": {
+    "question": "How would you distinguish schwannoma from neurofibroma using the parent nerve and tumour architecture?",
+    "parts": [
+      "How does schwannoma relate to its parent nerve, and what gross and clinical features support it?",
+      "How do Antoni A and B areas differ, and which markers support Schwann cell differentiation?",
+      "How does neurofibroma incorporate nerve elements, and what is the significance of plexiform growth?"
+    ]
+  },
+  "cns/7": {
+    "question": "How would you localise a peripheral neuropathy and distinguish axonal injury from demyelination?",
+    "parts": [
+      "How are neuropathies classified by distribution and cause?",
+      "What happens after axonal disruption, and how does repeated demyelination change a nerve?",
+      "Which conduction findings distinguish the two processes, and when do other investigations help?"
+    ]
+  },
+  "meningitis/1": {
+    "question": "How would you distinguish pyogenic, viral and tuberculous meningitis using exudate, cerebrospinal fluid (CSF) and complications?",
+    "parts": [
+      "What suggests meningitis, and what limitations apply when interpreting CSF glucose and cell counts?",
+      "Which meningeal and CSF findings favour pyogenic infection, and what complications may follow?",
+      "How do viral cases differ in exudate, cells, protein, glucose and outcome?",
+      "How do the distribution and vascular effects of tuberculous inflammation explain its complications?"
+    ]
+  },
+  "meningitis/2": {
+    "question": "How would you distinguish tuberculoma, viral encephalitis and bacterial abscess in brain tissue?",
+    "parts": [
+      "How would you label a tuberculoma from centre to edge and explain its local effects?",
+      "Which features suggest viral encephalitis, and what distribution favours herpes simplex?",
+      "How does a bacterial abscess evolve, and what complications can arise from its location?"
+    ]
+  },
+  "meningitis/3": {
+    "question": "How would you use the pattern of ventricular enlargement to locate a disturbance of cerebrospinal fluid flow?",
+    "parts": [
+      "What happens to each ventricle when the cerebral aqueduct is obstructed?",
+      "How does communicating hydrocephalus arise, and how does enlargement ex vacuo differ?",
+      "How does ventricular expansion affect brain tissue and presentation at different ages?"
+    ]
+  },
+  "eye-ent/1": {
+    "question": "How would you localise inflammation in a red eye and explain the risk to vision?",
+    "parts": [
+      "How do discharge, symptoms and cells differ among common causes of conjunctivitis?",
+      "What causes keratitis, and how can corneal injury progress?",
+      "Which structures are involved in uveitis, and what findings and complications may follow?"
+    ]
+  },
+  "eye-ent/2": {
+    "question": "How would you classify ocular tumours and assess a suspected retinoblastoma in a child?",
+    "parts": [
+      "Which examples illustrate surface, intraocular and orbital tumours?",
+      "How do presentation and genetic changes help identify heritable disease?",
+      "What are the gross and microscopic hallmarks, and which routes of extension should be assessed?"
+    ]
+  },
+  "eye-ent/3": {
+    "question": "How would you distinguish uveal melanoma from retinoblastoma and assess its metastatic potential?",
+    "parts": [
+      "How does the site of uveal melanoma explain its symptoms and changing shape?",
+      "Which cell types differ in prognosis, and what molecular alterations are common?",
+      "Where does uveal melanoma spread, and which features favour retinoblastoma instead?"
+    ]
+  },
+  "eye-ent/4": {
+    "question": "How would you connect rhinitis to sinus disease and distinguish common polypoid nasal lesions?",
+    "parts": [
+      "How do viral and allergic rhinitis differ, and how can impaired drainage lead to complications?",
+      "Which surface and stromal findings identify an inflammatory nasal polyp?",
+      "How would you distinguish rhinosporidiosis from an inflammatory polyp or papilloma?"
+    ]
+  },
+  "eye-ent/5": {
+    "question": "How do acute and chronic inflammation differ across the pharynx, tonsils and larynx?",
+    "parts": [
+      "What distinguishes viral pharyngitis, streptococcal tonsillopharyngitis and chronic tonsillitis?",
+      "Which local and delayed systemic complications may follow tonsillopharyngeal infection?",
+      "How do acute infection and chronic irritation affect vocal folds and airway patency?"
+    ]
+  },
+  "eye-ent/6": {
+    "question": "How does chronic middle ear disease damage hearing, and how would you distinguish cholesteatoma from an ear tumour?",
+    "parts": [
+      "How does otitis media develop, and what local or intracranial complications can follow?",
+      "How does a cholesteatoma form, and why can it erode bone?",
+      "How do site and architecture distinguish squamous carcinoma from paraganglioma?"
+    ]
+  },
+  "eye-ent/7": {
+    "question": "How would you distinguish a laryngeal papilloma, vocal cord nodule and vocal polyp?",
+    "parts": [
+      "Which structure, viral associations and complications suggest papillomatosis?",
+      "How does voice use relate to the location and histology of nodules?",
+      "How do polyps differ from nodules in laterality, size and stromal features?"
+    ]
+  },
+  "eye-ent/8": {
+    "question": "How would you narrow the differential diagnosis of a sinonasal or nasopharyngeal mass?",
+    "parts": [
+      "How do growth pattern and location distinguish inverted papilloma, squamous carcinoma and olfactory neuroblastoma?",
+      "Which presentations favour angiofibroma or nasopharyngeal carcinoma?",
+      "Which gross and microscopic features identify the major forms of nasopharyngeal carcinoma?"
+    ]
+  },
+  "eye-ent/9": {
+    "question": "How does the site of laryngeal squamous carcinoma affect its presentation and spread?",
+    "parts": [
+      "Which exposures increase risk, and how do glottic and supraglottic lesions differ clinically?",
+      "How can the gross lesion evolve as it extends locally?",
+      "Which findings establish invasion and squamous differentiation, and what complications follow?"
+    ]
+  },
+  "stroke/1": {
+    "question": "How do the cause, vascular territory and duration of cerebral ischaemia shape the final infarct?",
+    "parts": [
+      "Which mechanisms favour territorial, lacunar or watershed lesions?",
+      "How does energy failure injure neurons, and how does the core differ from the penumbra?",
+      "What is the sequence of gross and cellular changes from early injury to a healed infarct?",
+      "How does lesion location affect deficits, and which early and late complications can occur?"
+    ]
+  },
+  "stroke/2": {
+    "question": "How would you identify the compartment and likely source of an intracranial haemorrhage?",
+    "parts": [
+      "Which sites and vascular disorders suggest deep or lobar intracerebral bleeding?",
+      "Where does subarachnoid blood collect, and how can bleeding affect cerebrospinal fluid flow?",
+      "How do traumatic epidural and subdural collections differ in vessel of origin and shape?"
+    ]
+  },
+  "stroke/3": {
+    "question": "How does the structure of a berry aneurysm explain its rupture and subsequent neurological complications?",
+    "parts": [
+      "Where do these aneurysms typically arise, and which risk factors are relevant?",
+      "Which layers would you label on a section of the sac to explain its vulnerability?",
+      "How does rupture present, and what mechanisms account for delayed deterioration?"
+    ]
+  },
+  "diagnosis/1": {
+    "question": "How do the aims and limits of autopsy, biopsy and resection differ?",
+    "parts": [
+      "Which questions do clinical and medicolegal autopsies address?",
+      "How do incisional and excisional biopsies differ, and what should a resection report document?",
+      "How does gross sampling guide microscopy, and when might frozen sections be insufficient?"
+    ]
+  },
+  "diagnosis/2": {
+    "question": "How would you select a tissue examination method to identify a deposit, establish cell lineage or resolve ultrastructure?",
+    "parts": [
+      "What does routine staining show, and which special stains identify glycogen, amyloid or iron?",
+      "How do antibody panels, morphology and controls guide lineage assignment?",
+      "When is electron microscopy useful in renal disease, and what limits its use?"
+    ]
+  },
+  "diagnosis/3": {
+    "question": "How would you choose between exfoliative cytology, fine-needle aspiration and tissue biopsy?",
+    "parts": [
+      "How are exfoliated cells obtained, and which cytological features should be assessed?",
+      "Which lesions can aspiration sample, and what are its advantages and sampling risks?",
+      "Why can a follicular thyroid lesion require architectural assessment in tissue?"
+    ]
+  },
+  "diagnosis/4": {
+    "question": "How would you choose among karyotyping, PCR and in situ hybridisation for a diagnostic question?",
+    "parts": [
+      "Which chromosome changes can a karyotype reveal, and what can it miss?",
+      "What does a targeted PCR assay detect, and how should a negative result be interpreted?",
+      "How does fluorescence in situ hybridisation localise genetic changes, and which examples illustrate its use?"
+    ]
+  }
+}

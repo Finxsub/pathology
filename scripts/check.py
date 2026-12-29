@@ -117,3 +117,14 @@ linked=questions+[c['forecast'] for c in chapters if 'forecast' in c]+[q for m i
 for q in linked:
     assert q['targets'] and set(q['targets']) <= visuals.keys(),q
 print(len(linked),'past, forecast and mock questions linked to topics')
+
+prompts=read('prompts')
+assert prompts.keys()==visuals.keys()
+assert len({p['question'] for p in prompts.values()})==len(prompts)
+for c in chapters:
+    for i,n in enumerate(c['notes'],1):
+        key=f"{c['id']}/{i}"
+        prompt=prompts[key]
+        assert prompt['question'].endswith('?') and all(prompt['parts']),key
+        assert len(prompt['parts'])==len(n['points']),key
+print(len(prompts),'practice questions,',sum(len(p['parts']) for p in prompts.values()),'guiding questions')
