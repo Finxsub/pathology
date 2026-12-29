@@ -315,7 +315,7 @@ dialog::backdrop{background:#030407d9;backdrop-filter:blur(4px)}
 /* Written answers and question drawer */
 .history-bars{display:flex;align-items:end;gap:5px;text-align:center;color:#aaaeb5;font-size:11px;margin-top:auto}
 .history-bars div{flex:1}
-.history-bars i{display:block;background:#7acfb6;border-radius:4px 4px 0 0;margin:0 auto 4px;max-width:44px}
+.history-bars i{display:block;color:#09211c;font:600 11px/16px inter;background:#7acfb6;border-radius:4px 4px 0 0;margin:0 auto 4px;max-width:44px}
 .history-bars i[style="height:3px"]{background:#3a4145}
 .reading{width:min(1440px,94%);font-size:clamp(16px,1.2vw,18px)}
 .read-head,.topic-rail,.read-tools,.read-base,.read-base a,.read-slides,.exam-cue{display:flex;align-items:center;gap:10px}

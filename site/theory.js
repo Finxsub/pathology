@@ -1,6 +1,6 @@
 'use strict';
 // Loaded alongside app.js in the web and portable editions.
-let theory;
+let theory, readingMode=false;
 const blocks = {General:'General',MSK:'Musculoskeletal',Neuro:'Neurosensory'};
 const source = 'https://github.com/Finxsub/syllabus/blob/e4a0f4a8330d54018a1afac0c416cbc85dd3810f/IBMS_Master_Import.md#subject-d';
 
@@ -55,6 +55,7 @@ function renderTheory(id,part){
     return;
   }
   const c=chapter;
+  app.classList.toggle('immersive',readingMode);
   const index=c.notes[Number(part)-1]?Number(part)-1:0;
   const note=c.notes[index];
   const visual=theory.visuals[c.id+'/'+(index+1)];
@@ -69,7 +70,7 @@ function renderTheory(id,part){
   const tools=`<div class="read-tools">
     ${c.questions.length?`<button class="btn" id="past">${icon('history',16)}Past questions (${c.questions.length})</button>`:''}
     <button class="btn" id="practice">${icon('pencil-line',16)}Practice</button>
-    <button class="tiny" id="focus" aria-label="Toggle reading mode" aria-pressed="false">${icon('maximize')}</button>
+    <button class="tiny" id="focus" title="Toggle reading mode" aria-label="Toggle reading mode" aria-pressed="${readingMode}">${icon(readingMode?'minimize':'maximize')}</button>
     </div>`;
   app.classList.add('reading');
   app.innerHTML=`<div class="read-head">
@@ -120,6 +121,7 @@ function renderTheory(id,part){
   $('#reading-topic').onchange=e=>location.hash=routeFor(Number(e.target.value));
   $('#focus').onclick=e=>{
     const on=app.classList.toggle('immersive');
+    readingMode=on;
     e.currentTarget.setAttribute('aria-pressed',on);
     e.currentTarget.innerHTML=icon(on?'minimize':'maximize');
   };
@@ -136,7 +138,7 @@ function paperChart(c){
   const years=['2074','2075','2076','2078','2079','2080','2081','2082'];
   return `<div class="history-bars" aria-label="Board marks by year">${years.map(year=>{
     const marks=c.questions.filter(q=>q.kind==='Board'&&q.paper.startsWith(year)).reduce((a,q)=>a+Number(q.marks),0);
-    return `<div title="${year} · ${marks} marks"><i style="height:${3+marks*2}px"></i>${year.slice(2)}</div>`;
+    return `<div title="${year} · ${marks} marks"><i style="height:${marks?14+marks*1.5:3}px">${marks||''}</i>${year.slice(2)}</div>`;
   }).join('')}</div>`;
 }
 

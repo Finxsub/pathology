@@ -20,6 +20,10 @@ All five milestones implemented. Main holds the editable app, source materials a
 
 Theory is the default page. The supplied IBMS I Group D reference covers General, Musculoskeletal and Neurosensory Pathology. See docs/coverage.md for the exact revision, historical question categories and limits. Keep diagnostic pathology accessible even though it has no separate recurrence rank. Important retains the full practical atlas and existing links. Keep microbiology page 4 ungraded pending clarification of the conflicting cabinet labels.
 
+## Illustrated revision and practical cases
+
+Use scripts/check.py and both web and portable smoke tests for releases. Keep theory details, figures, source credits, question history and practical cases separate. Each new diagnosis prompt needs a brief history, one decisive finding and a question, with its explanation stored separately. Keep the primary and additional region coordinates aligned with each image and verify the mobile hit targets. See docs/pins.md and docs/coverage.md.
+
 ## Open work requiring evidence
 
 - Obtain the current official M1 syllabus and dated past practical papers. Reconcile by course, year, examination type and question ID. Deduplicate repeated scans. Record exact page references and separate frequency from editorial priority. Do not present generated practice prompts as past papers.

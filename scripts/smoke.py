@@ -87,6 +87,9 @@ with sync_playwright() as p:
     assert page.locator('#scale').inner_text()=='150%'
     click('#modal .pin')
     assert page.inner_text('#scale')=='250%'
+    assert '1 / 4' in page.inner_text('#modal .explain')
+    act('next-mark')
+    assert '2 / 4' in page.inner_text('#modal .explain')
     act('marks')
     assert not page.locator('#modal .ring').first.is_visible()
     page.keyboard.press('0')
@@ -188,6 +191,21 @@ with sync_playwright() as p:
             }
           }
         }""",mode)
+    # Run all diagram, gallery and topic links through the same renderer offline.
+    assert page.evaluate("""async()=>{
+      for(const key of Object.keys(theory.visuals)){
+        renderTheory(...key.split('/'));
+        if(document.documentElement.scrollWidth>innerWidth ||
+          !document.querySelector('.reader .core p') ||
+          document.querySelectorAll('.reader .deeper h3').length<4 ||
+          !document.querySelector('.reader table th'))throw Error(key);
+        for(const image of document.querySelectorAll('.reader img')){
+          image.loading='eager';
+          await image.decode();
+        }
+      }
+      return Object.keys(theory.visuals).length
+    }""")==80
     assert not errors,errors
     print('PASS', 'offline' if offline else 'server', verdict, '5 widths, all practice modes, scoring, bookmarks, search, compare, theory and mocks')
     browser.close()

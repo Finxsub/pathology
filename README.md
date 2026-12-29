@@ -4,20 +4,22 @@
 
 ## Study workflow
 
-- Start with [Theory](https://finxsub.github.io/pathology/#theory) for General, Musculoskeletal or Neurosensory Pathology. Choose First priority for the six most recurrent chapters. Read the writing cue, try a past question, then expand the relevant answer outline. Mark reviewed to save chapter progress in the current browser.
+- Start with [Theory](https://finxsub.github.io/pathology/#theory) for General, Musculoskeletal or Neurosensory Pathology. Choose First priority for the six most recurrent chapters. Choose a topic from the chapter menu or follow the arrows. Use reading mode to hide navigation. Past questions opens a side panel that closes with Escape, the close button or a swipe to the right. Practice offers mock papers and related exercises. Mark reviewed to save chapter progress in the current browser.
 - The [Mock papers](https://finxsub.github.io/pathology/#theory/mock/1) section includes six generated 20-mark sets. Write the paper before using the review links. Forecasts are also generated practice.
 - Search notes, paper IDs, slide names or features with the search box or slash key. [Important](https://finxsub.github.io/pathology/#atlas) keeps all the original Pathology and Microbiology practicals together. Select a subject or topic group there.
-- Open a topic. Tap a number or its matching text to inspect the feature. Use the arrows to switch between the college specimen, gross views and supplemental examples. Expand for digital zoom. College notes opens the original annotated page.
+- Open a topic. Tap an open ring or a matching label to inspect a feature. Dashed rings mark further examples. Use the arrows to switch between the college specimen, gross views and supplemental examples. Tap the image or expand button for a full-screen view. Pinch, use the wheel, double-tap or press + and − to zoom. Drag to pan. Press 0 to fit, use the left and right arrow keys to change specimens and press L to toggle landmarks. Select a feature to centre it, then choose Next to inspect additional examples. The opacity slider adjusts ring visibility. College notes uses the same viewer for the original annotated pages.
 - In Compare, change either specimen using its title. Switch between microscopic findings, typical gross morphology, diagnostic prompts and viva questions. Some topics have no gross photograph. In that case the text changes and the existing photograph retains its true label.
-- In Spotter, choose Image spotter, Find a feature, Diagnosis cases or Viva cards. Choose Tumors to concentrate on the twelve tumor topics. College slides isolates the practicals. Extra examples tests transfer to other images. Practice cases are original revision prompts.
+- In Spotter, choose Image spotter, Find a feature, Diagnosis cases or Viva cards. Choose Tumors to concentrate on the twelve tumor topics. College slides isolates the practicals. Extra examples tests transfer to other images. Diagnosis cases give a history and one distinguishing finding. Recall the answer and self-mark, or select Show choices. These are original revision prompts.
 - Saved shows bookmarked slides, pairs and progress. Correctness is stored in browser local storage under pathscope. A topic goes to Needs review if its most recent graded attempt was incorrect. Results do not sync across devices, profiles or the offline file. No login or backend is required.
 - Download the portable HTML and open it in a modern browser to revise without internet. It includes the same images and per-slide notes. The full page-by-page viewer is also available [on the site](https://finxsub.github.io/pathology/notes.html).
 
 ## Coverage
 
-Theory follows the [supplied Group D reference](https://github.com/Finxsub/syllabus/blob/e4a0f4a8330d54018a1afac0c416cbc85dd3810f/IBMS_Master_Import.md#subject-d). The 16 chapters contain 80 revision outlines, 47 board and 28 internal question summaries, and eight forecasts. Priorities describe historical chapter recurrence. They do not predict the next exam.
+Theory follows the [supplied Group D reference](https://github.com/Finxsub/syllabus/blob/e4a0f4a8330d54018a1afac0c416cbc85dd3810f/IBMS_Master_Import.md#subject-d). The 16 chapters contain 80 illustrated answers with 321 additional explanatory points, 80 flow diagrams, 80 tables, 47 board and 28 internal question summaries, and eight forecasts. Priorities describe historical chapter recurrence. They do not predict the next exam.
 
-Important contains 20 pathology and 29 microbiology records. 60 practical images and 42 reference photographs. 160 labelled points across 69 pathology images. Scored modes exclude the uncertain opening pathology field and the cabinet with conflicting labels on microbiology page 4, leaving 100 spotter images, 157 feature prompts, 50 diagnosis cases and 51 viva questions. The twelve tumors have three cases and three viva questions each.
+The reader uses 46 newly bundled reference figures alongside existing credited images. 52 topics have dedicated figures. Each figure has a source and licence link.
+
+Important contains 20 pathology and 29 microbiology records. 60 practical images and 42 reference photographs. 160 labelled features and 238 additional locations across 69 pathology images. Scored modes exclude the uncertain opening pathology field and the cabinet with conflicting labels on microbiology page 4, leaving 100 spotter images, 157 feature prompts, 50 diagnosis cases and 51 viva questions. The twelve tumors have three cases and three viva questions each.
 
 The uploads establish the supplied material, not a current official syllabus or exam frequency. See [course evidence](docs/coverage.md), [clinical review](docs/pathology-review.md), [landmark conventions](docs/pins.md) and [image provenance](docs/extra.md). No independent clinical review has been obtained. Source captions remain in the archive, including the discrepant diffuse astrocytoma grade. The app discusses the discrepancy. Do not use study answers for clinical decisions.
 
@@ -45,6 +47,8 @@ Read [PLAN.md](PLAN.md) and the latest git log. Keep edits on main. The gh-pages
 | site/data/microbiology.json | Compact rows with page number, title, group, recognition clue, explanation and distinction. |
 | site/data/media.json, pins.json, extra.json | Display dimensions, positions and reference cases. Source links and image-specific licence terms live in the credits and provenance files. |
 | site/theory.js, site/data/theory.json | Written revision, chapter filters, source question references, progress, mock papers and links to practicals. |
+| site/data/visuals.json, figures.json | Per-topic flow steps, tables, figure IDs, author credits, licences, pinned file URLs and digests. |
+| site/viewer.js, viewer.css, data/regions.json | Gesture controls, feature rings and additional coordinates. |
 | site/app.js, style.css | Hash routing, search, atlas, comparison, digital zoom, landmarks, notes, progress and persistence. |
 | site/quiz.js, quiz.css | Practice settings, question decks, timers, grading and retries. |
 | site/fonts, site/data/icons.json | Local Inter, DM Sans, Manrope, and Lucide icons with licence files. |
@@ -101,4 +105,4 @@ python scripts/study_map.py
 graphify explain 'renderStudy()'
 ```
 
-The standard graph and report describe code relationships. The companion study-map.json and study-map.html include explicit joins from the runtime loader to topic groups, topics, original PDFs, course photographs, reference images, pin labels, theory outlines, exam records and mock sets. They do not infer medical relationships from pixels. Rebuild after code or content changes. Only commit the graph outputs listed in .gitignore, never tool caches.
+The standard graph and report describe code relationships. The companion study-map.json and study-map.html include explicit joins from the runtime loader to topic groups, topics, original PDFs, course photographs, reference images, pin labels and extra regions, theory answers, diagrams, tables, figures, exam records and mock sets. They do not infer medical relationships from pixels. Rebuild after code or content changes. Only commit the graph outputs listed in .gitignore, never tool caches.

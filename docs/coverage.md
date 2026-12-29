@@ -2,7 +2,7 @@
 
 ## Written Pathology · Group D
 
-The [IBMS I master reference, version 1.0](https://github.com/Finxsub/syllabus/blob/e4a0f4a8330d54018a1afac0c416cbc85dd3810f/IBMS_Master_Import.md#subject-d) is the scope for [Theory](../site/data/theory.json). The outlines are original revision notes, without faculty sign-off. The exam records are summaries from that compilation. They have been checked against the supplied Markdown, without an independent review of the original paper scans.
+The [IBMS I master reference, version 1.0](https://github.com/Finxsub/syllabus/blob/e4a0f4a8330d54018a1afac0c416cbc85dd3810f/IBMS_Master_Import.md#subject-d) is the scope for [Theory](../site/data/theory.json). Each answer pairs an exam-length response with a deeper explanation, a concept sequence and a comparison or recall table. These are original revision notes without faculty sign-off. The reader shows historical board marks by paper on the chapter cards. The shortened year labels run from 74 to 82 BS with 77 absent from the supplied corpus. The exam records are summaries from that compilation. They have been checked against the supplied Markdown, without an independent review of the original paper scans.
 
 | Block | Coverage |
 | --- | --- |
@@ -13,6 +13,10 @@ The [IBMS I master reference, version 1.0](https://github.com/Finxsub/syllabus/b
 The 15 ranked chapters use the source's recurrence bands. Each distinct board paper contributes two points, with one additional point for each paper in 2080–2082 and one per distinct internal batch. First starts at 10, Next at 6 and Reserve covers 0–5. Diagnostic pathology has syllabus objectives without a separate ranking. The denominator covers 2074, 2075, 2076/8, 2078, 2079, 2080, 2081 and 2082/08 BS. The 47 board entries account for 160 marks. The 28 internal entries retain their batch, paper, page and printed question numbers even for cross-block topics.
 
 Eight forecasts and six 20-mark mock papers are generated exercises. Keep them separate from the historical records. Important identifies the original practical collection by user preference. It makes no claim about practical exam frequency.
+
+## Theory illustrations
+
+[Visuals](../site/data/visuals.json) uses the chapter ID and the one-based topic position. Keep that mapping aligned with the notes and existing links. Numeric image keys resolve to [credited figures](../site/data/figures.json) and x-prefixed keys to the existing practical reference collection. The 80 figure placements illustrate 52 of 80 answers. Some support differential diagnosis or show the same process in another organ. Follow the figure caption for the actual site and diagnosis. The 46 new files are unchanged WebP derivatives from [PathDeck's pinned Commons collection](https://github.com/PranayJuneja/PathDeck/blob/f9480d8ebbd74f7c1eeda0a30c189c5acfc09106/content/media.json). Image credits preserve the author's attribution, original source link, licence, transformation and file checksum. The app embeds these files offline. External credit links still need a connection.
 
 ## What the four practical uploads establish
 

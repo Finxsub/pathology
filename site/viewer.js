@@ -15,7 +15,6 @@ function landmarks(m,slot){
 
 function zoom(slot){
   const t=current[slot],m=t.images[indices[slot]];
-
   openViewer({src:mediaUrl(m.src),title:t.title,slot,m,
     caption:m.context||typeName(m),paging:pageControls(slot)});
 }
@@ -30,6 +29,8 @@ function openNotes(page){
 
 function openViewer({src,title,m,slot=0,paging='',caption='',onPick,leaf}){
   const marked=!!m?.pins.length;
+  const visible=modal.open&&modal.querySelector('.scope-marks')?
+    !modal.querySelector('.scope.clean'):labels;
   const help=onPick?'Tap the feature to answer':'Double-tap to zoom · Drag to pan';
   showDialog(`<div class="scope" data-slot="${slot}">
     <div class="scope-top"><div><strong>${escapeHtml(title)}</strong><small>${escapeHtml(caption||help)}</small></div>
@@ -129,7 +130,7 @@ function openViewer({src,title,m,slot=0,paging='',caption='',onPick,leaf}){
   };
   slider.oninput=()=>scale(12**(slider.value/100));
   if(marked){
-    setMarks(labels);
+    setMarks(visible);
     el('.ink input').oninput=e=>{
       personal.opacity=Number(e.target.value);
       document.documentElement.style.setProperty('--strength',personal.opacity/100);

@@ -1,9 +1,10 @@
 :root{--mark0:#ffeb72;--mark1:#59ffeb;--mark2:#ffb4ff;--mark3:#a9cbff;--strength:.62}
 .photo .canvas img{cursor:zoom-in}
 .ring{position:absolute;transform:translate(-50%,-50%);aspect-ratio:1;border-radius:50%;background:transparent;box-shadow:0 0 0 1px #171723aa,inset 0 0 0 1px #17172388;border:2px solid var(--ink);opacity:var(--strength);min-width:13px}
-.ring:hover,.ring:focus-visible,.ring[aria-pressed=true]{opacity:1;border-style:solid;z-index:1}
+.ring[aria-pressed=true]{opacity:var(--strength);border-style:solid;border-width:2.5px}
+.ring:hover,.ring:focus-visible{opacity:1;border-style:solid;z-index:1}
 .repeat{border-style:dashed}
-.canvas:has(.ring[aria-pressed=true]) .ring[aria-pressed=false],.scope-plane:has(.ring[aria-pressed=true]) .ring[aria-pressed=false]{opacity:.18}
+.canvas:has(.ring[aria-pressed=true]) .ring[aria-pressed=false],.scope-plane:has(.ring[aria-pressed=true]) .ring[aria-pressed=false]{opacity:calc(var(--strength)*.24)}
 .pin-names b{border:2px solid var(--ink);color:white;background:transparent}
 .pin-names [aria-pressed=true] b{background:var(--ink)}
 .pin-names button{min-height:34px}
