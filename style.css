@@ -435,3 +435,47 @@ body:has(.immersive) #header{display:none}
 }
 .question-links{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;margin-top:8px;color:var(--mint)}
 .question-links a{padding:6px 0}
+
+/* Theory exercises */
+.reading{max-width:1180px}
+.reader:has(.exercise:not(.with-gallery)) .exercise{max-width:800px}
+.exercise{margin:24px 0}
+.with-gallery{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(26px,4vw,56px)}
+.prompt-label,.reader .gallery h2{font:600 13px/1.4 inter,sans-serif;color:var(--mint);letter-spacing:.06em;text-transform:uppercase}
+.exam-question h2{display:block;font-size:clamp(21px,2vw,27px);line-height:1.33;font-weight:560;letter-spacing:-.025em;margin:9px 0 22px;text-wrap:pretty}
+.check-head,.checklist label{display:flex;align-items:center;gap:14px}
+.check-head{justify-content:space-between;border-bottom:1px solid #35423f;padding-bottom:9px}
+.check-head h3{font:600 18px dm-sans,sans-serif;letter-spacing:-.02em}
+#covered{color:var(--mint);font-size:14px;font-variant-numeric:tabular-nums}
+.checklist{list-style:none;margin:0;padding:0}
+.checklist label{padding:14px 0;cursor:pointer;border-bottom:1px solid var(--border);align-items:flex-start;line-height:1.55}
+.checklist input{flex:none;width:18px;height:18px;accent-color:var(--mint);cursor:pointer;margin:3px 0 0}
+.checklist input:checked+span{color:#99dec7}
+.reader .guide-text,.topic-papers small,.archive summary small{display:block;color:#afb5bf;font-size:14px;line-height:1.5;margin-top:12px;font-weight:400}
+.topic-papers{font-size:15px;margin-top:6px}
+.topic-papers p{padding:3px 0}
+.topic-papers summary{color:var(--mint)}
+.gallery .illustrations{display:grid;gap:18px;margin:0}
+.gallery figure+figure{border-top:1px solid var(--border);padding-top:16px}
+.gallery .illustrations:has(figure+figure) img{height:195px}
+.gallery .illustrations figcaption{line-height:1.45;margin-top:9px}
+.archive{padding:0}
+.archive summary{padding:12px 0 20px}
+.archive summary small{margin:3px 0 0}
+.archive .pathway{margin:0 0 32px}
+.archive h2{margin-top:16px}
+.archive ol:not(.pathway){margin:0;padding:0;list-style:none}
+.archive .core h3{font-size:1em;font-weight:600;line-height:1.45;color:#a2e1d2}
+.archive .core ol>li+li{margin-top:22px}
+.archive ul{padding:0 0 0 1.15em;margin:9px 0 0;list-style:disc}
+.archive ul li{padding-left:3px}
+.archive ul li::marker{color:#78b69f}
+.archive ul li+li{margin-top:6px}
+.archive li p{padding:0;line-height:1.62;color:#e2e5eb}
+.archive .exam-cue{margin:14px 0}
+@media(max-width:850px){
+  .with-gallery{display:flex;flex-direction:column}
+  .archive .pathway{gap:20px}
+  .archive .pathway li+li:after{bottom:100%;line-height:22px;right:50%}
+  .gallery .illustrations:has(figure+figure) img{height:clamp(205px,55vw,335px)}
+}
